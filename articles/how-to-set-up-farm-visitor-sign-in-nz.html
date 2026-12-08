@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+  <meta charset="UTF-8">
+  <link rel="canonical" href="https://biosecuritytraining.nz/articles/how-to-set-up-farm-visitor-sign-in-nz.html">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to set up visitor sign in at your farm gate | Biosecurity Training NZ</title>
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <meta name="description" content="What goes in a farm visitor record, what DairyNZ, Beef + Lamb and MPI ask for at the gate, and the two ways to run it on a New Zealand farm: a book on the gate post or a QR code people scan.">
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --primary: #00B5AD;
+      --primary-soft: rgba(0, 181, 173, 0.10);
+      --secondary: #003B49;
+      --heading-text: #003B49;
+      --body-text: #4a4a4a;
+      --bg-light: #ffffff;
+      --bg-offset: #f2f7f7;
+      --radius: 12px;
+    }
+    body { font-family: 'Source Sans Pro', sans-serif; color: var(--body-text); background: var(--bg-light); line-height: 1.7; }
+
+    nav { background: var(--secondary); padding: 0 24px; position: sticky; top: 0; z-index: 100; }
+    .nav-inner { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; height: 64px; }
+    .nav-logo { color: #fff; font-family: 'Libre Baskerville', serif; font-size: 1.1rem; font-weight: 700; text-decoration: none; }
+    .nav-logo span { color: var(--primary); }
+    .nav-links { display: flex; gap: 24px; list-style: none; }
+    .nav-links a { color: rgba(255,255,255,0.8); text-decoration: none; font-size: 0.92rem; font-weight: 600; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--primary); }
+
+    .article-hero { background:
+    linear-gradient(rgba(0,59,73,0.75), rgba(0,59,73,0.75)),
+    url('/images/hero-accredited-person-ap.webp') center/cover no-repeat; padding: 72px 24px 60px; }
+    .article-hero-inner { max-width: 760px; margin: 0 auto; }
+    .breadcrumb { display: flex; align-items: center; gap: 8px; margin-bottom: 20px; font-size: 0.85rem; }
+    .breadcrumb a { color: rgba(255,255,255,0.6); text-decoration: none; transition: color 0.2s; }
+    .breadcrumb a:hover { color: var(--primary); }
+    .breadcrumb span { color: rgba(255,255,255,0.35); }
+    .article-kicker { display: inline-block; background: var(--primary-soft); border: 1px solid var(--primary); color: var(--primary); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 4px 12px; border-radius: 100px; margin-bottom: 18px; }
+    .article-hero h1 { font-family: 'Libre Baskerville', serif; font-size: clamp(1.8rem, 4vw, 2.6rem); color: #fff; line-height: 1.2; margin-bottom: 16px; }
+    .article-hero .lead { font-size: 1.12rem; color: rgba(255,255,255,0.78); line-height: 1.7; }
+
+    .article-body { max-width: 760px; margin: 0 auto; padding: 56px 24px 72px; }
+    .article-body h2 { font-family: 'Libre Baskerville', serif; font-size: 1.55rem; color: var(--heading-text); margin: 48px 0 16px; line-height: 1.3; }
+    .article-body h2:first-child { margin-top: 0; }
+    .article-body h3 { font-family: 'Libre Baskerville', serif; font-size: 1.2rem; color: var(--heading-text); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 18px; font-size: 1.05rem; }
+    .article-body ul, .article-body ol { margin: 0 0 18px 24px; font-size: 1.05rem; }
+    .article-body li { margin-bottom: 8px; }
+    .article-body p a, .article-body li a { color: var(--primary); font-weight: 600; }
+
+    .callout { background: var(--bg-offset); border-left: 4px solid var(--primary); border-radius: 0 var(--radius) var(--radius) 0; padding: 20px 24px; margin: 32px 0; }
+    .callout-label { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--primary); margin-bottom: 8px; }
+    .callout p { margin: 0; font-size: 1rem; }
+
+    .key-takeaway { background: var(--secondary); border-radius: var(--radius); padding: 28px 32px; margin: 40px 0; }
+    .key-takeaway .callout-label { color: var(--primary); }
+    .key-takeaway p { color: rgba(255,255,255,0.85); margin: 0; font-size: 1.05rem; }
+
+    .step-list { list-style: none; margin: 0 0 24px; counter-reset: steps; }
+    .step-list li {
+      counter-increment: steps;
+      padding: 16px 16px 16px 60px;
+      position: relative;
+      background: var(--bg-offset);
+      border-radius: var(--radius);
+      margin-bottom: 12px;
+      font-size: 1.02rem;
+    }
+    .step-list li::before {
+      content: counter(steps);
+      position: absolute;
+      left: 18px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 30px;
+      height: 30px;
+      background: var(--primary);
+      color: #fff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.88rem;
+    }
+    .step-list li strong { color: var(--heading-text); }
+
+    .cta-block { background: linear-gradient(135deg, var(--secondary), #005a6b); border-radius: var(--radius); padding: 36px 32px; margin: 48px 0; text-align: center; }
+    .cta-block h3 { font-family: 'Libre Baskerville', serif; color: #fff; font-size: 1.4rem; margin-bottom: 10px; }
+    .cta-block p { color: rgba(255,255,255,0.75); margin-bottom: 24px; font-size: 1rem; }
+    .btn { display: inline-block; padding: 13px 26px; border-radius: 100px; font-family: 'Source Sans Pro', sans-serif; font-size: 0.98rem; font-weight: 700; text-decoration: none; transition: all 0.2s; margin: 6px; }
+    .cta-block .btn-primary { background: var(--primary); color: #fff; }
+    .cta-block .btn-primary:hover { background: #009a93; transform: translateY(-1px); }
+    .cta-block .btn-outline-light { background: transparent; color: #fff; border: 2px solid rgba(255,255,255,0.45); }
+    .cta-block .btn-outline-light:hover { border-color: #fff; transform: translateY(-1px); }
+
+    .article-nav { display: flex; gap: 16px; margin-top: 56px; padding-top: 32px; border-top: 1px solid rgba(0,59,73,0.1); flex-wrap: wrap; }
+    .article-nav a { flex: 1; min-width: 200px; background: var(--bg-offset); border-radius: var(--radius); padding: 18px 20px; text-decoration: none; transition: box-shadow 0.2s; }
+    .article-nav a:hover { box-shadow: 0 4px 16px rgba(0,59,73,0.1); }
+    .article-nav .nav-dir { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--primary); font-weight: 700; margin-bottom: 4px; }
+    .article-nav .nav-title { font-family: 'Libre Baskerville', serif; font-size: 1rem; color: var(--heading-text); }
+
+    footer { background: var(--secondary); padding: 40px 24px 28px; text-align: center; }
+    .footer-inner { max-width: 700px; margin: 0 auto; }
+    .footer-logo { font-family: 'Libre Baskerville', serif; font-size: 1.1rem; color: #fff; font-weight: 700; margin-bottom: 10px; }
+    .footer-logo span { color: var(--primary); }
+    footer p { color: rgba(255,255,255,0.5); font-size: 0.85rem; margin-bottom: 6px; }
+    .footer-links { display: flex; gap: 18px; justify-content: center; margin: 16px 0; flex-wrap: wrap; }
+    .footer-links a { color: rgba(255,255,255,0.55); font-size: 0.85rem; text-decoration: none; transition: color 0.2s; }
+    .footer-links a:hover { color: var(--primary); }
+
+    @media (max-width: 640px) { .nav-links { display: none; } }
+  </style>
+  <meta property="og:type" content="article">
+  <meta property="article:author" content="Gordon Findlay">
+  <meta property="article:modified_time" content="2026-11-23">
+  <meta property="article:published_time" content="2026-11-19">
+  <meta property="og:title" content="How to write a biosecurity plan for your dairy farm">
+  <meta property="og:description" content="How to write an on-farm biosecurity plan for a New Zealand dairy farm, step by step, using DairyNZ and MPI guidance: your map, what arrives and leaves, the risks, goals and who does what.">
+  <meta property="og:image" content="https://biosecuritytraining.nz/images/hero-dairy-farm-biosecurity-plan.jpg">
+  <meta property="og:url" content="https://biosecuritytraining.nz/articles/how-to-set-up-farm-visitor-sign-in-nz.html">
+  <meta property="og:site_name" content="Biosecurity Training NZ">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://biosecuritytraining.nz/images/hero-dairy-farm-biosecurity-plan.jpg">
+  <meta name="twitter:title" content="How to write a biosecurity plan for your dairy farm">
+  <meta name="twitter:description" content="How to write an on-farm biosecurity plan for a New Zealand dairy farm, step by step, using DairyNZ and MPI guidance: your map, what arrives and leaves, the risks, goals and who does what.">
+</head>
+<body><style>#topbanner-upc{display:block;background:#00B5AD;color:#fff;text-decoration:none;overflow:hidden;padding:10px 0;font-family:'Libre Baskerville',Georgia,serif;font-weight:600;font-size:15px;line-height:1.4}#topbanner-upc .tb-track{display:inline-flex;white-space:nowrap;animation:tb-scroll 32s linear infinite;will-change:transform}#topbanner-upc .tb-msg{flex:0 0 auto;padding:0 2.5rem}#topbanner-upc:hover .tb-track{animation-play-state:paused}@keyframes tb-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}@media (prefers-reduced-motion:reduce){#topbanner-upc{text-align:center}#topbanner-upc .tb-track{animation:none;display:block}#topbanner-upc .tb-msg{display:none}#topbanner-upc .tb-msg:first-child{display:inline;padding:0 16px}}</style><a aria-label='New game: Border Watch · Can you spot New Zealand\'s 12 most unwanted pests? Play now →' href="https://biosecuritytraining.nz/unwanted-pests-challenge.html" id='topbanner-upc'><span class="tb-track" aria-hidden="true"><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span></span></a>
+
+  <nav>
+    <div class="nav-inner">
+      <a href="/" class="nav-logo">Biosecurity Training <span>NZ</span></a>
+      <ul class="nav-links">
+        <li><a href="https://biosecuritytraining.nz/start-your-career.html">Start Your Career</a></li>
+        <li><a href="https://biosecuritytraining.nz/articles/nz-biosecurity-what-every-business-needs-to-know.html">For Businesses</a></li>
+        <li><a href="https://biosecuritytraining.nz/articles/what-is-an-accredited-person-ap-new-zealand.html">Accredited Person</a></li>
+        <li><a href="https://biosecuritytraining.nz/articles/what-is-the-biosecurity-business-pledge.html">Business Pledge</a></li>
+        <li><a href="https://biosecuritytraining.nz/articles/qconz-ap-biosecurity-training-course.html">QCONZ Course</a></li>
+        <li><a href="https://biosecuritytraining.nz/articles/">Articles</a></li>
+        <li><a href="https://biosecuritytraining.nz/training.html">Training</a></li>
+      </ul>
+    </div>
+  </nav>
+
+    <div class="article-hero" style="background-image: linear-gradient(rgba(0,59,73,0.72), rgba(0,59,73,0.72)), url('/images/dairy-gate-sign-in-from-the-ute.webp'); background-position: center 55%;">
+    <div class="article-hero-inner">
+      <nav class="breadcrumb">
+        <a href="/">Home</a>
+        <span>&rsaquo;</span>
+        <a href="/articles/">Articles</a>
+        <span>&rsaquo;</span>
+        <span style="color: rgba(255,255,255,0.7);">Farm visitor sign in</span>
+      </nav>
+      <span class="article-kicker">On-farm biosecurity</span>
+      <h1>How to set up visitor sign in at your farm gate</h1>
+      <p class="lead" id="answer">DairyNZ, Beef + Lamb New Zealand and MPI all ask farmers to have visitors sign in at the gate. A farm visitor record holds who came on, when they arrived, when they left and how to contact them. You can run it as a book in a box on the gate post, or as a QR code people scan with their own phone.</p>
+    </div>
+  </div>
+
+  <div class="article-body">
+
+    <h2>What the industry guidance asks for</h2>
+    <p>DairyNZ's visitor biosecurity material asks for one clear entry point, biosecurity signage at that entry, and a visitor sign-in form that records who has come, when they arrived, and that they sign out when they leave (<a href="https://www.dairynz.co.nz/biosecurity/biosecurity-support/visitor-biosecurity-management" target="_blank" rel="noopener">DairyNZ</a>).</p>
+    <p>Its <a href="https://www.dairynz.co.nz/media/czcigou1/biosecurity-farm-plan-july-2026.pdf" target="_blank" rel="noopener">Biosecurity Farm Plan</a> goes a step further. It asks you to provide clear guidance on how to sign in or scan in and sign out or scan out, and to complete combined health and safety and biosecurity induction conversations with visitors and contractors at the entry point.</p>
+    <p>Beef + Lamb New Zealand's <a href="https://beeflambnz.com/knowledge-hub/PDF/biosecurity-farm-plan.pdf" target="_blank" rel="noopener">Biosecurity Farm Plan</a> sets out the same flow at a biosecurity and health and safety station: sign in, read the protocols, pick up the maps, sterilise boots and equipment, and sign out on the way through.</p>
+    <p>MPI tells visitors to change into clean boots or clean their footwear on arrival, then sign in and familiarise themselves with the farm's visitor requirements, particularly the biosecurity and health and safety ones (<a href="https://www.mpi.govt.nz/dmsdocument/67680/direct" target="_blank" rel="noopener">MPI</a>).</p>
+
+    <div class="callout">
+      <p class="callout-label">The gap</p>
+      <p>All three ask you to have people sign in, and none of them says how to set it up.</p>
+    </div>
+
+    <h2>The record does two jobs</h2>
+    <p>The biosecurity job is tracing. If something turns up on your farm, the record tells you who was on the property in the weeks before, and which farm they came from.</p>
+    <p>The second job is health and safety. Farms are workplaces, so workplace health and safety law applies on them (<a href="https://registers.worksafe.govt.nz/topic-and-industry/agriculture/keeping-safe-on-farms/managing-health-and-safety" target="_blank" rel="noopener">WorkSafe</a>). WorkSafe's guidance covers keeping workers, contractors, family and visitors safe, and says farmers must make sure work areas do not pose a risk to the health and safety of any person, including visitors (<a href="https://www.worksafe.govt.nz/topic-and-industry/agriculture/keeping-safe-on-farms/" target="_blank" rel="noopener">WorkSafe</a>). If the farm has to be cleared, the same record tells you who is still on it.</p>
+
+    <h2>What goes in a farm visitor record</h2>
+    <ul>
+      <li>Name and mobile number</li>
+      <li>Who they are on the farm to see</li>
+      <li>Time on and time off</li>
+      <li>Which part of the farm they are going to</li>
+      <li>The last farm they were on, and when</li>
+      <li>Vehicle registration if they are driving in</li>
+    </ul>
+    <p>DairyNZ suggests mapping your farm into red, orange and green zones, so the question about which part of the farm they are going to has something to point at (<a href="https://www.dairynz.co.nz/media/15bffb1q/biosecurity-visitor-management-plan.pdf" target="_blank" rel="noopener">DairyNZ</a>). It also asks you to display the visitor information at entry and exit points, and to make sure your staff know the rules about where visitors can go.</p>
+    <p>For anyone arriving from overseas, DairyNZ's rule is that a person who has visited a country with foot-and-mouth disease should stay away from susceptible animals for one week after arriving in New Zealand.</p>
+
+    <h2>A book in a box on the gate post</h2>
+    <p>A weatherproof box, a pad and a pen on a string is the cheapest way to do this, and on a lot of farms it is what is already there.</p>
+    <p>What it struggles with:</p>
+    <ul>
+      <li>People drive past it, especially in the rain</li>
+      <li>Handwriting at a gate in the wind is hard to read later</li>
+      <li>There is no way to see who is still on the farm without walking out to the box</li>
+      <li>Nobody signs out, so the times off are blank</li>
+      <li>Rain gets into the box and the pages go</li>
+    </ul>
+
+    <figure class="bt-figure">
+      <img src="/images/dairy-shed-farm-sitekey-gate-sign.webp" alt="A QR gate sign mounted beside a dairy shed, with farm rules and contact details printed on it" width="1200" height="675" loading="lazy">
+      <figcaption>A gate sign carries your hazards, your rules, your contacts and Emergency 111, with the QR code people scan to sign in. <a href="https://sitekey.nz/dairy-farm-sitekey-biosecurity-plan.html">See Farm SiteKey</a></figcaption>
+    </figure>
+
+    <h2>Scanning in with a phone</h2>
+    <p>This is the scan in that DairyNZ's plan asks you to give guidance on. A QR code goes on the gate sign. The person points their phone camera at it, your sign-in form opens in their browser, they answer your gate questions and sign in. A contractor who visits once downloads nothing.</p>
+    <p>What it gives you that the book does not:</p>
+    <ul>
+      <li>A list of who is on the farm right now, on your own phone</li>
+      <li>The answers to your gate questions kept against each visit</li>
+      <li>Contact details you can read</li>
+      <li>A sign out prompt, so the times off are filled in</li>
+    </ul>
+    <p>Queensland's agriculture department already points visitors at a farm check-in QR code and signage at the front gate telling them how to sign in (<a href="https://www.publications.qld.gov.au/dataset/f7717de5-6300-473f-9070-02e15f160363/resource/a42e4edd-4aa3-4acf-b5b9-dbd4fea22eb0/download/visitors-to-agriculture-properties-and-farms.pdf" target="_blank" rel="noopener">Queensland DAF</a>).</p>
+
+    <h2>The induction conversation at the gate</h2>
+    <p>DairyNZ asks for a combined health and safety and biosecurity induction with visitors and contractors at the entry point. On a busy farm that conversation does not always happen, because the person arrives while you are milking.</p>
+    <p>Putting it on the sign and into the sign-in questions covers the same ground without you being at the gate. Your hazards and your rules are printed where they are read. The questions ask what the visitor needs to confirm before they drive in, and their answers sit against the visit.</p>
+
+    <section class="bt-options">
+      <h2>Two ways to run it</h2>
+      <div class="bt-opt-grid">
+        <div class="bt-opt">
+          <p class="bt-opt-name">Paper</p>
+          <p class="bt-opt-price"><b>$0</b></p>
+          <ul>
+            <li>A weatherproof box, a pad and a pen at the gate</li>
+            <li>DairyNZ's visitor sign and visitor information displayed beside it</li>
+            <li>You retype or file the pages yourself</li>
+            <li>Who is on the farm is whatever the last page says</li>
+          </ul>
+          <a class="bt-btn bt-btn-ghost" style="color:#003B49 !important;border-color:#00B5AD" href="https://www.dairynz.co.nz/biosecurity/biosecurity-support/visitor-biosecurity-management" target="_blank" rel="noopener">DairyNZ visitor resources</a>
+        </div>
+        <div class="bt-opt bt-opt-main">
+          <p class="bt-opt-name">Farm SiteKey</p>
+          <p class="bt-opt-price"><b>$30</b> a month plus GST, 5&nbsp;month minimum</p>
+          <ul>
+            <li>QR sign in at every gate, on the person's own phone with no app</li>
+            <li>A printable gate sign with your hazards, rules, contacts and Emergency 111</li>
+            <li>Your own gate questions, with the answers kept against each visit</li>
+            <li>Who is on the farm right now, and an evacuation list</li>
+            <li>Contractor bookings, team meetings, incidents and near misses</li>
+            <li>The dairy biosecurity plan course included</li>
+          </ul>
+          <a class="bt-btn" href="https://farm.sitekey.nz/farms/signup">Sign up your farm</a>
+          <p class="bt-opt-note"><a href="https://sitekey.nz/dairy-farm-sitekey-biosecurity-plan.html">How Farm SiteKey works</a></p>
+        </div>
+      </div>
+    </section>
+
+    <p>Related: <a href="https://biosecuritytraining.nz/articles/how-to-write-a-dairy-farm-biosecurity-plan-nz.html">How to write a biosecurity plan for your dairy farm</a> and <a href="https://biosecuritytraining.nz/articles/what-goes-in-a-dairy-farm-biosecurity-plan-nz.html">What goes in a dairy farm biosecurity plan</a>.</p>
+
+    <h2>Common questions</h2>
+    <h3>Do farm visitors have to sign in by law?</h3>
+    <p>DairyNZ, Beef + Lamb New Zealand and MPI all ask for it as part of on-farm biosecurity. Separately, workplace health and safety law applies on farms, and a record of who was on the property is how you show what you did about the risk to them.</p>
+    <h3>How long should I keep the records?</h3>
+    <p>WorkSafe's guide to safety management systems says it is good practice to retain business-related records for seven years, apart from living documents that are continuously updated, and medical records, which it puts at ten years (<a href="https://registers.worksafe.govt.nz/topic-and-industry/agriculture/a-guide-to-developing-safety-management-systems" target="_blank" rel="noopener">WorkSafe</a>).</p>
+    <h3>Where do I get a farm visitor sign?</h3>
+    <p>DairyNZ supplies a visitor sign at dairynz.co.nz/visitor-sign. Farm SiteKey prints one per gate with your own hazards, rules and contacts on it, in A4 and A2.</p>
+    <h3>What if someone will not use their phone?</h3>
+    <p>Keep the book in the box as well, and run the two alongside each other.</p>
+
+  </div>
+
+<style>
+figcaption a{color:#0D8C84;font-weight:600;text-decoration:underline}
+figcaption a:hover{color:#003B49}
+.bt-promo{display:grid;grid-template-columns:42% 1fr;gap:0;background:#003B49;color:#fff;border-radius:14px;overflow:hidden;margin:34px 0 10px;box-shadow:0 12px 30px rgba(0,59,73,.18)}
+.bt-promo img{width:100%;height:100%;object-fit:cover;display:block;min-height:220px}
+.bt-promo-in{padding:24px 26px}
+.bt-promo-tag{font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#7fe0d9;margin:0 0 6px}
+.bt-promo .bt-promo-h{color:#fff;margin:0 0 10px;font-size:1.4rem;font-family:"Libre Baskerville",Georgia,serif;font-weight:700;line-height:1.25}
+.bt-promo p{color:#d7ecee}
+.bt-promo-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.bt-btn{display:inline-block;background:#00B5AD;color:#fff !important;font-weight:700;text-decoration:none;padding:12px 20px;border-radius:10px;transition:transform .15s,background .15s}
+.bt-btn:hover{background:#00968f;transform:translateY(-1px)}
+.bt-btn-ghost{background:transparent;border:2px solid #7fe0d9;color:#fff !important}
+.bt-btn-ghost:hover{background:rgba(127,224,217,.15)}
+.bt-figure{margin:26px 0 8px}
+.bt-figure img{width:100%;height:auto;border-radius:12px;display:block}
+.bt-figure figcaption{font-size:.95rem;color:#3d5560;margin-top:10px;line-height:1.55}
+.bt-options{margin:40px 0 30px}
+.bt-opt-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:14px}
+.bt-opt{background:#fff;border:1px solid #d5e6e8;border-radius:14px;padding:22px 22px 24px;display:flex;flex-direction:column}
+.bt-opt-main{border:2px solid #00B5AD;box-shadow:0 10px 26px rgba(0,181,173,.14)}
+.bt-opt-name{font-size:12px;font-weight:700;letter-spacing:1.3px;text-transform:uppercase;color:#007f79;margin:0 0 6px}
+.bt-opt-price{margin:0 0 10px;color:#3d5560}
+.bt-opt-price b{font-size:2.2rem;color:#003B49;margin-right:4px}
+.bt-opt ul{margin:0 0 18px;padding-left:20px;flex:1}
+.bt-opt li{margin-bottom:6px}
+.bt-opt .bt-btn{text-align:center}
+.bt-opt-note{font-size:.88rem;color:#55707a;margin:12px 0 0}
+@media (max-width:760px){.bt-promo{grid-template-columns:1fr}.bt-promo img{min-height:180px;max-height:220px}.bt-opt-grid{grid-template-columns:1fr}}
+.bt-progress{position:fixed;top:0;left:0;height:3px;width:100%;background:#00B5AD;transform:scaleX(0);transform-origin:0 50%;z-index:9999;pointer-events:none}
+.bt-rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;transition-delay:var(--bt-d,0s)}
+.bt-rv.bt-in{opacity:1;transform:none}
+.article-hero .lead{animation:bt-rise .8s ease both .15s}
+.article-hero h1{animation:bt-rise .8s ease both}
+@keyframes bt-rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.bt-rv{opacity:1;transform:none;transition:none}.article-hero .lead,.article-hero h1{animation:none}.bt-progress{display:none}}
+</style>
+<script>
+(function(){
+  var red=false;try{red=window.matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(e){}
+  if(red||!('IntersectionObserver' in window))return;
+  var els=[].slice.call(document.querySelectorAll('.article-body > h2, .article-body > h3, .article-body > p, .article-body > ul, .article-body > ol, .article-body > div, .article-body > aside'));
+  var prev=null,run=0;
+  els.forEach(function(el){
+    var r=el.getBoundingClientRect();if(r.top<innerHeight*0.9)return;
+    run=(prev&&el.previousElementSibling===prev)?Math.min(run+1,3):0;
+    el.style.setProperty('--bt-d',(run*0.06)+'s');el.classList.add('bt-rv');prev=el;
+  });
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('bt-in');io.unobserve(e.target);}});},{threshold:.08,rootMargin:'0px 0px -40px 0px'});
+  els.forEach(function(el){if(el.classList.contains('bt-rv'))io.observe(el);});
+  var bar=document.createElement('div');bar.className='bt-progress';bar.setAttribute('aria-hidden','true');document.body.appendChild(bar);
+  var t=false;function upd(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;bar.style.transform='scaleX('+(m>0?Math.min(1,h.scrollTop/m):0)+')';t=false;}
+  addEventListener('scroll',function(){if(!t){t=true;requestAnimationFrame(upd);}},{passive:true});upd();
+  addEventListener('scroll',function sw(){if(innerHeight+pageYOffset>=document.body.offsetHeight-4){els.forEach(function(el){el.classList.add('bt-in');});removeEventListener('scroll',sw);}},{passive:true});
+})();
+</script>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">Biosecurity Training <span>NZ</span></div>
+
+      <div class="footer-links">
+        <a href="https://biosecuritytraining.nz/start-your-career.html">Start Your Career</a>
+        <a href="/">Home</a>
+        <a href="https://biosecuritytraining.nz/articles/nz-biosecurity-what-every-business-needs-to-know.html">For Businesses</a>
+        <a href="https://biosecuritytraining.nz/articles/what-is-the-biosecurity-business-pledge.html">Business Pledge</a>
+        <a href="https://capabilitysolutions.co.nz/free-pre-employment-bundle.html" target="_blank" rel="noopener">Free Courses</a>
+      </div>
+      <p>&copy; 2026 Biosecurity Training NZ.</p>
+    </div>
+  </footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to set up visitor sign in at your farm gate",
+  "description": "What goes in a farm visitor record, what DairyNZ, Beef + Lamb and MPI ask for at the gate, and the two ways to run it on a New Zealand farm: a book on the gate post or a QR code people scan.",
+  "url": "https://biosecuritytraining.nz/articles/how-to-set-up-farm-visitor-sign-in-nz.html",
+  "datePublished": "2026-12-08",
+  "dateModified": "2026-12-08",
+  "author": {
+    "@type": "Person",
+    "name": "Gordon Findlay",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Findlay and Co (Capability Solutions)"
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Biosecurity Training NZ",
+    "url": "https://biosecuritytraining.nz"
+  },
+  "inLanguage": "en-NZ",
+  "image": "https://biosecuritytraining.nz/images/dairy-gate-sign-in-from-the-ute.jpg",
+  "mainEntityOfPage": "https://biosecuritytraining.nz/articles/how-to-set-up-farm-visitor-sign-in-nz.html",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "#answer"
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://biosecuritytraining.nz/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Articles",
+      "item": "https://biosecuritytraining.nz/articles/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "How to set up visitor sign in at your farm gate",
+      "item": "https://biosecuritytraining.nz/articles/how-to-set-up-farm-visitor-sign-in-nz.html"
+    }
+  ]
+}
+</script>
+
+<!-- CCOS mobile hamburger nav -->
+<style id="pw-nav-style">.pw-hamburger{ display:none; background:none; border:none; cursor:pointer; padding:8px; width:44px; height:44px; -webkit-tap-highlight-color:transparent; }
+.pw-hamburger span{ display:block; width:24px; height:2px; background:#fff; margin:5px auto; border-radius:2px; transition:transform .25s ease, opacity .2s ease; }
+.pw-hamburger.pw-active span:nth-child(1){ transform:translateY(7px) rotate(45deg); }
+.pw-hamburger.pw-active span:nth-child(2){ opacity:0; }
+.pw-hamburger.pw-active span:nth-child(3){ transform:translateY(-7px) rotate(-45deg); }
+@media (max-width:768px){
+  nav{ position:relative; }
+  nav .nav-inner{ position:static; }
+  .pw-hamburger{ display:block; }
+  .nav-links{ position:absolute; top:64px; left:0; right:0; flex-direction:column; background:#003B49; padding:6px 0; gap:0; box-shadow:0 10px 24px rgba(0,0,0,.35); z-index:200; }
+  .nav-links.pw-open{ display:flex; }
+  .nav-links a{ padding:13px 22px; display:block; font-size:1rem; }
+}</style>
+<script>
+(function initBioNav(){
+  function boot(){
+    var nav=document.querySelector('nav'); if(!nav) return;
+    var inner=nav.querySelector('.nav-inner'); var links=nav.querySelector('.nav-links');
+    if(!inner||!links||inner.querySelector('.pw-hamburger')) return;
+    var btn=document.createElement('button'); btn.className='pw-hamburger'; btn.type='button';
+    btn.setAttribute('aria-label','Menu'); btn.setAttribute('aria-expanded','false');
+    btn.innerHTML='<span></span><span></span><span></span>';
+    inner.appendChild(btn);
+    btn.addEventListener('click',function(){ var o=links.classList.toggle('pw-open'); btn.classList.toggle('pw-active',o); btn.setAttribute('aria-expanded',o?'true':'false'); });
+    links.addEventListener('click',function(e){ if(e.target.tagName==='A'){ links.classList.remove('pw-open'); btn.classList.remove('pw-active'); btn.setAttribute('aria-expanded','false'); } });
+  }
+  if(document.readyState!=='loading') boot(); else document.addEventListener('DOMContentLoaded', boot);
+})();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do farm visitors have to sign in by law?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "DairyNZ, Beef + Lamb New Zealand and MPI all ask for it as part of on-farm biosecurity. Separately, workplace health and safety law applies on farms, and a record of who was on the property is how you show what you did about the risk to them."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long should I keep farm visitor records?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "WorkSafe's guide to safety management systems says it is good practice to retain business-related records for seven years, apart from living documents that are continuously updated, and medical records, which it puts at ten years."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where do I get a farm visitor sign?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "DairyNZ supplies a visitor sign at dairynz.co.nz/visitor-sign. Farm SiteKey prints one per gate with your own hazards, rules and contacts on it, in A4 and A2."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if someone will not use their phone?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Keep the book in the box as well. The two run alongside each other, and most people scan."
+      }
+    }
+  ]
+}
+</script>
