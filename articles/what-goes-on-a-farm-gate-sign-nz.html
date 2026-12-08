@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+  <meta charset="UTF-8">
+  <link rel="canonical" href="https://biosecuritytraining.nz/articles/what-goes-on-a-farm-gate-sign-nz.html">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What to put on your farm gate sign | Biosecurity Training NZ</title>
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <meta name="description" content="What goes on a farm gate sign in New Zealand, what DairyNZ asks for, what the sign has to carry for health and safety, and how farmers here are adding a QR code so visitors sign in from the gate.">
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --primary: #00B5AD;
+      --primary-soft: rgba(0, 181, 173, 0.10);
+      --secondary: #003B49;
+      --heading-text: #003B49;
+      --body-text: #4a4a4a;
+      --bg-light: #ffffff;
+      --bg-offset: #f2f7f7;
+      --radius: 12px;
+    }
+    body { font-family: 'Source Sans Pro', sans-serif; color: var(--body-text); background: var(--bg-light); line-height: 1.7; }
+
+    nav { background: var(--secondary); padding: 0 24px; position: sticky; top: 0; z-index: 100; }
+    .nav-inner { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; height: 64px; }
+    .nav-logo { color: #fff; font-family: 'Libre Baskerville', serif; font-size: 1.1rem; font-weight: 700; text-decoration: none; }
+    .nav-logo span { color: var(--primary); }
+    .nav-links { display: flex; gap: 24px; list-style: none; }
+    .nav-links a { color: rgba(255,255,255,0.8); text-decoration: none; font-size: 0.92rem; font-weight: 600; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--primary); }
+
+    .article-hero { background:
+    linear-gradient(rgba(0,59,73,0.75), rgba(0,59,73,0.75)),
+    url('/images/hero-accredited-person-ap.webp') center/cover no-repeat; padding: 72px 24px 60px; }
+    .article-hero-inner { max-width: 760px; margin: 0 auto; }
+    .breadcrumb { display: flex; align-items: center; gap: 8px; margin-bottom: 20px; font-size: 0.85rem; }
+    .breadcrumb a { color: rgba(255,255,255,0.6); text-decoration: none; transition: color 0.2s; }
+    .breadcrumb a:hover { color: var(--primary); }
+    .breadcrumb span { color: rgba(255,255,255,0.35); }
+    .article-kicker { display: inline-block; background: var(--primary-soft); border: 1px solid var(--primary); color: var(--primary); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 4px 12px; border-radius: 100px; margin-bottom: 18px; }
+    .article-hero h1 { font-family: 'Libre Baskerville', serif; font-size: clamp(1.8rem, 4vw, 2.6rem); color: #fff; line-height: 1.2; margin-bottom: 16px; }
+    .article-hero .lead { font-size: 1.12rem; color: rgba(255,255,255,0.78); line-height: 1.7; }
+
+    .article-body { max-width: 760px; margin: 0 auto; padding: 56px 24px 72px; }
+    .article-body h2 { font-family: 'Libre Baskerville', serif; font-size: 1.55rem; color: var(--heading-text); margin: 48px 0 16px; line-height: 1.3; }
+    .article-body h2:first-child { margin-top: 0; }
+    .article-body h3 { font-family: 'Libre Baskerville', serif; font-size: 1.2rem; color: var(--heading-text); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 18px; font-size: 1.05rem; }
+    .article-body ul, .article-body ol { margin: 0 0 18px 24px; font-size: 1.05rem; }
+    .article-body li { margin-bottom: 8px; }
+    .article-body p a, .article-body li a { color: var(--primary); font-weight: 600; }
+
+    .callout { background: var(--bg-offset); border-left: 4px solid var(--primary); border-radius: 0 var(--radius) var(--radius) 0; padding: 20px 24px; margin: 32px 0; }
+    .callout-label { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--primary); margin-bottom: 8px; }
+    .callout p { margin: 0; font-size: 1rem; }
+
+    .key-takeaway { background: var(--secondary); border-radius: var(--radius); padding: 28px 32px; margin: 40px 0; }
+    .key-takeaway .callout-label { color: var(--primary); }
+    .key-takeaway p { color: rgba(255,255,255,0.85); margin: 0; font-size: 1.05rem; }
+
+    .step-list { list-style: none; margin: 0 0 24px; counter-reset: steps; }
+    .step-list li {
+      counter-increment: steps;
+      padding: 16px 16px 16px 60px;
+      position: relative;
+      background: var(--bg-offset);
+      border-radius: var(--radius);
+      margin-bottom: 12px;
+      font-size: 1.02rem;
+    }
+    .step-list li::before {
+      content: counter(steps);
+      position: absolute;
+      left: 18px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 30px;
+      height: 30px;
+      background: var(--primary);
+      color: #fff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.88rem;
+    }
+    .step-list li strong { color: var(--heading-text); }
+
+    .cta-block { background: linear-gradient(135deg, var(--secondary), #005a6b); border-radius: var(--radius); padding: 36px 32px; margin: 48px 0; text-align: center; }
+    .cta-block h3 { font-family: 'Libre Baskerville', serif; color: #fff; font-size: 1.4rem; margin-bottom: 10px; }
+    .cta-block p { color: rgba(255,255,255,0.75); margin-bottom: 24px; font-size: 1rem; }
+    .btn { display: inline-block; padding: 13px 26px; border-radius: 100px; font-family: 'Source Sans Pro', sans-serif; font-size: 0.98rem; font-weight: 700; text-decoration: none; transition: all 0.2s; margin: 6px; }
+    .cta-block .btn-primary { background: var(--primary); color: #fff; }
+    .cta-block .btn-primary:hover { background: #009a93; transform: translateY(-1px); }
+    .cta-block .btn-outline-light { background: transparent; color: #fff; border: 2px solid rgba(255,255,255,0.45); }
+    .cta-block .btn-outline-light:hover { border-color: #fff; transform: translateY(-1px); }
+
+    .article-nav { display: flex; gap: 16px; margin-top: 56px; padding-top: 32px; border-top: 1px solid rgba(0,59,73,0.1); flex-wrap: wrap; }
+    .article-nav a { flex: 1; min-width: 200px; background: var(--bg-offset); border-radius: var(--radius); padding: 18px 20px; text-decoration: none; transition: box-shadow 0.2s; }
+    .article-nav a:hover { box-shadow: 0 4px 16px rgba(0,59,73,0.1); }
+    .article-nav .nav-dir { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--primary); font-weight: 700; margin-bottom: 4px; }
+    .article-nav .nav-title { font-family: 'Libre Baskerville', serif; font-size: 1rem; color: var(--heading-text); }
+
+    footer { background: var(--secondary); padding: 40px 24px 28px; text-align: center; }
+    .footer-inner { max-width: 700px; margin: 0 auto; }
+    .footer-logo { font-family: 'Libre Baskerville', serif; font-size: 1.1rem; color: #fff; font-weight: 700; margin-bottom: 10px; }
+    .footer-logo span { color: var(--primary); }
+    footer p { color: rgba(255,255,255,0.5); font-size: 0.85rem; margin-bottom: 6px; }
+    .footer-links { display: flex; gap: 18px; justify-content: center; margin: 16px 0; flex-wrap: wrap; }
+    .footer-links a { color: rgba(255,255,255,0.55); font-size: 0.85rem; text-decoration: none; transition: color 0.2s; }
+    .footer-links a:hover { color: var(--primary); }
+
+    @media (max-width: 640px) { .nav-links { display: none; } }
+  </style>
+  <meta property="og:type" content="article">
+  <meta property="article:author" content="Gordon Findlay">
+  <meta property="article:modified_time" content="2026-11-23">
+  <meta property="article:published_time" content="2026-11-19">
+  <meta property="og:title" content="How to write a biosecurity plan for your dairy farm">
+  <meta property="og:description" content="How to write an on-farm biosecurity plan for a New Zealand dairy farm, step by step, using DairyNZ and MPI guidance: your map, what arrives and leaves, the risks, goals and who does what.">
+  <meta property="og:image" content="https://biosecuritytraining.nz/images/hero-dairy-farm-biosecurity-plan.jpg">
+  <meta property="og:url" content="https://biosecuritytraining.nz/articles/what-goes-on-a-farm-gate-sign-nz.html">
+  <meta property="og:site_name" content="Biosecurity Training NZ">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://biosecuritytraining.nz/images/hero-dairy-farm-biosecurity-plan.jpg">
+  <meta name="twitter:title" content="How to write a biosecurity plan for your dairy farm">
+  <meta name="twitter:description" content="How to write an on-farm biosecurity plan for a New Zealand dairy farm, step by step, using DairyNZ and MPI guidance: your map, what arrives and leaves, the risks, goals and who does what.">
+</head>
+<body><style>#topbanner-upc{display:block;background:#00B5AD;color:#fff;text-decoration:none;overflow:hidden;padding:10px 0;font-family:'Libre Baskerville',Georgia,serif;font-weight:600;font-size:15px;line-height:1.4}#topbanner-upc .tb-track{display:inline-flex;white-space:nowrap;animation:tb-scroll 32s linear infinite;will-change:transform}#topbanner-upc .tb-msg{flex:0 0 auto;padding:0 2.5rem}#topbanner-upc:hover .tb-track{animation-play-state:paused}@keyframes tb-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}@media (prefers-reduced-motion:reduce){#topbanner-upc{text-align:center}#topbanner-upc .tb-track{animation:none;display:block}#topbanner-upc .tb-msg{display:none}#topbanner-upc .tb-msg:first-child{display:inline;padding:0 16px}}</style><a aria-label='New game: Border Watch · Can you spot New Zealand\'s 12 most unwanted pests? Play now →' href="https://biosecuritytraining.nz/unwanted-pests-challenge.html" id='topbanner-upc'><span class="tb-track" aria-hidden="true"><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span></span></a>
+
+  <nav>
+    <div class="nav-inner">
+      <a href="/" class="nav-logo">Biosecurity Training <span>NZ</span></a>
+      <ul class="nav-links">
+        <li><a href="https://biosecuritytraining.nz/start-your-career.html">Start Your Career</a></li>
+        <li><a href="https://biosecuritytraining.nz/articles/nz-biosecurity-what-every-business-needs-to-know.html">For Businesses</a></li>
+        <li><a href="https://biosecuritytraining.nz/articles/what-is-an-accredited-person-ap-new-zealand.html">Accredited Person</a></li>
+        <li><a href="https://biosecuritytraining.nz/articles/what-is-the-biosecurity-business-pledge.html">Business Pledge</a></li>
+        <li><a href="https://biosecuritytraining.nz/articles/qconz-ap-biosecurity-training-course.html">QCONZ Course</a></li>
+        <li><a href="https://biosecuritytraining.nz/articles/">Articles</a></li>
+        <li><a href="https://biosecuritytraining.nz/training.html">Training</a></li>
+      </ul>
+    </div>
+  </nav>
+
+    <div class="article-hero" style="background-image: linear-gradient(rgba(0,59,73,0.72), rgba(0,59,73,0.72)), url('/images/dairy-shed-farm-sitekey-gate-sign.webp'); background-position: center 50%;">
+    <div class="article-hero-inner">
+      <nav class="breadcrumb">
+        <a href="/">Home</a>
+        <span>&rsaquo;</span>
+        <a href="/articles/">Articles</a>
+        <span>&rsaquo;</span>
+        <span style="color: rgba(255,255,255,0.7);">Farm gate sign</span>
+      </nav>
+      <span class="article-kicker">On-farm biosecurity</span>
+      <h1>What to put on your farm gate sign</h1>
+      <p class="lead" id="answer">A farm gate sign tells a visitor to stop, who to contact before they come in, and what you expect of them. New Zealand sets no required wording, so what goes on it is your call. DairyNZ supplies a free visitor sign, and a farm with its own hazards and contacts usually needs more than the generic one.</p>
+    </div>
+  </div>
+
+  <div class="article-body">
+
+    <h2>What DairyNZ asks for</h2>
+    <p>DairyNZ's Biosecurity Farm Plan says biosecurity signs should be visible and easy to follow, and should include relevant contact details for visitors. It points farmers at a free visitor sign at dairynz.co.nz/visitor-sign (<a href="https://www.dairynz.co.nz/media/czcigou1/biosecurity-farm-plan-july-2026.pdf" target="_blank" rel="noopener">DairyNZ</a>).</p>
+    <p>The signage sits alongside two other things in the same plan: one clear entry point, and a visitor sign-in form recording who came, when they arrived and when they left (<a href="https://www.dairynz.co.nz/biosecurity/biosecurity-support/visitor-biosecurity-management" target="_blank" rel="noopener">DairyNZ</a>). A visitor finds out about both from the sign.</p>
+    <p>DairyNZ also asks you to display the visitor information at entry and exit points, and suggests a sign at the entrance so visitors contact you before they come in.</p>
+
+    <h2>The sign carries health and safety as well</h2>
+    <p>Farms are workplaces, so workplace health and safety law applies on them (<a href="https://registers.worksafe.govt.nz/topic-and-industry/agriculture/keeping-safe-on-farms/managing-health-and-safety" target="_blank" rel="noopener">WorkSafe</a>). WorkSafe asks whether everyone on the farm knows what to do in an emergency and whether there is a list of emergency contact numbers (<a href="https://worksafe.govt.nz/dmsdocument/1637-farm-health-and-safety-management-self-assessment-table" target="_blank" rel="noopener">WorkSafe</a>). Its <a href="https://worksafe.govt.nz/dmsdocument/65-on-farm-emergency-plan" target="_blank" rel="noopener">On Farm Emergency Plan</a> template records the farm assembly area, the farm location description and the house GPS coordinates. A contractor who has never been on the place before reads none of that unless it is at the gate.</p>
+    <p>Beef + Lamb New Zealand's Biosecurity Farm Plan combines the two. Its template builds induction processes for the farm gate, and says the biosecurity protocols have been combined with health and safety induction protocols (<a href="https://beeflambnz.com/knowledge-hub/PDF/biosecurity-farm-plan.pdf" target="_blank" rel="noopener">Beef + Lamb NZ</a>).</p>
+
+    <h2>What to put on it</h2>
+    <ul>
+      <li>Stop, or Do not enter without contacting us first</li>
+      <li>The farm name and a mobile number that gets answered</li>
+      <li>How to sign in, and where</li>
+      <li>Clean on, clean off: boots, vehicles and gear clean before they come through</li>
+      <li>Where to park, and which parts of the farm are off limits</li>
+      <li>Your two or three real hazards, named</li>
+      <li>The assembly point</li>
+      <li>Emergency 111</li>
+    </ul>
+    <p>On the clean on, clean off line, MPI tells visitors to change into clean boots or clean their footwear on arrival, then sign in and familiarise themselves with the farm's requirements (<a href="https://www.mpi.govt.nz/dmsdocument/67680/direct" target="_blank" rel="noopener">MPI</a>).</p>
+    <p>Keep the hazards to the ones a visitor can actually run into on the way from the gate to where they are going, which on most farms is two or three.</p>
+
+    <h2>Size, placement and upkeep</h2>
+    <p>New Zealand sets no required size or wording for a farm biosecurity sign. Australia has gone further, and its conventions are a reasonable reference. Farm Biosecurity's gate sign template is 900mm by 600mm, and its advice is that signs be clear, visible and well maintained, carrying simple messages such as do not enter the farm without prior approval (<a href="https://www.farmbiosecurity.com.au/essentials/people-vehicles-equipment/" target="_blank" rel="noopener">Farm Biosecurity</a>).</p>
+    <p>In New South Wales the sign does legal work that it does not do here. A compliant sign is what brings a property under the biosecurity management plan trespass provisions (<a href="https://www.dpi.nsw.gov.au/biosecurity/your-role-in-biosecurity/primary-producers/biosecurity-management-plan" target="_blank" rel="noopener">NSW DPI</a>). In New Zealand the sign sets expectations and carries no equivalent legal weight.</p>
+    <p>Put one at every entrance a vehicle can use, not only the main gate. DairyNZ's advice on entry points is the fewer the better, with the others closed off.</p>
+
+    <figure class="bt-figure">
+      <img src="/images/dairy-gate-sign-in-from-the-ute.webp" alt="A visitor scanning a farm gate sign from the window of a ute" width="1200" height="675" loading="lazy">
+      <figcaption>A QR code on the sign means the visitor signs in from the ute before they drive through. <a href="https://sitekey.nz/dairy-farm-sitekey-biosecurity-plan.html">See Farm SiteKey</a></figcaption>
+    </figure>
+
+    <h2>Adding a QR code</h2>
+    <p>DairyNZ's plan asks farmers to provide clear guidance on how to sign in or scan in and sign out or scan out. A QR code on the sign is how the scan in happens. The visitor points their phone camera at it, your form opens in their browser, and they answer your gate questions before they drive in.</p>
+    <p>Queensland has already built this into its official templates, with a biosecurity management plan QR template and a farm check-in sign that attaches to an existing gate sign (<a href="https://www.daf.qld.gov.au/business-priorities/biosecurity/policy-legislation-regulation/biosecurity-planning/developing-plans-and-signage-templates" target="_blank" rel="noopener">Queensland DAF</a>). Its advice to visitors is to look for the check-in QR code at the front gate (<a href="https://www.publications.qld.gov.au/dataset/f7717de5-6300-473f-9070-02e15f160363/resource/a42e4edd-4aa3-4acf-b5b9-dbd4fea22eb0/download/visitors-to-agriculture-properties-and-farms.pdf" target="_blank" rel="noopener">Queensland DAF</a>).</p>
+    <p>Nothing here stops a New Zealand farm doing the same. The code goes on the sign you already have, or on the one you print next.</p>
+
+    <section class="bt-options">
+      <h2>Two ways to get a sign</h2>
+      <div class="bt-opt-grid">
+        <div class="bt-opt">
+          <p class="bt-opt-name">The DairyNZ visitor sign</p>
+          <p class="bt-opt-price"><b>Free</b></p>
+          <ul>
+            <li>The standard wording, ready to put up</li>
+            <li>Room to add your contact number</li>
+            <li>No hazards, assembly point or sign in on it</li>
+            <li>Order it from dairynz.co.nz/visitor-sign</li>
+          </ul>
+          <a class="bt-btn bt-btn-ghost" style="color:#003B49 !important;border-color:#00B5AD" href="https://www.dairynz.co.nz/biosecurity/biosecurity-support/visitor-biosecurity-management" target="_blank" rel="noopener">DairyNZ visitor resources</a>
+        </div>
+        <div class="bt-opt bt-opt-main">
+          <p class="bt-opt-name">Farm SiteKey</p>
+          <p class="bt-opt-price"><b>$30</b> a month plus GST, 5&nbsp;month minimum</p>
+          <ul>
+            <li>A printable sign per gate with your own hazards, rules and contacts</li>
+            <li>Your assembly point and Emergency 111 on it</li>
+            <li>A QR code that opens your sign in form</li>
+            <li>A4 and A2, printed by whichever sign writer you use</li>
+            <li>Who is on the farm right now, and an evacuation list</li>
+            <li>The dairy biosecurity plan course included</li>
+          </ul>
+          <a class="bt-btn" href="https://farm.sitekey.nz/farms/signup">Sign up your farm</a>
+          <p class="bt-opt-note"><a href="https://sitekey.nz/dairy-farm-sitekey-biosecurity-plan.html">How Farm SiteKey works</a></p>
+        </div>
+      </div>
+    </section>
+
+    <p>Related: <a href="https://biosecuritytraining.nz/articles/how-to-set-up-farm-visitor-sign-in-nz.html">How to set up visitor sign in at your farm gate</a> and <a href="https://biosecuritytraining.nz/articles/how-to-write-a-dairy-farm-biosecurity-plan-nz.html">How to write a biosecurity plan for your dairy farm</a>.</p>
+
+    <h2>Common questions</h2>
+    <h3>Is a farm biosecurity sign required by law in New Zealand?</h3>
+    <p>No. DairyNZ and Beef + Lamb New Zealand both ask for one as part of on-farm biosecurity, and MPI's visitor advice assumes it is there. Parts of Australia do require compliant signage, which is where most of the detailed sign guidance online comes from.</p>
+    <h3>How big should the sign be?</h3>
+    <p>New Zealand sets no size. Farm Biosecurity in Australia uses 900mm by 600mm for its gate sign template, which is large enough to read from a vehicle.</p>
+    <h3>Where do I get a free one?</h3>
+    <p>DairyNZ supplies a visitor sign at dairynz.co.nz/visitor-sign.</p>
+    <h3>Can I put a QR code on my own sign?</h3>
+    <p>Yes. Queensland's agriculture department already publishes a check-in QR template that attaches to an existing gate sign, and nothing in New Zealand prevents the same approach.</p>
+
+  </div>
+
+<style>
+figcaption a{color:#0D8C84;font-weight:600;text-decoration:underline}
+figcaption a:hover{color:#003B49}
+.bt-promo{display:grid;grid-template-columns:42% 1fr;gap:0;background:#003B49;color:#fff;border-radius:14px;overflow:hidden;margin:34px 0 10px;box-shadow:0 12px 30px rgba(0,59,73,.18)}
+.bt-promo img{width:100%;height:100%;object-fit:cover;display:block;min-height:220px}
+.bt-promo-in{padding:24px 26px}
+.bt-promo-tag{font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#7fe0d9;margin:0 0 6px}
+.bt-promo .bt-promo-h{color:#fff;margin:0 0 10px;font-size:1.4rem;font-family:"Libre Baskerville",Georgia,serif;font-weight:700;line-height:1.25}
+.bt-promo p{color:#d7ecee}
+.bt-promo-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.bt-btn{display:inline-block;background:#00B5AD;color:#fff !important;font-weight:700;text-decoration:none;padding:12px 20px;border-radius:10px;transition:transform .15s,background .15s}
+.bt-btn:hover{background:#00968f;transform:translateY(-1px)}
+.bt-btn-ghost{background:transparent;border:2px solid #7fe0d9;color:#fff !important}
+.bt-btn-ghost:hover{background:rgba(127,224,217,.15)}
+.bt-figure{margin:26px 0 8px}
+.bt-figure img{width:100%;height:auto;border-radius:12px;display:block}
+.bt-figure figcaption{font-size:.95rem;color:#3d5560;margin-top:10px;line-height:1.55}
+.bt-options{margin:40px 0 30px}
+.bt-opt-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:14px}
+.bt-opt{background:#fff;border:1px solid #d5e6e8;border-radius:14px;padding:22px 22px 24px;display:flex;flex-direction:column}
+.bt-opt-main{border:2px solid #00B5AD;box-shadow:0 10px 26px rgba(0,181,173,.14)}
+.bt-opt-name{font-size:12px;font-weight:700;letter-spacing:1.3px;text-transform:uppercase;color:#007f79;margin:0 0 6px}
+.bt-opt-price{margin:0 0 10px;color:#3d5560}
+.bt-opt-price b{font-size:2.2rem;color:#003B49;margin-right:4px}
+.bt-opt ul{margin:0 0 18px;padding-left:20px;flex:1}
+.bt-opt li{margin-bottom:6px}
+.bt-opt .bt-btn{text-align:center}
+.bt-opt-note{font-size:.88rem;color:#55707a;margin:12px 0 0}
+@media (max-width:760px){.bt-promo{grid-template-columns:1fr}.bt-promo img{min-height:180px;max-height:220px}.bt-opt-grid{grid-template-columns:1fr}}
+.bt-progress{position:fixed;top:0;left:0;height:3px;width:100%;background:#00B5AD;transform:scaleX(0);transform-origin:0 50%;z-index:9999;pointer-events:none}
+.bt-rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;transition-delay:var(--bt-d,0s)}
+.bt-rv.bt-in{opacity:1;transform:none}
+.article-hero .lead{animation:bt-rise .8s ease both .15s}
+.article-hero h1{animation:bt-rise .8s ease both}
+@keyframes bt-rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.bt-rv{opacity:1;transform:none;transition:none}.article-hero .lead,.article-hero h1{animation:none}.bt-progress{display:none}}
+</style>
+<script>
+(function(){
+  var red=false;try{red=window.matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(e){}
+  if(red||!('IntersectionObserver' in window))return;
+  var els=[].slice.call(document.querySelectorAll('.article-body > h2, .article-body > h3, .article-body > p, .article-body > ul, .article-body > ol, .article-body > div, .article-body > aside'));
+  var prev=null,run=0;
+  els.forEach(function(el){
+    var r=el.getBoundingClientRect();if(r.top<innerHeight*0.9)return;
+    run=(prev&&el.previousElementSibling===prev)?Math.min(run+1,3):0;
+    el.style.setProperty('--bt-d',(run*0.06)+'s');el.classList.add('bt-rv');prev=el;
+  });
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('bt-in');io.unobserve(e.target);}});},{threshold:.08,rootMargin:'0px 0px -40px 0px'});
+  els.forEach(function(el){if(el.classList.contains('bt-rv'))io.observe(el);});
+  var bar=document.createElement('div');bar.className='bt-progress';bar.setAttribute('aria-hidden','true');document.body.appendChild(bar);
+  var t=false;function upd(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;bar.style.transform='scaleX('+(m>0?Math.min(1,h.scrollTop/m):0)+')';t=false;}
+  addEventListener('scroll',function(){if(!t){t=true;requestAnimationFrame(upd);}},{passive:true});upd();
+  addEventListener('scroll',function sw(){if(innerHeight+pageYOffset>=document.body.offsetHeight-4){els.forEach(function(el){el.classList.add('bt-in');});removeEventListener('scroll',sw);}},{passive:true});
+})();
+</script>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">Biosecurity Training <span>NZ</span></div>
+
+      <div class="footer-links">
+        <a href="https://biosecuritytraining.nz/start-your-career.html">Start Your Career</a>
+        <a href="/">Home</a>
+        <a href="https://biosecuritytraining.nz/articles/nz-biosecurity-what-every-business-needs-to-know.html">For Businesses</a>
+        <a href="https://biosecuritytraining.nz/articles/what-is-the-biosecurity-business-pledge.html">Business Pledge</a>
+        <a href="https://capabilitysolutions.co.nz/free-pre-employment-bundle.html" target="_blank" rel="noopener">Free Courses</a>
+      </div>
+      <p>&copy; 2026 Biosecurity Training NZ.</p>
+    </div>
+  </footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "What to put on your farm gate sign",
+  "description": "What goes on a farm gate sign in New Zealand, what DairyNZ asks for, what the sign has to carry for health and safety, and how farmers here are adding a QR code so visitors sign in from the gate.",
+  "url": "https://biosecuritytraining.nz/articles/what-goes-on-a-farm-gate-sign-nz.html",
+  "datePublished": "2026-12-08",
+  "dateModified": "2026-12-08",
+  "author": {
+    "@type": "Person",
+    "name": "Gordon Findlay",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Findlay and Co (Capability Solutions)"
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Biosecurity Training NZ",
+    "url": "https://biosecuritytraining.nz"
+  },
+  "inLanguage": "en-NZ",
+  "image": "https://biosecuritytraining.nz/images/dairy-shed-farm-sitekey-gate-sign.jpg",
+  "mainEntityOfPage": "https://biosecuritytraining.nz/articles/what-goes-on-a-farm-gate-sign-nz.html",
+  "speakable": { "@type": "SpeakableSpecification", "cssSelector": [ "#answer" ] }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://biosecuritytraining.nz/" },
+    { "@type": "ListItem", "position": 2, "name": "Articles", "item": "https://biosecuritytraining.nz/articles/" },
+    { "@type": "ListItem", "position": 3, "name": "What to put on your farm gate sign", "item": "https://biosecuritytraining.nz/articles/what-goes-on-a-farm-gate-sign-nz.html" }
+  ]
+}
+</script>
+
+<!-- CCOS mobile hamburger nav -->
+<style id="pw-nav-style">.pw-hamburger{ display:none; background:none; border:none; cursor:pointer; padding:8px; width:44px; height:44px; -webkit-tap-highlight-color:transparent; }
+.pw-hamburger span{ display:block; width:24px; height:2px; background:#fff; margin:5px auto; border-radius:2px; transition:transform .25s ease, opacity .2s ease; }
+.pw-hamburger.pw-active span:nth-child(1){ transform:translateY(7px) rotate(45deg); }
+.pw-hamburger.pw-active span:nth-child(2){ opacity:0; }
+.pw-hamburger.pw-active span:nth-child(3){ transform:translateY(-7px) rotate(-45deg); }
+@media (max-width:768px){
+  nav{ position:relative; }
+  nav .nav-inner{ position:static; }
+  .pw-hamburger{ display:block; }
+  .nav-links{ position:absolute; top:64px; left:0; right:0; flex-direction:column; background:#003B49; padding:6px 0; gap:0; box-shadow:0 10px 24px rgba(0,0,0,.35); z-index:200; }
+  .nav-links.pw-open{ display:flex; }
+  .nav-links a{ padding:13px 22px; display:block; font-size:1rem; }
+}</style>
+<script>
+(function initBioNav(){
+  function boot(){
+    var nav=document.querySelector('nav'); if(!nav) return;
+    var inner=nav.querySelector('.nav-inner'); var links=nav.querySelector('.nav-links');
+    if(!inner||!links||inner.querySelector('.pw-hamburger')) return;
+    var btn=document.createElement('button'); btn.className='pw-hamburger'; btn.type='button';
+    btn.setAttribute('aria-label','Menu'); btn.setAttribute('aria-expanded','false');
+    btn.innerHTML='<span></span><span></span><span></span>';
+    inner.appendChild(btn);
+    btn.addEventListener('click',function(){ var o=links.classList.toggle('pw-open'); btn.classList.toggle('pw-active',o); btn.setAttribute('aria-expanded',o?'true':'false'); });
+    links.addEventListener('click',function(e){ if(e.target.tagName==='A'){ links.classList.remove('pw-open'); btn.classList.remove('pw-active'); btn.setAttribute('aria-expanded','false'); } });
+  }
+  if(document.readyState!=='loading') boot(); else document.addEventListener('DOMContentLoaded', boot);
+})();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Is a farm biosecurity sign required by law in New Zealand?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. DairyNZ and Beef + Lamb New Zealand both ask for one as part of on-farm biosecurity, and MPI's visitor advice assumes it is there. Parts of Australia do require compliant signage, which is where most of the detailed sign guidance online comes from." } },
+    { "@type": "Question", "name": "How big should a farm gate sign be?",
+      "acceptedAnswer": { "@type": "Answer", "text": "New Zealand sets no size. Farm Biosecurity in Australia uses 900mm by 600mm for its gate sign template, which is large enough to read from a vehicle." } },
+    { "@type": "Question", "name": "Where do I get a free farm visitor sign?",
+      "acceptedAnswer": { "@type": "Answer", "text": "DairyNZ supplies a visitor sign at dairynz.co.nz/visitor-sign." } },
+    { "@type": "Question", "name": "Can I put a QR code on my farm gate sign?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Queensland's agriculture department already publishes a check-in QR template that attaches to an existing gate sign, and nothing in New Zealand prevents the same approach." } }
+  ]
+}
+</script>
