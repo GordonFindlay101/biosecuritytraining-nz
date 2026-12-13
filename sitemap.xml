@@ -175,4 +175,10 @@
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
+  <url>
+    <loc>https://biosecuritytraining.nz/articles/farm-health-and-safety-changes-1-april-2027-nz.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
