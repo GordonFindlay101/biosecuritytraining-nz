@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+  <meta charset="UTF-8">
+  <link rel="canonical" href="https://biosecuritytraining.nz/articles/do-i-have-to-record-farm-visitors-nz.html">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Do you have to record who comes onto your farm | Biosecurity Training NZ</title>
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <meta name="description" content="Whether New Zealand law requires a farm visitor register, what the Health and Safety at Work Act actually asks of you, where WorkSafe says the duty to visitors stops, and what a useful farm record carries.">
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --primary: #00B5AD;
+      --primary-soft: rgba(0, 181, 173, 0.10);
+      --secondary: #003B49;
+      --heading-text: #003B49;
+      --body-text: #4a4a4a;
+      --bg-light: #ffffff;
+      --bg-offset: #f2f7f7;
+      --radius: 12px;
+    }
+    body { font-family: 'Source Sans Pro', sans-serif; color: var(--body-text); background: var(--bg-light); line-height: 1.7; }
+
+    nav { background: var(--secondary); padding: 0 24px; position: sticky; top: 0; z-index: 100; }
+    .nav-inner { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; height: 64px; }
+    .nav-logo { color: #fff; font-family: 'Libre Baskerville', serif; font-size: 1.1rem; font-weight: 700; text-decoration: none; }
+    .nav-logo span { color: var(--primary); }
+    .nav-links { display: flex; gap: 24px; list-style: none; }
+    .nav-links a { color: rgba(255,255,255,0.8); text-decoration: none; font-size: 0.92rem; font-weight: 600; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--primary); }
+
+    .article-hero { background:
+    linear-gradient(rgba(0,59,73,0.75), rgba(0,59,73,0.75)),
+    url('/images/hero-accredited-person-ap.webp') center/cover no-repeat; padding: 72px 24px 60px; }
+    .article-hero-inner { max-width: 760px; margin: 0 auto; }
+    .breadcrumb { display: flex; align-items: center; gap: 8px; margin-bottom: 20px; font-size: 0.85rem; }
+    .breadcrumb a { color: rgba(255,255,255,0.6); text-decoration: none; transition: color 0.2s; }
+    .breadcrumb a:hover { color: var(--primary); }
+    .breadcrumb span { color: rgba(255,255,255,0.35); }
+    .article-kicker { display: inline-block; background: var(--primary-soft); border: 1px solid var(--primary); color: var(--primary); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 4px 12px; border-radius: 100px; margin-bottom: 18px; }
+    .article-hero h1 { font-family: 'Libre Baskerville', serif; font-size: clamp(1.8rem, 4vw, 2.6rem); color: #fff; line-height: 1.2; margin-bottom: 16px; }
+    .article-hero .lead { font-size: 1.12rem; color: rgba(255,255,255,0.78); line-height: 1.7; }
+
+    .article-body { max-width: 760px; margin: 0 auto; padding: 56px 24px 72px; }
+    .article-body h2 { font-family: 'Libre Baskerville', serif; font-size: 1.55rem; color: var(--heading-text); margin: 48px 0 16px; line-height: 1.3; }
+    .article-body h2:first-child { margin-top: 0; }
+    .article-body h3 { font-family: 'Libre Baskerville', serif; font-size: 1.2rem; color: var(--heading-text); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 18px; font-size: 1.05rem; }
+    .article-body ul, .article-body ol { margin: 0 0 18px 24px; font-size: 1.05rem; }
+    .article-body li { margin-bottom: 8px; }
+    .article-body p a, .article-body li a { color: var(--primary); font-weight: 600; }
+
+    .callout { background: var(--bg-offset); border-left: 4px solid var(--primary); border-radius: 0 var(--radius) var(--radius) 0; padding: 20px 24px; margin: 32px 0; }
+    .callout-label { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--primary); margin-bottom: 8px; }
+    .callout p { margin: 0; font-size: 1rem; }
+
+    .key-takeaway { background: var(--secondary); border-radius: var(--radius); padding: 28px 32px; margin: 40px 0; }
+    .key-takeaway .callout-label { color: var(--primary); }
+    .key-takeaway p { color: rgba(255,255,255,0.85); margin: 0; font-size: 1.05rem; }
+
+    .step-list { list-style: none; margin: 0 0 24px; counter-reset: steps; }
+    .step-list li {
+      counter-increment: steps;
+      padding: 16px 16px 16px 60px;
+      position: relative;
+      background: var(--bg-offset);
+      border-radius: var(--radius);
+      margin-bottom: 12px;
+      font-size: 1.02rem;
+    }
+    .step-list li::before {
+      content: counter(steps);
+      position: absolute;
+      left: 18px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 30px;
+      height: 30px;
+      background: var(--primary);
+      color: #fff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.88rem;
+    }
+    .step-list li strong { color: var(--heading-text); }
+
+    .cta-block { background: linear-gradient(135deg, var(--secondary), #005a6b); border-radius: var(--radius); padding: 36px 32px; margin: 48px 0; text-align: center; }
+    .cta-block h3 { font-family: 'Libre Baskerville', serif; color: #fff; font-size: 1.4rem; margin-bottom: 10px; }
+    .cta-block p { color: rgba(255,255,255,0.75); margin-bottom: 24px; font-size: 1rem; }
+    .btn { display: inline-block; padding: 13px 26px; border-radius: 100px; font-family: 'Source Sans Pro', sans-serif; font-size: 0.98rem; font-weight: 700; text-decoration: none; transition: all 0.2s; margin: 6px; }
+    .cta-block .btn-primary { background: var(--primary); color: #fff; }
+    .cta-block .btn-primary:hover { background: #009a93; transform: translateY(-1px); }
+    .cta-block .btn-outline-light { background: transparent; color: #fff; border: 2px solid rgba(255,255,255,0.45); }
+    .cta-block .btn-outline-light:hover { border-color: #fff; transform: translateY(-1px); }
+
+    .article-nav { display: flex; gap: 16px; margin-top: 56px; padding-top: 32px; border-top: 1px solid rgba(0,59,73,0.1); flex-wrap: wrap; }
+    .article-nav a { flex: 1; min-width: 200px; background: var(--bg-offset); border-radius: var(--radius); padding: 18px 20px; text-decoration: none; transition: box-shadow 0.2s; }
+    .article-nav a:hover { box-shadow: 0 4px 16px rgba(0,59,73,0.1); }
+    .article-nav .nav-dir { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--primary); font-weight: 700; margin-bottom: 4px; }
+    .article-nav .nav-title { font-family: 'Libre Baskerville', serif; font-size: 1rem; color: var(--heading-text); }
+
+    footer { background: var(--secondary); padding: 40px 24px 28px; text-align: center; }
+    .footer-inner { max-width: 700px; margin: 0 auto; }
+    .footer-logo { font-family: 'Libre Baskerville', serif; font-size: 1.1rem; color: #fff; font-weight: 700; margin-bottom: 10px; }
+    .footer-logo span { color: var(--primary); }
+    footer p { color: rgba(255,255,255,0.5); font-size: 0.85rem; margin-bottom: 6px; }
+    .footer-links { display: flex; gap: 18px; justify-content: center; margin: 16px 0; flex-wrap: wrap; }
+    .footer-links a { color: rgba(255,255,255,0.55); font-size: 0.85rem; text-decoration: none; transition: color 0.2s; }
+    .footer-links a:hover { color: var(--primary); }
+
+    @media (max-width: 640px) { .nav-links { display: none; } }
+  </style>
+  <meta property="og:type" content="article">
+  <meta property="article:author" content="Gordon Findlay">
+  <meta property="article:modified_time" content="2026-12-14">
+  <meta property="article:published_time" content="2026-12-14">
+  <meta property="og:title" content="Do you have to record who comes onto your farm">
+  <meta property="og:description" content="Whether New Zealand law requires a farm visitor register, what the Health and Safety at Work Act actually asks of you, where WorkSafe says the duty to visitors stops, and what a useful farm record carries.">
+  <meta property="og:image" content="https://biosecuritytraining.nz/images/dairy-gate-sign-in-from-the-ute.jpg">
+  <meta property="og:url" content="https://biosecuritytraining.nz/articles/do-i-have-to-record-farm-visitors-nz.html">
+  <meta property="og:site_name" content="Biosecurity Training NZ">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://biosecuritytraining.nz/images/dairy-gate-sign-in-from-the-ute.jpg">
+  <meta name="twitter:title" content="Do you have to record who comes onto your farm">
+  <meta name="twitter:description" content="Whether New Zealand law requires a farm visitor register, what the Health and Safety at Work Act actually asks of you, where WorkSafe says the duty to visitors stops, and what a useful farm record carries.">
+</head>
+<body><style>#topbanner-upc{display:block;background:#00B5AD;color:#fff;text-decoration:none;overflow:hidden;padding:10px 0;font-family:'Libre Baskerville',Georgia,serif;font-weight:600;font-size:15px;line-height:1.4}#topbanner-upc .tb-track{display:inline-flex;white-space:nowrap;animation:tb-scroll 32s linear infinite;will-change:transform}#topbanner-upc .tb-msg{flex:0 0 auto;padding:0 2.5rem}#topbanner-upc:hover .tb-track{animation-play-state:paused}@keyframes tb-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}@media (prefers-reduced-motion:reduce){#topbanner-upc{text-align:center}#topbanner-upc .tb-track{animation:none;display:block}#topbanner-upc .tb-msg{display:none}#topbanner-upc .tb-msg:first-child{display:inline;padding:0 16px}}</style><a aria-label='New game: Border Watch · Can you spot New Zealand\'s 12 most unwanted pests? Play now →' href="https://biosecuritytraining.nz/unwanted-pests-challenge.html" id='topbanner-upc'><span class="tb-track" aria-hidden="true"><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span></span></a>
+
+  <nav>
+    <div class="nav-inner">
+      <a href="/" class="nav-logo">Biosecurity Training <span>NZ</span></a>
+      <ul class="nav-links">
+        <li><a href="https://biosecuritytraining.nz/start-your-career.html">Start Your Career</a></li>
+        <li><a href="https://biosecuritytraining.nz/articles/nz-biosecurity-what-every-business-needs-to-know.html">For Businesses</a></li>
+        <li><a href="https://biosecuritytraining.nz/articles/what-is-an-accredited-person-ap-new-zealand.html">Accredited Person</a></li>
+        <li><a href="https://biosecuritytraining.nz/articles/what-is-the-biosecurity-business-pledge.html">Business Pledge</a></li>
+        <li><a href="https://biosecuritytraining.nz/articles/qconz-ap-biosecurity-training-course.html">QCONZ Course</a></li>
+        <li><a href="https://biosecuritytraining.nz/articles/">Articles</a></li>
+        <li><a href="https://biosecuritytraining.nz/training.html">Training</a></li>
+      </ul>
+    </div>
+  </nav>
+
+    <div class="article-hero" style="background-image: linear-gradient(rgba(0,59,73,0.72), rgba(0,59,73,0.72)), url('/images/dairy-gate-sign-in-from-the-ute.webp'); background-position: center 55%;">
+    <div class="article-hero-inner">
+      <nav class="breadcrumb">
+        <a href="/">Home</a>
+        <span>&rsaquo;</span>
+        <a href="/articles/">Articles</a>
+        <span>&rsaquo;</span>
+        <span style="color: rgba(255,255,255,0.7);">Recording farm visitors</span>
+      </nav>
+      <span class="article-kicker">Farm health and safety</span>
+      <h1>Do you have to record who comes onto your farm</h1>
+      <p class="lead" id="answer">No New Zealand law requires a farm visitor book. The Act requires you to manage risk to people your work affects and to consult, cooperate and coordinate with other businesses where duties overlap, and a record is how you show you did.</p>
+    </div>
+  </div>
+
+  <div class="article-body">
+
+    <p>No New Zealand law says a farm must keep a visitor book. Several separate obligations push you toward keeping one anyway.</p>
+
+    <h2>What the Act actually says</h2>
+
+    <p>The Health and Safety at Work Act makes a business responsible for the health and safety of people its work could affect, which takes in visitors and contractors as well as staff. WorkSafe's farm guidance puts the duty on the person in charge and expects them to do what is reasonable and practicable.</p>
+
+    <p>Nothing in that duty mentions a register. The duty is about what you do.</p>
+
+    <h2>Where the duty stops</h2>
+
+    <p>WorkSafe is clearer on this than most farmers expect, and the limits are worth knowing.</p>
+
+    <ul>
+      <li>Farmers must make work areas safe so they do not put the health and safety of any person at risk.</li>
+      <li>Farm buildings and the areas immediately around them must be safe for any person, including visitors, and that covers entrances, exits and anything arising from the buildings.</li>
+      <li>The farmhouse is not a workplace under the law.</li>
+      <li>Farmers are not responsible for the safety of people crossing a farm in non-work areas away from farm buildings. Work carried out as part of the business still must not put others at risk, wherever on the farm it happens.</li>
+      <li>Charging people to attend an event on the farm does not change the health and safety duties.</li>
+    </ul>
+
+    <h2>The three things that push you toward a record</h2>
+
+    <p>The first is the contractor duty. Where your work and a contractor's work overlap, you have to consult, cooperate and coordinate with them. The approved code of practice for roles and responsibilities in agriculture, in effect from 1 April 2027, suggests recording what you agreed in whatever way suits the work, and offers an email, a text message, a job sheet, a traffic plan or an induction record as examples. The code suggests it. The Act does not require it.</p>
+
+    <p>The second is evidence. Months later, in front of someone who was not there, you are relying on being believed.</p>
+
+    <p>The third is biosecurity, which runs on knowing who and what came onto the property and when. That is a separate regime from health and safety with its own reasons, covered in <a href="/articles/how-to-write-a-dairy-farm-biosecurity-plan-nz.html">writing a farm biosecurity plan</a>.</p>
+
+    <div class="callout">
+      <p class="callout-label">The short answer</p>
+      <p>No law requires a farm visitor register. The Act requires you to consult, cooperate and coordinate where duties overlap, and a record is how you show you did.</p>
+    </div>
+
+    <h2>What a record is actually for</h2>
+
+    <p>A useful farm record answers who came onto the property, what you told them about the hazards, and what they agreed to do about it. A name and a time answers only the first of those.</p>
+
+    <p>That is the gap in most visitor books. They were designed to tell you who is on the place in an emergency, which is a real reason to have one. Carrying what you told someone about the slip on the back track was never part of the job.</p>
+
+    <figure class="bt-figure">
+      <img src="/images/dairy-gate-sign-in-from-the-ute.webp" alt="A woman scanning a farm gate QR sign with her phone from the driver's seat of a ute" width="1200" height="675" loading="lazy">
+      <figcaption>A scan at the gate can carry the hazards and the acknowledgement alongside the name and the time. <a href="https://sitekey.nz/farm-orchard-visitor-management.html">See Farm SiteKey</a></figcaption>
+    </figure>
+
+    <h2>What a record does not do</h2>
+
+    <p>It does not transfer anything. Having a contractor tick that they read your hazards does not move your duty onto them, and the code says duties cannot be transferred. It does not make an unsafe track safe either.</p>
+
+    <p>The conversation is the obligation, and the record is evidence of it.</p>
+
+    <h2>Who to include</h2>
+
+    <p>Contractors and anyone doing work on the place are where the duty bites hardest, because their work and yours overlap. Visitors to work areas and farm buildings are inside the duty too.</p>
+
+    <p>Someone walking a right of way across a back paddock away from the buildings is in the territory WorkSafe says you are not responsible for, unless your work is happening around them.</p>
+
+    <h2>What to do</h2>
+
+    <ol>
+      <li>Decide what your record has to carry, and make sure the hazards and the acknowledgement are in it alongside names and times.</li>
+      <li>Pick one method and use it every time. An inconsistent record is worth less than a simple one.</li>
+      <li>Make sure it works for someone arriving at seven in the morning with nobody around to meet them.</li>
+      <li>Keep what you told people, not only who arrived.</li>
+      <li>Check it against the roles and responsibilities code before 1 April 2027. <a href="/articles/farm-health-and-safety-changes-1-april-2027-nz.html">What changes for farms on 1 April 2027</a> covers the rest.</li>
+    </ol>
+
+    <h2>Where to read the source</h2>
+
+    <p>WorkSafe's <a href="https://www.worksafe.govt.nz/topic-and-industry/agriculture/keeping-safe-on-farms/visitors-and-events-on-farms" target="_blank" rel="noopener">visitors and events on farms</a> page sets out the duties and their limits. <a href="https://www.worksafe.govt.nz/topic-and-industry/agriculture/keeping-safe-on-farms/contractors-on-farms" target="_blank" rel="noopener">Contractors on farms</a> covers the overlapping duties, and the two new agriculture codes are <a href="https://www.worksafe.govt.nz/topic-and-industry/agriculture/two-new-acops-in-agriculture/" target="_blank" rel="noopener">here</a>.</p>
+
+    <h2>Common questions</h2>
+
+    <div class="faq">
+      <details>
+        <summary>Is a farm visitor book a legal requirement in New Zealand?</summary>
+        <p>No. No law requires a farm visitor register. The Act requires you to manage risk to people your work affects, and to consult, cooperate and coordinate with other businesses where duties overlap. A record is how you show you did that.</p>
+      </details>
+      <details>
+        <summary>Do I have to record contractors?</summary>
+        <p>The duty is to consult, cooperate and coordinate with them. Recording what you agreed is a suggestion in the agriculture code, which offers an email, a text, a job sheet, a traffic plan or an induction record as ways to do it.</p>
+      </details>
+      <details>
+        <summary>Am I responsible for someone walking across my farm?</summary>
+        <p>WorkSafe says farmers are not responsible for the safety of people crossing a farm in non-work areas away from farm buildings. Work carried out as part of the business must still not put others at risk, wherever it happens on the farm.</p>
+      </details>
+      <details>
+        <summary>Is the farmhouse covered?</summary>
+        <p>WorkSafe states that the farmhouse is not a workplace under the law.</p>
+      </details>
+      <details>
+        <summary>Does charging for a farm event change anything?</summary>
+        <p>No. WorkSafe says having a charge in place for attending an event on the farm does not change the health and safety duties.</p>
+      </details>
+      <details>
+        <summary>How long should I keep the records?</summary>
+        <p>No period is set for a general visitor record, because no law requires the record in the first place. Keep them long enough to be useful as evidence, and remember an injury can surface well after the visit.</p>
+      </details>
+    </div>
+
+  </div>
+
+<style>
+figcaption a{color:#0D8C84;font-weight:600;text-decoration:underline}
+figcaption a:hover{color:#003B49}
+.bt-promo{display:grid;grid-template-columns:42% 1fr;gap:0;background:#003B49;color:#fff;border-radius:14px;overflow:hidden;margin:34px 0 10px;box-shadow:0 12px 30px rgba(0,59,73,.18)}
+.bt-promo img{width:100%;height:100%;object-fit:cover;display:block;min-height:220px}
+.bt-promo-in{padding:24px 26px}
+.bt-promo-tag{font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#7fe0d9;margin:0 0 6px}
+.bt-promo .bt-promo-h{color:#fff;margin:0 0 10px;font-size:1.4rem;font-family:"Libre Baskerville",Georgia,serif;font-weight:700;line-height:1.25}
+.bt-promo p{color:#d7ecee}
+.bt-promo-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.bt-btn{display:inline-block;background:#00B5AD;color:#fff !important;font-weight:700;text-decoration:none;padding:12px 20px;border-radius:10px;transition:transform .15s,background .15s}
+.bt-btn:hover{background:#00968f;transform:translateY(-1px)}
+.bt-btn-ghost{background:transparent;border:2px solid #7fe0d9;color:#fff !important}
+.bt-btn-ghost:hover{background:rgba(127,224,217,.15)}
+.bt-figure{margin:26px 0 8px}
+.bt-figure img{width:100%;height:auto;border-radius:12px;display:block}
+.bt-figure figcaption{font-size:.95rem;color:#3d5560;margin-top:10px;line-height:1.55}
+.bt-options{margin:40px 0 30px}
+.bt-opt-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:14px}
+.bt-opt{background:#fff;border:1px solid #d5e6e8;border-radius:14px;padding:22px 22px 24px;display:flex;flex-direction:column}
+.bt-opt-main{border:2px solid #00B5AD;box-shadow:0 10px 26px rgba(0,181,173,.14)}
+.bt-opt-name{font-size:12px;font-weight:700;letter-spacing:1.3px;text-transform:uppercase;color:#007f79;margin:0 0 6px}
+.bt-opt-price{margin:0 0 10px;color:#3d5560}
+.bt-opt-price b{font-size:2.2rem;color:#003B49;margin-right:4px}
+.bt-opt ul{margin:0 0 18px;padding-left:20px;flex:1}
+.bt-opt li{margin-bottom:6px}
+.bt-opt .bt-btn{text-align:center}
+.bt-opt-note{font-size:.88rem;color:#55707a;margin:12px 0 0}
+@media (max-width:760px){.bt-promo{grid-template-columns:1fr}.bt-promo img{min-height:180px;max-height:220px}.bt-opt-grid{grid-template-columns:1fr}}
+.bt-progress{position:fixed;top:0;left:0;height:3px;width:100%;background:#00B5AD;transform:scaleX(0);transform-origin:0 50%;z-index:9999;pointer-events:none}
+.bt-rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;transition-delay:var(--bt-d,0s)}
+.bt-rv.bt-in{opacity:1;transform:none}
+.article-hero .lead{animation:bt-rise .8s ease both .15s}
+.article-hero h1{animation:bt-rise .8s ease both}
+@keyframes bt-rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.bt-rv{opacity:1;transform:none;transition:none}.article-hero .lead,.article-hero h1{animation:none}.bt-progress{display:none}}
+</style>
+<script>
+(function(){
+  var red=false;try{red=window.matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(e){}
+  if(red||!('IntersectionObserver' in window))return;
+  var els=[].slice.call(document.querySelectorAll('.article-body > h2, .article-body > h3, .article-body > p, .article-body > ul, .article-body > ol, .article-body > div, .article-body > aside'));
+  var prev=null,run=0;
+  els.forEach(function(el){
+    var r=el.getBoundingClientRect();if(r.top<innerHeight*0.9)return;
+    run=(prev&&el.previousElementSibling===prev)?Math.min(run+1,3):0;
+    el.style.setProperty('--bt-d',(run*0.06)+'s');el.classList.add('bt-rv');prev=el;
+  });
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('bt-in');io.unobserve(e.target);}});},{threshold:.08,rootMargin:'0px 0px -40px 0px'});
+  els.forEach(function(el){if(el.classList.contains('bt-rv'))io.observe(el);});
+  var bar=document.createElement('div');bar.className='bt-progress';bar.setAttribute('aria-hidden','true');document.body.appendChild(bar);
+  var t=false;function upd(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;bar.style.transform='scaleX('+(m>0?Math.min(1,h.scrollTop/m):0)+')';t=false;}
+  addEventListener('scroll',function(){if(!t){t=true;requestAnimationFrame(upd);}},{passive:true});upd();
+  addEventListener('scroll',function sw(){if(innerHeight+pageYOffset>=document.body.offsetHeight-4){els.forEach(function(el){el.classList.add('bt-in');});removeEventListener('scroll',sw);}},{passive:true});
+})();
+</script>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">Biosecurity Training <span>NZ</span></div>
+
+      <div class="footer-links">
+        <a href="https://biosecuritytraining.nz/start-your-career.html">Start Your Career</a>
+        <a href="/">Home</a>
+        <a href="https://biosecuritytraining.nz/articles/nz-biosecurity-what-every-business-needs-to-know.html">For Businesses</a>
+        <a href="https://biosecuritytraining.nz/articles/what-is-the-biosecurity-business-pledge.html">Business Pledge</a>
+        <a href="https://capabilitysolutions.co.nz/free-pre-employment-bundle.html" target="_blank" rel="noopener">Free Courses</a>
+      </div>
+      <p>&copy; 2026 Biosecurity Training NZ.</p>
+    </div>
+  </footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Do you have to record who comes onto your farm",
+  "description": "Whether New Zealand law requires a farm visitor register, what the Health and Safety at Work Act actually asks of you, where WorkSafe says the duty to visitors stops, and what a useful farm record carries.",
+  "url": "https://biosecuritytraining.nz/articles/do-i-have-to-record-farm-visitors-nz.html",
+  "datePublished": "2026-12-14",
+  "dateModified": "2026-12-14",
+  "author": {
+    "@type": "Person",
+    "name": "Gordon Findlay",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Findlay and Co (Capability Solutions)"
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Biosecurity Training NZ",
+    "url": "https://biosecuritytraining.nz"
+  },
+  "inLanguage": "en-NZ",
+  "image": "https://biosecuritytraining.nz/images/dairy-gate-sign-in-from-the-ute.jpg",
+  "mainEntityOfPage": "https://biosecuritytraining.nz/articles/do-i-have-to-record-farm-visitors-nz.html",
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Health and Safety at Work Act 2015"
+    },
+    {
+      "@type": "Thing",
+      "name": "Farm visitor records"
+    },
+    {
+      "@type": "Thing",
+      "name": "Contractor management"
+    }
+  ],
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "#answer"
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://biosecuritytraining.nz/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Articles",
+      "item": "https://biosecuritytraining.nz/articles/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Do you have to record who comes onto your farm",
+      "item": "https://biosecuritytraining.nz/articles/do-i-have-to-record-farm-visitors-nz.html"
+    }
+  ]
+}
+</script>
+
+<!-- CCOS mobile hamburger nav -->
+<style id="pw-nav-style">.pw-hamburger{ display:none; background:none; border:none; cursor:pointer; padding:8px; width:44px; height:44px; -webkit-tap-highlight-color:transparent; }
+.pw-hamburger span{ display:block; width:24px; height:2px; background:#fff; margin:5px auto; border-radius:2px; transition:transform .25s ease, opacity .2s ease; }
+.pw-hamburger.pw-active span:nth-child(1){ transform:translateY(7px) rotate(45deg); }
+.pw-hamburger.pw-active span:nth-child(2){ opacity:0; }
+.pw-hamburger.pw-active span:nth-child(3){ transform:translateY(-7px) rotate(-45deg); }
+@media (max-width:768px){
+  nav{ position:relative; }
+  nav .nav-inner{ position:static; }
+  .pw-hamburger{ display:block; }
+  .nav-links{ position:absolute; top:64px; left:0; right:0; flex-direction:column; background:#003B49; padding:6px 0; gap:0; box-shadow:0 10px 24px rgba(0,0,0,.35); z-index:200; }
+  .nav-links.pw-open{ display:flex; }
+  .nav-links a{ padding:13px 22px; display:block; font-size:1rem; }
+}</style>
+<script>
+(function initBioNav(){
+  function boot(){
+    var nav=document.querySelector('nav'); if(!nav) return;
+    var inner=nav.querySelector('.nav-inner'); var links=nav.querySelector('.nav-links');
+    if(!inner||!links||inner.querySelector('.pw-hamburger')) return;
+    var btn=document.createElement('button'); btn.className='pw-hamburger'; btn.type='button';
+    btn.setAttribute('aria-label','Menu'); btn.setAttribute('aria-expanded','false');
+    btn.innerHTML='<span></span><span></span><span></span>';
+    inner.appendChild(btn);
+    btn.addEventListener('click',function(){ var o=links.classList.toggle('pw-open'); btn.classList.toggle('pw-active',o); btn.setAttribute('aria-expanded',o?'true':'false'); });
+    links.addEventListener('click',function(e){ if(e.target.tagName==='A'){ links.classList.remove('pw-open'); btn.classList.remove('pw-active'); btn.setAttribute('aria-expanded','false'); } });
+  }
+  if(document.readyState!=='loading') boot(); else document.addEventListener('DOMContentLoaded', boot);
+})();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is a farm visitor book a legal requirement in New Zealand?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. No law requires a farm visitor register. The Act requires you to manage risk to people your work affects, and to consult, cooperate and coordinate with other businesses where duties overlap."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I have to record contractors?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The duty is to consult, cooperate and coordinate with them. Recording what you agreed is a suggestion in the agriculture code of practice, which offers an email, a text, a job sheet, a traffic plan or an induction record as ways to do it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Am I responsible for someone walking across my farm?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "WorkSafe says farmers are not responsible for the safety of people crossing a farm in non-work areas away from farm buildings. Work carried out as part of the business must still not put others at risk, wherever it happens on the farm."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the farmhouse covered?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "WorkSafe states that the farmhouse is not a workplace under the law."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does charging for a farm event change anything?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. WorkSafe says having a charge in place for attending an event on the farm does not change the health and safety duties."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long should I keep farm visitor records?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No period is set for a general visitor record, because no law requires the record in the first place. Keep them long enough to be useful as evidence, and remember an injury can surface well after the visit."
+      }
+    }
+  ]
+}
+</script>
+</body>
+</html>

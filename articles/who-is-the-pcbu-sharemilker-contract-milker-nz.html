@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+  <meta charset="UTF-8">
+  <link rel="canonical" href="https://biosecuritytraining.nz/articles/who-is-the-pcbu-sharemilker-contract-milker-nz.html">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Who is the PCBU on a sharemilking farm | Biosecurity Training NZ</title>
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <meta name="description" content="Who holds the health and safety duty when a farm has a sharemilker or contract milker on it, what the new agriculture code of practice says a farmer is, and why a sharemilking agreement cannot move a duty.">
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --primary: #00B5AD;
+      --primary-soft: rgba(0, 181, 173, 0.10);
+      --secondary: #003B49;
+      --heading-text: #003B49;
+      --body-text: #4a4a4a;
+      --bg-light: #ffffff;
+      --bg-offset: #f2f7f7;
+      --radius: 12px;
+    }
+    body { font-family: 'Source Sans Pro', sans-serif; color: var(--body-text); background: var(--bg-light); line-height: 1.7; }
+
+    nav { background: var(--secondary); padding: 0 24px; position: sticky; top: 0; z-index: 100; }
+    .nav-inner { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; height: 64px; }
+    .nav-logo { color: #fff; font-family: 'Libre Baskerville', serif; font-size: 1.1rem; font-weight: 700; text-decoration: none; }
+    .nav-logo span { color: var(--primary); }
+    .nav-links { display: flex; gap: 24px; list-style: none; }
+    .nav-links a { color: rgba(255,255,255,0.8); text-decoration: none; font-size: 0.92rem; font-weight: 600; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--primary); }
+
+    .article-hero { background:
+    linear-gradient(rgba(0,59,73,0.75), rgba(0,59,73,0.75)),
+    url('/images/hero-accredited-person-ap.webp') center/cover no-repeat; padding: 72px 24px 60px; }
+    .article-hero-inner { max-width: 760px; margin: 0 auto; }
+    .breadcrumb { display: flex; align-items: center; gap: 8px; margin-bottom: 20px; font-size: 0.85rem; }
+    .breadcrumb a { color: rgba(255,255,255,0.6); text-decoration: none; transition: color 0.2s; }
+    .breadcrumb a:hover { color: var(--primary); }
+    .breadcrumb span { color: rgba(255,255,255,0.35); }
+    .article-kicker { display: inline-block; background: var(--primary-soft); border: 1px solid var(--primary); color: var(--primary); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 4px 12px; border-radius: 100px; margin-bottom: 18px; }
+    .article-hero h1 { font-family: 'Libre Baskerville', serif; font-size: clamp(1.8rem, 4vw, 2.6rem); color: #fff; line-height: 1.2; margin-bottom: 16px; }
+    .article-hero .lead { font-size: 1.12rem; color: rgba(255,255,255,0.78); line-height: 1.7; }
+
+    .article-body { max-width: 760px; margin: 0 auto; padding: 56px 24px 72px; }
+    .article-body h2 { font-family: 'Libre Baskerville', serif; font-size: 1.55rem; color: var(--heading-text); margin: 48px 0 16px; line-height: 1.3; }
+    .article-body h2:first-child { margin-top: 0; }
+    .article-body h3 { font-family: 'Libre Baskerville', serif; font-size: 1.2rem; color: var(--heading-text); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 18px; font-size: 1.05rem; }
+    .article-body ul, .article-body ol { margin: 0 0 18px 24px; font-size: 1.05rem; }
+    .article-body li { margin-bottom: 8px; }
+    .article-body p a, .article-body li a { color: var(--primary); font-weight: 600; }
+
+    .callout { background: var(--bg-offset); border-left: 4px solid var(--primary); border-radius: 0 var(--radius) var(--radius) 0; padding: 20px 24px; margin: 32px 0; }
+    .callout-label { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--primary); margin-bottom: 8px; }
+    .callout p { margin: 0; font-size: 1rem; }
+
+    .key-takeaway { background: var(--secondary); border-radius: var(--radius); padding: 28px 32px; margin: 40px 0; }
+    .key-takeaway .callout-label { color: var(--primary); }
+    .key-takeaway p { color: rgba(255,255,255,0.85); margin: 0; font-size: 1.05rem; }
+
+    .step-list { list-style: none; margin: 0 0 24px; counter-reset: steps; }
+    .step-list li {
+      counter-increment: steps;
+      padding: 16px 16px 16px 60px;
+      position: relative;
+      background: var(--bg-offset);
+      border-radius: var(--radius);
+      margin-bottom: 12px;
+      font-size: 1.02rem;
+    }
+    .step-list li::before {
+      content: counter(steps);
+      position: absolute;
+      left: 18px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 30px;
+      height: 30px;
+      background: var(--primary);
+      color: #fff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.88rem;
+    }
+    .step-list li strong { color: var(--heading-text); }
+
+    .cta-block { background: linear-gradient(135deg, var(--secondary), #005a6b); border-radius: var(--radius); padding: 36px 32px; margin: 48px 0; text-align: center; }
+    .cta-block h3 { font-family: 'Libre Baskerville', serif; color: #fff; font-size: 1.4rem; margin-bottom: 10px; }
+    .cta-block p { color: rgba(255,255,255,0.75); margin-bottom: 24px; font-size: 1rem; }
+    .btn { display: inline-block; padding: 13px 26px; border-radius: 100px; font-family: 'Source Sans Pro', sans-serif; font-size: 0.98rem; font-weight: 700; text-decoration: none; transition: all 0.2s; margin: 6px; }
+    .cta-block .btn-primary { background: var(--primary); color: #fff; }
+    .cta-block .btn-primary:hover { background: #009a93; transform: translateY(-1px); }
+    .cta-block .btn-outline-light { background: transparent; color: #fff; border: 2px solid rgba(255,255,255,0.45); }
+    .cta-block .btn-outline-light:hover { border-color: #fff; transform: translateY(-1px); }
+
+    .article-nav { display: flex; gap: 16px; margin-top: 56px; padding-top: 32px; border-top: 1px solid rgba(0,59,73,0.1); flex-wrap: wrap; }
+    .article-nav a { flex: 1; min-width: 200px; background: var(--bg-offset); border-radius: var(--radius); padding: 18px 20px; text-decoration: none; transition: box-shadow 0.2s; }
+    .article-nav a:hover { box-shadow: 0 4px 16px rgba(0,59,73,0.1); }
+    .article-nav .nav-dir { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--primary); font-weight: 700; margin-bottom: 4px; }
+    .article-nav .nav-title { font-family: 'Libre Baskerville', serif; font-size: 1rem; color: var(--heading-text); }
+
+    footer { background: var(--secondary); padding: 40px 24px 28px; text-align: center; }
+    .footer-inner { max-width: 700px; margin: 0 auto; }
+    .footer-logo { font-family: 'Libre Baskerville', serif; font-size: 1.1rem; color: #fff; font-weight: 700; margin-bottom: 10px; }
+    .footer-logo span { color: var(--primary); }
+    footer p { color: rgba(255,255,255,0.5); font-size: 0.85rem; margin-bottom: 6px; }
+    .footer-links { display: flex; gap: 18px; justify-content: center; margin: 16px 0; flex-wrap: wrap; }
+    .footer-links a { color: rgba(255,255,255,0.55); font-size: 0.85rem; text-decoration: none; transition: color 0.2s; }
+    .footer-links a:hover { color: var(--primary); }
+
+    @media (max-width: 640px) { .nav-links { display: none; } }
+  </style>
+  <meta property="og:type" content="article">
+  <meta property="article:author" content="Gordon Findlay">
+  <meta property="article:modified_time" content="2026-12-14">
+  <meta property="article:published_time" content="2026-12-14">
+  <meta property="og:title" content="Who is the PCBU on a sharemilking farm">
+  <meta property="og:description" content="Who holds the health and safety duty when a farm has a sharemilker or contract milker on it, what the new agriculture code of practice says a farmer is, and why a sharemilking agreement cannot move a duty.">
+  <meta property="og:image" content="https://biosecuritytraining.nz/images/hero-dairy-farm-biosecurity-plan.jpg">
+  <meta property="og:url" content="https://biosecuritytraining.nz/articles/who-is-the-pcbu-sharemilker-contract-milker-nz.html">
+  <meta property="og:site_name" content="Biosecurity Training NZ">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://biosecuritytraining.nz/images/hero-dairy-farm-biosecurity-plan.jpg">
+  <meta name="twitter:title" content="Who is the PCBU on a sharemilking farm">
+  <meta name="twitter:description" content="Who holds the health and safety duty when a farm has a sharemilker or contract milker on it, what the new agriculture code of practice says a farmer is, and why a sharemilking agreement cannot move a duty.">
+</head>
+<body><style>#topbanner-upc{display:block;background:#00B5AD;color:#fff;text-decoration:none;overflow:hidden;padding:10px 0;font-family:'Libre Baskerville',Georgia,serif;font-weight:600;font-size:15px;line-height:1.4}#topbanner-upc .tb-track{display:inline-flex;white-space:nowrap;animation:tb-scroll 32s linear infinite;will-change:transform}#topbanner-upc .tb-msg{flex:0 0 auto;padding:0 2.5rem}#topbanner-upc:hover .tb-track{animation-play-state:paused}@keyframes tb-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}@media (prefers-reduced-motion:reduce){#topbanner-upc{text-align:center}#topbanner-upc .tb-track{animation:none;display:block}#topbanner-upc .tb-msg{display:none}#topbanner-upc .tb-msg:first-child{display:inline;padding:0 16px}}</style><a aria-label='New game: Border Watch · Can you spot New Zealand\'s 12 most unwanted pests? Play now →' href="https://biosecuritytraining.nz/unwanted-pests-challenge.html" id='topbanner-upc'><span class="tb-track" aria-hidden="true"><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span></span></a>
+
+  <nav>
+    <div class="nav-inner">
+      <a href="/" class="nav-logo">Biosecurity Training <span>NZ</span></a>
+      <ul class="nav-links">
+        <li><a href="https://biosecuritytraining.nz/start-your-career.html">Start Your Career</a></li>
+        <li><a href="https://biosecuritytraining.nz/articles/nz-biosecurity-what-every-business-needs-to-know.html">For Businesses</a></li>
+        <li><a href="https://biosecuritytraining.nz/articles/what-is-an-accredited-person-ap-new-zealand.html">Accredited Person</a></li>
+        <li><a href="https://biosecuritytraining.nz/articles/what-is-the-biosecurity-business-pledge.html">Business Pledge</a></li>
+        <li><a href="https://biosecuritytraining.nz/articles/qconz-ap-biosecurity-training-course.html">QCONZ Course</a></li>
+        <li><a href="https://biosecuritytraining.nz/articles/">Articles</a></li>
+        <li><a href="https://biosecuritytraining.nz/training.html">Training</a></li>
+      </ul>
+    </div>
+  </nav>
+
+    <div class="article-hero" style="background-image: linear-gradient(rgba(0,59,73,0.72), rgba(0,59,73,0.72)), url('/images/hero-dairy-farm-biosecurity-plan.webp'); background-position: center 55%;">
+    <div class="article-hero-inner">
+      <nav class="breadcrumb">
+        <a href="/">Home</a>
+        <span>&rsaquo;</span>
+        <a href="/articles/">Articles</a>
+        <span>&rsaquo;</span>
+        <span style="color: rgba(255,255,255,0.7);">Who is the PCBU on a sharemilking farm</span>
+      </nav>
+      <span class="article-kicker">Farm health and safety</span>
+      <h1>Who is the PCBU on a sharemilking farm</h1>
+      <p class="lead" id="answer">Both the farm owner and the sharemilking or contract milking business usually hold duties at the same time. The new agriculture code of practice defines a farmer as the business that operates the farm, and states that health and safety duties cannot be transferred between them.</p>
+    </div>
+  </div>
+
+  <div class="article-body">
+
+    <p>Both of you usually hold duties at the same time. One business does not become the PCBU while the other is excused.</p>
+
+    <h2>What a PCBU is</h2>
+
+    <p>PCBU stands for person conducting a business or undertaking. It is the business itself, not a person in it. A company, a partnership, a trust running a farm, a sole trader contract milker. The duties sit with the business.</p>
+
+    <p>More than one business can hold a duty over the same piece of work at the same time. The Act calls these overlapping duties, and they are the normal state of affairs on a farm with a sharemilker on it.</p>
+
+    <h2>What the new code says a farmer is</h2>
+
+    <p>The approved code of practice for roles and responsibilities in agriculture, which takes effect on 1 April 2027, defines a farmer as the business that operates the farm. The code says that can be an owner-operator, a sharemilking or contract milking business where that business is itself a PCBU, or a business brought in to manage the operation for an owner.</p>
+
+    <p>So a sharemilking business that is a PCBU in its own right is a farmer under the code. The owner can be one as well.</p>
+
+    <h2>The code's own worked example</h2>
+
+    <p>The code runs through a fifty-fifty contract milking arrangement. The contract milker runs the day to day operation and carries duties for it. The owner still holds overlapping duties, because the owner controls the tracks, the yards and the traffic routes.</p>
+
+    <p>Both hold duties over the same farm at the same time. The code states that health and safety duties cannot be transferred.</p>
+
+    <div class="callout">
+      <p class="callout-label">Duties cannot be transferred</p>
+      <p>An agreement can set out who does the work. The duty stays where the Act puts it.</p>
+    </div>
+
+    <h2>What your agreement can and cannot do</h2>
+
+    <p>A sharemilking or contract milking agreement can set out who does what. Who maintains the races. Who inducts the relief milker. Who deals with the contractor spreading fertiliser. That is useful and the code expects you to agree it.</p>
+
+    <p>What the agreement cannot do is move a duty off one business and onto the other. If the owner controls the tracks and a track causes harm, the owner answers for the track, whatever the agreement says about who maintains it.</p>
+
+    <p>The practical test is control and influence. The code asks each business to manage the matter as far as it can influence and control it. Control usually follows the asset. The owner holds the land, the lanes, the yards and the permanent structures. The milking business holds the plant it runs, the people it employs and the work it directs.</p>
+
+    <h2>Why this matters more from April 2027</h2>
+
+    <p>From 1 April 2027 a business with fewer than twenty workers for at least nine months of a financial year is a small business under the Act, and has to manage critical risks and put them ahead of other risks.</p>
+
+    <p>That test looks at the business. Where an owner and a contract milker are two businesses, each one works out its own position. The farm is not counted as a whole.</p>
+
+    <p>The code also sets how far cooperation has to reach by size. A large business has to cooperate with other businesses on all relevant risks. A smaller one has to cooperate on critical risks, and can choose to go further.</p>
+
+    <h2>What this looks like when a contractor arrives</h2>
+
+    <p>A contractor arrives to do a job. Who tells them about the slip on the back track, and who do they ring if something goes wrong.</p>
+
+    <p>If the owner and the milking business have not worked that out in advance, both of them are exposed, and the contractor gets two different answers or none. Decide it once and write down what you decided. <a href="/articles/farm-health-and-safety-changes-1-april-2027-nz.html">What changes for farms on 1 April 2027</a> covers what the code asks you to be able to show.</p>
+
+    <figure class="bt-figure">
+      <img src="/images/dairy-shed-farm-sitekey-gate-sign.webp" alt="A farm gate sign at a dairy shed listing hazards and contact numbers for people arriving" width="1200" height="675" loading="lazy">
+      <figcaption>One sign at the gate, agreed by both businesses, beats two sets of instructions. <a href="https://sitekey.nz/farm-orchard-visitor-management.html">See Farm SiteKey</a></figcaption>
+    </figure>
+
+    <h2>Where this is still being argued</h2>
+
+    <p>The question of who holds a farm duty under a management agreement is in front of the Supreme Court. The appeal, SC 32/2026, involves a farm owner, a Farmwise agreement and a consultant appointed as the Farm Owner's Representative, and was heard on 28 July 2026.</p>
+
+    <p>Nothing in it changes what the code says about transferring duties. It is worth watching if you run your farm through a management company.</p>
+
+    <h2>What to do</h2>
+
+    <ol>
+      <li>Work out which businesses are on the farm, and whether each one is a PCBU in its own right.</li>
+      <li>List what each business actually controls. Land, lanes and permanent structures usually sit with the owner. Plant, people and the work being directed usually sit with the milking business.</li>
+      <li>Agree who handles each overlapping matter, and record what you agreed.</li>
+      <li>Work out the twenty worker position for each business separately.</li>
+      <li>Agree one version of what visitors and contractors get told at the gate, so they hear the same thing from both of you.</li>
+    </ol>
+
+    <h2>Where to read the source</h2>
+
+    <p>The approved code of practice for roles and responsibilities in agriculture is on the <a href="https://www.worksafe.govt.nz/topic-and-industry/agriculture/two-new-acops-in-agriculture/" target="_blank" rel="noopener">WorkSafe site</a>, along with the code for safe farm vehicle operation. The changes to the Act are set out in <a href="https://www.worksafe.govt.nz/laws-and-regulations/acts/changes/understanding-the-changes-to-health-and-safety-law/" target="_blank" rel="noopener">Understanding the changes to the health and safety law</a>.</p>
+
+    <h2>Common questions</h2>
+
+    <div class="faq">
+      <details>
+        <summary>Can I put in the sharemilking agreement that the sharemilker is responsible for health and safety?</summary>
+        <p>You can agree who does the work, and it is sensible to. The code states that health and safety duties cannot be transferred, so the clause does not move the duty off the owner for what the owner controls.</p>
+      </details>
+      <details>
+        <summary>Is the farm owner a PCBU if they are not on the farm day to day?</summary>
+        <p>Being absent does not end a duty. The code's own example has the owner holding overlapping duties because the owner controls the tracks, the yards and the traffic routes, while the contract milker runs daily operations.</p>
+      </details>
+      <details>
+        <summary>Who counts as a farmer under the new code?</summary>
+        <p>The business that operates the farm. The code says that can be an owner-operator, a sharemilking or contract milking business where that business is a PCBU, or a business engaged to manage the operation for an owner.</p>
+      </details>
+      <details>
+        <summary>Do the owner and the sharemilker count workers together for the twenty worker test?</summary>
+        <p>The test applies to a business. Where the owner and the milking business are separate businesses, each works out its own position. If you are unsure how your structure is read, check it against the Act.</p>
+      </details>
+      <details>
+        <summary>What happens if we disagree about who does something?</summary>
+        <p>The code asks each business to manage the matter as far as it can influence and control it. Where you both hold the same duty you have to consult, cooperate and coordinate, so leaving it unresolved is not one of the options.</p>
+      </details>
+    </div>
+
+  </div>
+
+<style>
+figcaption a{color:#0D8C84;font-weight:600;text-decoration:underline}
+figcaption a:hover{color:#003B49}
+.bt-promo{display:grid;grid-template-columns:42% 1fr;gap:0;background:#003B49;color:#fff;border-radius:14px;overflow:hidden;margin:34px 0 10px;box-shadow:0 12px 30px rgba(0,59,73,.18)}
+.bt-promo img{width:100%;height:100%;object-fit:cover;display:block;min-height:220px}
+.bt-promo-in{padding:24px 26px}
+.bt-promo-tag{font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#7fe0d9;margin:0 0 6px}
+.bt-promo .bt-promo-h{color:#fff;margin:0 0 10px;font-size:1.4rem;font-family:"Libre Baskerville",Georgia,serif;font-weight:700;line-height:1.25}
+.bt-promo p{color:#d7ecee}
+.bt-promo-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.bt-btn{display:inline-block;background:#00B5AD;color:#fff !important;font-weight:700;text-decoration:none;padding:12px 20px;border-radius:10px;transition:transform .15s,background .15s}
+.bt-btn:hover{background:#00968f;transform:translateY(-1px)}
+.bt-btn-ghost{background:transparent;border:2px solid #7fe0d9;color:#fff !important}
+.bt-btn-ghost:hover{background:rgba(127,224,217,.15)}
+.bt-figure{margin:26px 0 8px}
+.bt-figure img{width:100%;height:auto;border-radius:12px;display:block}
+.bt-figure figcaption{font-size:.95rem;color:#3d5560;margin-top:10px;line-height:1.55}
+.bt-options{margin:40px 0 30px}
+.bt-opt-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:14px}
+.bt-opt{background:#fff;border:1px solid #d5e6e8;border-radius:14px;padding:22px 22px 24px;display:flex;flex-direction:column}
+.bt-opt-main{border:2px solid #00B5AD;box-shadow:0 10px 26px rgba(0,181,173,.14)}
+.bt-opt-name{font-size:12px;font-weight:700;letter-spacing:1.3px;text-transform:uppercase;color:#007f79;margin:0 0 6px}
+.bt-opt-price{margin:0 0 10px;color:#3d5560}
+.bt-opt-price b{font-size:2.2rem;color:#003B49;margin-right:4px}
+.bt-opt ul{margin:0 0 18px;padding-left:20px;flex:1}
+.bt-opt li{margin-bottom:6px}
+.bt-opt .bt-btn{text-align:center}
+.bt-opt-note{font-size:.88rem;color:#55707a;margin:12px 0 0}
+@media (max-width:760px){.bt-promo{grid-template-columns:1fr}.bt-promo img{min-height:180px;max-height:220px}.bt-opt-grid{grid-template-columns:1fr}}
+.bt-progress{position:fixed;top:0;left:0;height:3px;width:100%;background:#00B5AD;transform:scaleX(0);transform-origin:0 50%;z-index:9999;pointer-events:none}
+.bt-rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;transition-delay:var(--bt-d,0s)}
+.bt-rv.bt-in{opacity:1;transform:none}
+.article-hero .lead{animation:bt-rise .8s ease both .15s}
+.article-hero h1{animation:bt-rise .8s ease both}
+@keyframes bt-rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.bt-rv{opacity:1;transform:none;transition:none}.article-hero .lead,.article-hero h1{animation:none}.bt-progress{display:none}}
+</style>
+<script>
+(function(){
+  var red=false;try{red=window.matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(e){}
+  if(red||!('IntersectionObserver' in window))return;
+  var els=[].slice.call(document.querySelectorAll('.article-body > h2, .article-body > h3, .article-body > p, .article-body > ul, .article-body > ol, .article-body > div, .article-body > aside'));
+  var prev=null,run=0;
+  els.forEach(function(el){
+    var r=el.getBoundingClientRect();if(r.top<innerHeight*0.9)return;
+    run=(prev&&el.previousElementSibling===prev)?Math.min(run+1,3):0;
+    el.style.setProperty('--bt-d',(run*0.06)+'s');el.classList.add('bt-rv');prev=el;
+  });
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('bt-in');io.unobserve(e.target);}});},{threshold:.08,rootMargin:'0px 0px -40px 0px'});
+  els.forEach(function(el){if(el.classList.contains('bt-rv'))io.observe(el);});
+  var bar=document.createElement('div');bar.className='bt-progress';bar.setAttribute('aria-hidden','true');document.body.appendChild(bar);
+  var t=false;function upd(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;bar.style.transform='scaleX('+(m>0?Math.min(1,h.scrollTop/m):0)+')';t=false;}
+  addEventListener('scroll',function(){if(!t){t=true;requestAnimationFrame(upd);}},{passive:true});upd();
+  addEventListener('scroll',function sw(){if(innerHeight+pageYOffset>=document.body.offsetHeight-4){els.forEach(function(el){el.classList.add('bt-in');});removeEventListener('scroll',sw);}},{passive:true});
+})();
+</script>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">Biosecurity Training <span>NZ</span></div>
+
+      <div class="footer-links">
+        <a href="https://biosecuritytraining.nz/start-your-career.html">Start Your Career</a>
+        <a href="/">Home</a>
+        <a href="https://biosecuritytraining.nz/articles/nz-biosecurity-what-every-business-needs-to-know.html">For Businesses</a>
+        <a href="https://biosecuritytraining.nz/articles/what-is-the-biosecurity-business-pledge.html">Business Pledge</a>
+        <a href="https://capabilitysolutions.co.nz/free-pre-employment-bundle.html" target="_blank" rel="noopener">Free Courses</a>
+      </div>
+      <p>&copy; 2026 Biosecurity Training NZ.</p>
+    </div>
+  </footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Who is the PCBU on a sharemilking farm",
+  "description": "Who holds the health and safety duty when a farm has a sharemilker or contract milker on it, what the new agriculture code of practice says a farmer is, and why a sharemilking agreement cannot move a duty.",
+  "url": "https://biosecuritytraining.nz/articles/who-is-the-pcbu-sharemilker-contract-milker-nz.html",
+  "datePublished": "2026-12-14",
+  "dateModified": "2026-12-14",
+  "author": {
+    "@type": "Person",
+    "name": "Gordon Findlay",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Findlay and Co (Capability Solutions)"
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Biosecurity Training NZ",
+    "url": "https://biosecuritytraining.nz"
+  },
+  "inLanguage": "en-NZ",
+  "image": "https://biosecuritytraining.nz/images/hero-dairy-farm-biosecurity-plan.jpg",
+  "mainEntityOfPage": "https://biosecuritytraining.nz/articles/who-is-the-pcbu-sharemilker-contract-milker-nz.html",
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Health and Safety at Work Act 2015"
+    },
+    {
+      "@type": "Thing",
+      "name": "PCBU"
+    },
+    {
+      "@type": "Thing",
+      "name": "Sharemilking"
+    },
+    {
+      "@type": "Thing",
+      "name": "Contract milking"
+    }
+  ],
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "#answer"
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://biosecuritytraining.nz/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Articles",
+      "item": "https://biosecuritytraining.nz/articles/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Who is the PCBU on a sharemilking farm",
+      "item": "https://biosecuritytraining.nz/articles/who-is-the-pcbu-sharemilker-contract-milker-nz.html"
+    }
+  ]
+}
+</script>
+
+<!-- CCOS mobile hamburger nav -->
+<style id="pw-nav-style">.pw-hamburger{ display:none; background:none; border:none; cursor:pointer; padding:8px; width:44px; height:44px; -webkit-tap-highlight-color:transparent; }
+.pw-hamburger span{ display:block; width:24px; height:2px; background:#fff; margin:5px auto; border-radius:2px; transition:transform .25s ease, opacity .2s ease; }
+.pw-hamburger.pw-active span:nth-child(1){ transform:translateY(7px) rotate(45deg); }
+.pw-hamburger.pw-active span:nth-child(2){ opacity:0; }
+.pw-hamburger.pw-active span:nth-child(3){ transform:translateY(-7px) rotate(-45deg); }
+@media (max-width:768px){
+  nav{ position:relative; }
+  nav .nav-inner{ position:static; }
+  .pw-hamburger{ display:block; }
+  .nav-links{ position:absolute; top:64px; left:0; right:0; flex-direction:column; background:#003B49; padding:6px 0; gap:0; box-shadow:0 10px 24px rgba(0,0,0,.35); z-index:200; }
+  .nav-links.pw-open{ display:flex; }
+  .nav-links a{ padding:13px 22px; display:block; font-size:1rem; }
+}</style>
+<script>
+(function initBioNav(){
+  function boot(){
+    var nav=document.querySelector('nav'); if(!nav) return;
+    var inner=nav.querySelector('.nav-inner'); var links=nav.querySelector('.nav-links');
+    if(!inner||!links||inner.querySelector('.pw-hamburger')) return;
+    var btn=document.createElement('button'); btn.className='pw-hamburger'; btn.type='button';
+    btn.setAttribute('aria-label','Menu'); btn.setAttribute('aria-expanded','false');
+    btn.innerHTML='<span></span><span></span><span></span>';
+    inner.appendChild(btn);
+    btn.addEventListener('click',function(){ var o=links.classList.toggle('pw-open'); btn.classList.toggle('pw-active',o); btn.setAttribute('aria-expanded',o?'true':'false'); });
+    links.addEventListener('click',function(e){ if(e.target.tagName==='A'){ links.classList.remove('pw-open'); btn.classList.remove('pw-active'); btn.setAttribute('aria-expanded','false'); } });
+  }
+  if(document.readyState!=='loading') boot(); else document.addEventListener('DOMContentLoaded', boot);
+})();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I put in the sharemilking agreement that the sharemilker is responsible for health and safety?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can agree who does the work, and it is sensible to. The agriculture code of practice states that health and safety duties cannot be transferred, so the clause does not move the duty off the owner for what the owner controls."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the farm owner a PCBU if they are not on the farm day to day?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Being absent does not end a duty. The code's own example has the owner holding overlapping duties because the owner controls the tracks, the yards and the traffic routes, while the contract milker runs daily operations."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who counts as a farmer under the new agriculture code?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The business that operates the farm. The code says that can be an owner-operator, a sharemilking or contract milking business where that business is a PCBU, or a business engaged to manage the operation for an owner."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do the owner and the sharemilker count workers together for the twenty worker test?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The test applies to a business. Where the owner and the milking business are separate businesses, each works out its own position. If you are unsure how your structure is read, check it against the Act."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens if we disagree about who does something?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The code asks each business to manage the matter as far as it can influence and control it. Where both hold the same duty they must consult, cooperate and coordinate, so leaving it unresolved is not one of the options."
+      }
+    }
+  ]
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+  <meta charset="UTF-8">
+  <link rel="canonical" href="https://biosecuritytraining.nz/articles/which-farm-risks-are-critical-risks-nz.html">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Which farm risks count as critical risks | Biosecurity Training NZ</title>
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <meta name="description" content="Which hazards on a New Zealand farm are critical risks under the Health and Safety at Work Act, the Schedule 1A categories that show up on farms, and why quad bikes and cattle qualify without being on the list.">
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --primary: #00B5AD;
+      --primary-soft: rgba(0, 181, 173, 0.10);
+      --secondary: #003B49;
+      --heading-text: #003B49;
+      --body-text: #4a4a4a;
+      --bg-light: #ffffff;
+      --bg-offset: #f2f7f7;
+      --radius: 12px;
+    }
+    body { font-family: 'Source Sans Pro', sans-serif; color: var(--body-text); background: var(--bg-light); line-height: 1.7; }
+
+    nav { background: var(--secondary); padding: 0 24px; position: sticky; top: 0; z-index: 100; }
+    .nav-inner { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; height: 64px; }
+    .nav-logo { color: #fff; font-family: 'Libre Baskerville', serif; font-size: 1.1rem; font-weight: 700; text-decoration: none; }
+    .nav-logo span { color: var(--primary); }
+    .nav-links { display: flex; gap: 24px; list-style: none; }
+    .nav-links a { color: rgba(255,255,255,0.8); text-decoration: none; font-size: 0.92rem; font-weight: 600; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--primary); }
+
+    .article-hero { background:
+    linear-gradient(rgba(0,59,73,0.75), rgba(0,59,73,0.75)),
+    url('/images/hero-accredited-person-ap.webp') center/cover no-repeat; padding: 72px 24px 60px; }
+    .article-hero-inner { max-width: 760px; margin: 0 auto; }
+    .breadcrumb { display: flex; align-items: center; gap: 8px; margin-bottom: 20px; font-size: 0.85rem; }
+    .breadcrumb a { color: rgba(255,255,255,0.6); text-decoration: none; transition: color 0.2s; }
+    .breadcrumb a:hover { color: var(--primary); }
+    .breadcrumb span { color: rgba(255,255,255,0.35); }
+    .article-kicker { display: inline-block; background: var(--primary-soft); border: 1px solid var(--primary); color: var(--primary); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 4px 12px; border-radius: 100px; margin-bottom: 18px; }
+    .article-hero h1 { font-family: 'Libre Baskerville', serif; font-size: clamp(1.8rem, 4vw, 2.6rem); color: #fff; line-height: 1.2; margin-bottom: 16px; }
+    .article-hero .lead { font-size: 1.12rem; color: rgba(255,255,255,0.78); line-height: 1.7; }
+
+    .article-body { max-width: 760px; margin: 0 auto; padding: 56px 24px 72px; }
+    .article-body h2 { font-family: 'Libre Baskerville', serif; font-size: 1.55rem; color: var(--heading-text); margin: 48px 0 16px; line-height: 1.3; }
+    .article-body h2:first-child { margin-top: 0; }
+    .article-body h3 { font-family: 'Libre Baskerville', serif; font-size: 1.2rem; color: var(--heading-text); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 18px; font-size: 1.05rem; }
+    .article-body ul, .article-body ol { margin: 0 0 18px 24px; font-size: 1.05rem; }
+    .article-body li { margin-bottom: 8px; }
+    .article-body p a, .article-body li a { color: var(--primary); font-weight: 600; }
+
+    .callout { background: var(--bg-offset); border-left: 4px solid var(--primary); border-radius: 0 var(--radius) var(--radius) 0; padding: 20px 24px; margin: 32px 0; }
+    .callout-label { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--primary); margin-bottom: 8px; }
+    .callout p { margin: 0; font-size: 1rem; }
+
+    .key-takeaway { background: var(--secondary); border-radius: var(--radius); padding: 28px 32px; margin: 40px 0; }
+    .key-takeaway .callout-label { color: var(--primary); }
+    .key-takeaway p { color: rgba(255,255,255,0.85); margin: 0; font-size: 1.05rem; }
+
+    .step-list { list-style: none; margin: 0 0 24px; counter-reset: steps; }
+    .step-list li {
+      counter-increment: steps;
+      padding: 16px 16px 16px 60px;
+      position: relative;
+      background: var(--bg-offset);
+      border-radius: var(--radius);
+      margin-bottom: 12px;
+      font-size: 1.02rem;
+    }
+    .step-list li::before {
+      content: counter(steps);
+      position: absolute;
+      left: 18px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 30px;
+      height: 30px;
+      background: var(--primary);
+      color: #fff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.88rem;
+    }
+    .step-list li strong { color: var(--heading-text); }
+
+    .cta-block { background: linear-gradient(135deg, var(--secondary), #005a6b); border-radius: var(--radius); padding: 36px 32px; margin: 48px 0; text-align: center; }
+    .cta-block h3 { font-family: 'Libre Baskerville', serif; color: #fff; font-size: 1.4rem; margin-bottom: 10px; }
+    .cta-block p { color: rgba(255,255,255,0.75); margin-bottom: 24px; font-size: 1rem; }
+    .btn { display: inline-block; padding: 13px 26px; border-radius: 100px; font-family: 'Source Sans Pro', sans-serif; font-size: 0.98rem; font-weight: 700; text-decoration: none; transition: all 0.2s; margin: 6px; }
+    .cta-block .btn-primary { background: var(--primary); color: #fff; }
+    .cta-block .btn-primary:hover { background: #009a93; transform: translateY(-1px); }
+    .cta-block .btn-outline-light { background: transparent; color: #fff; border: 2px solid rgba(255,255,255,0.45); }
+    .cta-block .btn-outline-light:hover { border-color: #fff; transform: translateY(-1px); }
+
+    .article-nav { display: flex; gap: 16px; margin-top: 56px; padding-top: 32px; border-top: 1px solid rgba(0,59,73,0.1); flex-wrap: wrap; }
+    .article-nav a { flex: 1; min-width: 200px; background: var(--bg-offset); border-radius: var(--radius); padding: 18px 20px; text-decoration: none; transition: box-shadow 0.2s; }
+    .article-nav a:hover { box-shadow: 0 4px 16px rgba(0,59,73,0.1); }
+    .article-nav .nav-dir { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--primary); font-weight: 700; margin-bottom: 4px; }
+    .article-nav .nav-title { font-family: 'Libre Baskerville', serif; font-size: 1rem; color: var(--heading-text); }
+
+    footer { background: var(--secondary); padding: 40px 24px 28px; text-align: center; }
+    .footer-inner { max-width: 700px; margin: 0 auto; }
+    .footer-logo { font-family: 'Libre Baskerville', serif; font-size: 1.1rem; color: #fff; font-weight: 700; margin-bottom: 10px; }
+    .footer-logo span { color: var(--primary); }
+    footer p { color: rgba(255,255,255,0.5); font-size: 0.85rem; margin-bottom: 6px; }
+    .footer-links { display: flex; gap: 18px; justify-content: center; margin: 16px 0; flex-wrap: wrap; }
+    .footer-links a { color: rgba(255,255,255,0.55); font-size: 0.85rem; text-decoration: none; transition: color 0.2s; }
+    .footer-links a:hover { color: var(--primary); }
+
+    @media (max-width: 640px) { .nav-links { display: none; } }
+  </style>
+  <meta property="og:type" content="article">
+  <meta property="article:author" content="Gordon Findlay">
+  <meta property="article:modified_time" content="2026-12-14">
+  <meta property="article:published_time" content="2026-12-14">
+  <meta property="og:title" content="Which farm risks count as critical risks">
+  <meta property="og:description" content="Which hazards on a New Zealand farm are critical risks under the Health and Safety at Work Act, the Schedule 1A categories that show up on farms, and why quad bikes and cattle qualify without being on the list.">
+  <meta property="og:image" content="https://biosecuritytraining.nz/images/hero-dairy-farm-biosecurity-plan.jpg">
+  <meta property="og:url" content="https://biosecuritytraining.nz/articles/which-farm-risks-are-critical-risks-nz.html">
+  <meta property="og:site_name" content="Biosecurity Training NZ">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://biosecuritytraining.nz/images/hero-dairy-farm-biosecurity-plan.jpg">
+  <meta name="twitter:title" content="Which farm risks count as critical risks">
+  <meta name="twitter:description" content="Which hazards on a New Zealand farm are critical risks under the Health and Safety at Work Act, the Schedule 1A categories that show up on farms, and why quad bikes and cattle qualify without being on the list.">
+</head>
+<body><style>#topbanner-upc{display:block;background:#00B5AD;color:#fff;text-decoration:none;overflow:hidden;padding:10px 0;font-family:'Libre Baskerville',Georgia,serif;font-weight:600;font-size:15px;line-height:1.4}#topbanner-upc .tb-track{display:inline-flex;white-space:nowrap;animation:tb-scroll 32s linear infinite;will-change:transform}#topbanner-upc .tb-msg{flex:0 0 auto;padding:0 2.5rem}#topbanner-upc:hover .tb-track{animation-play-state:paused}@keyframes tb-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}@media (prefers-reduced-motion:reduce){#topbanner-upc{text-align:center}#topbanner-upc .tb-track{animation:none;display:block}#topbanner-upc .tb-msg{display:none}#topbanner-upc .tb-msg:first-child{display:inline;padding:0 16px}}</style><a aria-label='New game: Border Watch · Can you spot New Zealand\'s 12 most unwanted pests? Play now →' href="https://biosecuritytraining.nz/unwanted-pests-challenge.html" id='topbanner-upc'><span class="tb-track" aria-hidden="true"><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span></span></a>
+
+  <nav>
+    <div class="nav-inner">
+      <a href="/" class="nav-logo">Biosecurity Training <span>NZ</span></a>
+      <ul class="nav-links">
+        <li><a href="https://biosecuritytraining.nz/start-your-career.html">Start Your Career</a></li>
+        <li><a href="https://biosecuritytraining.nz/articles/nz-biosecurity-what-every-business-needs-to-know.html">For Businesses</a></li>
+        <li><a href="https://biosecuritytraining.nz/articles/what-is-an-accredited-person-ap-new-zealand.html">Accredited Person</a></li>
+        <li><a href="https://biosecuritytraining.nz/articles/what-is-the-biosecurity-business-pledge.html">Business Pledge</a></li>
+        <li><a href="https://biosecuritytraining.nz/articles/qconz-ap-biosecurity-training-course.html">QCONZ Course</a></li>
+        <li><a href="https://biosecuritytraining.nz/articles/">Articles</a></li>
+        <li><a href="https://biosecuritytraining.nz/training.html">Training</a></li>
+      </ul>
+    </div>
+  </nav>
+
+    <div class="article-hero" style="background-image: linear-gradient(rgba(0,59,73,0.72), rgba(0,59,73,0.72)), url('/images/hero-dairy-farm-biosecurity-plan.webp'); background-position: center 55%;">
+    <div class="article-hero-inner">
+      <nav class="breadcrumb">
+        <a href="/">Home</a>
+        <span>&rsaquo;</span>
+        <a href="/articles/">Articles</a>
+        <span>&rsaquo;</span>
+        <span style="color: rgba(255,255,255,0.7);">Which farm risks count as critical</span>
+      </nav>
+      <span class="article-kicker">Farm health and safety</span>
+      <h1>Which farm risks count as critical risks</h1>
+      <p class="lead" id="answer">A farm risk is critical if it is tied to a hazard covered by health and safety regulations, which puts it on the Schedule 1A list, or if the harm it would cause is serious enough on its own. Quad bikes, tractors and cattle are not Schedule 1A categories and are still critical on almost every farm.</p>
+    </div>
+  </div>
+
+  <div class="article-body">
+
+    <p>There are two ways a farm risk becomes critical. It is tied to a hazard already covered by health and safety regulations, which puts it on the Schedule 1A list, or the harm it would cause is serious enough on its own. Farm vehicles and livestock come in by the second route.</p>
+
+    <h2>The definition</h2>
+
+    <p>WorkSafe's guide puts it this way. A critical risk is one that is likely to lead to death, a notifiable injury, a notifiable illness, a notifiable incident or a notifiable occupational disease, or is managed by regulations under the Act.</p>
+
+    <div class="callout">
+      <p class="callout-label">What likely means here</p>
+      <p>WorkSafe says "likely to result" refers to the chance that the injury, illness or incident will happen if the risk is not managed, and that the chance "needs to be more than a remote possibility, but it does not have to be a certainty."</p>
+    </div>
+
+    <p>So a job with a clean history behind it can still fail the test.</p>
+
+    <h2>The Schedule 1A hazards you will actually have</h2>
+
+    <p>Schedule 1A does not invent new hazards. It lists the ones already covered by specific regulations, and anything on it counts as critical without further argument. Most of the list is irrelevant to a farm. These are the ones that are not.</p>
+
+    <ul>
+      <li>Hazardous substances. Agrichemicals, fuel, LPG, dairy chemicals, anything you store, handle or dispose of.</li>
+      <li>Substances hazardous to health. Dusts, fumes, gases, fibres and biological agents.</li>
+      <li>Machinery and plant. Operating, cleaning and repairing it, moving parts and power sources.</li>
+      <li>Containers of substances that could drown, engulf or trap someone. Tanks, pits, silos and grain storage.</li>
+      <li>Raised objects with the potential for falling or dropping.</li>
+      <li>Remote or isolated work. Working alone, or where help is hard to reach.</li>
+      <li>Working at height.</li>
+      <li>Asbestos. Worth a thought in any farm building put up before the late 1980s.</li>
+      <li>Workplace noise at levels that can cause hearing loss.</li>
+      <li>Work involving young workers, including high risk work for under 15s and night work for under 16s.</li>
+      <li>Excavations, cranes and lifting equipment, gases under pressure and pressure equipment, where you have them.</li>
+    </ul>
+
+    <p>The rest of Schedule 1A covers adventure activities, amusement devices, geothermal operations, mining and quarrying, occupational diving, passenger ropeways, petroleum, pipelines, powder actuated tools, scaffolding, major hazard facilities and limited attendance child care centres. Some farms will touch one of those. Most will not.</p>
+
+    <h2>What is missing from that list</h2>
+
+    <p>Quad bikes, side by sides, tractors and cattle are not named as Schedule 1A categories, and they are still critical risks on almost every farm, because they come in through the harm test. WorkSafe's own example of a common critical risk is a farm worker handling cattle who could be trampled.</p>
+
+    <p>Farm vehicles have a code of their own. The approved code of practice for safe farm vehicle operation takes effect on 1 April 2027 alongside the roles and responsibilities code.</p>
+
+    <figure class="bt-figure">
+      <img src="/images/hero-dairy-farm-biosecurity-plan.webp" alt="A dairy shed yard with cows at the rail, wet concrete and gumboots by the wall" width="1200" height="675" loading="lazy">
+      <figcaption>Cattle handling is WorkSafe's own example of a critical risk, and it appears nowhere in Schedule 1A.</figcaption>
+    </figure>
+
+    <h2>Working through it</h2>
+
+    <p>WorkSafe's guide walks the decision in three steps.</p>
+
+    <ol>
+      <li>Identify the hazards in your work.</li>
+      <li>Ask whether the hazard is covered by regulations under the Act. If it is, it is a critical risk.</li>
+      <li>If it is not, ask whether it is likely to result in death, a notifiable injury, a notifiable incident or an occupational disease. If it is, it is a critical risk.</li>
+    </ol>
+
+    <p>Anything that answers no to both is an other risk. From 1 April 2027 a business with fewer than twenty workers for at least nine months of a financial year has to manage the critical ones and put them ahead of the rest.</p>
+
+    <h2>What is not critical</h2>
+
+    <p>The guide's two comparisons are unpacking stock, where the likely outcome is a minor cut, and a cluttered breakroom, where it is a banged knee.</p>
+
+    <p>Neither stops being a hazard. Both sit below the line that triggers the new priority.</p>
+
+    <h2>Write down why something is not critical</h2>
+
+    <p>The judgement that something falls below the line is the one you will be asked about. Record what you decided and the reason, in the same place you record the risks themselves.</p>
+
+    <p>If you are reworking your register before April, <a href="/articles/farm-health-and-safety-changes-1-april-2027-nz.html">what changes for farms on 1 April 2027</a> covers the rest of what the two codes ask for.</p>
+
+    <h2>Where to read the source</h2>
+
+    <p>WorkSafe's quick guide <a href="https://www.worksafe.govt.nz/dmsdocument/73248-what-is-a-critical-risk/latest/" target="_blank" rel="noopener">What is a critical risk?</a> carries the full regulated hazard table and the decision chart. <a href="https://www.worksafe.govt.nz/laws-and-regulations/acts/changes/understanding-the-changes-to-health-and-safety-law/" target="_blank" rel="noopener">Understanding the changes to the health and safety law</a> sets out the small business position.</p>
+
+    <h2>Common questions</h2>
+
+    <div class="faq">
+      <details>
+        <summary>Is a quad bike a critical risk?</summary>
+        <p>On most farms yes, through the harm test and not through Schedule 1A. The schedule does not name farm vehicles as a category. A quad rollover is likely to result in death or a notifiable injury if the risk is not managed, which is the test.</p>
+      </details>
+      <details>
+        <summary>Is cattle handling a critical risk?</summary>
+        <p>WorkSafe uses it as an example of one. Its guide gives a farm worker handling cattle who could be trampled as a common critical risk.</p>
+      </details>
+      <details>
+        <summary>Does everything on my hazard register become critical?</summary>
+        <p>No. WorkSafe's own comparisons of risks that are not critical are unpacking stock, where the likely outcome is a minor cut, and a cluttered breakroom, where it is a banged knee. A register with nothing below the line has probably not been worked through.</p>
+      </details>
+      <details>
+        <summary>Does likely mean more than half the time?</summary>
+        <p>No. WorkSafe says the chance needs to be more than a remote possibility, but it does not have to be a certainty.</p>
+      </details>
+      <details>
+        <summary>Do I still have to deal with risks that are not critical?</summary>
+        <p>A business with twenty or more workers manages critical and other risks, with critical first. A smaller business manages critical risks and prioritises them. The duty to provide basic workplace facilities does not depend on which group you are in.</p>
+      </details>
+      <details>
+        <summary>Where do agrichemicals sit?</summary>
+        <p>On Schedule 1A, through the hazardous substances regulations, so they are critical without needing the harm test.</p>
+      </details>
+    </div>
+
+  </div>
+
+<style>
+figcaption a{color:#0D8C84;font-weight:600;text-decoration:underline}
+figcaption a:hover{color:#003B49}
+.bt-promo{display:grid;grid-template-columns:42% 1fr;gap:0;background:#003B49;color:#fff;border-radius:14px;overflow:hidden;margin:34px 0 10px;box-shadow:0 12px 30px rgba(0,59,73,.18)}
+.bt-promo img{width:100%;height:100%;object-fit:cover;display:block;min-height:220px}
+.bt-promo-in{padding:24px 26px}
+.bt-promo-tag{font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#7fe0d9;margin:0 0 6px}
+.bt-promo .bt-promo-h{color:#fff;margin:0 0 10px;font-size:1.4rem;font-family:"Libre Baskerville",Georgia,serif;font-weight:700;line-height:1.25}
+.bt-promo p{color:#d7ecee}
+.bt-promo-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.bt-btn{display:inline-block;background:#00B5AD;color:#fff !important;font-weight:700;text-decoration:none;padding:12px 20px;border-radius:10px;transition:transform .15s,background .15s}
+.bt-btn:hover{background:#00968f;transform:translateY(-1px)}
+.bt-btn-ghost{background:transparent;border:2px solid #7fe0d9;color:#fff !important}
+.bt-btn-ghost:hover{background:rgba(127,224,217,.15)}
+.bt-figure{margin:26px 0 8px}
+.bt-figure img{width:100%;height:auto;border-radius:12px;display:block}
+.bt-figure figcaption{font-size:.95rem;color:#3d5560;margin-top:10px;line-height:1.55}
+.bt-options{margin:40px 0 30px}
+.bt-opt-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:14px}
+.bt-opt{background:#fff;border:1px solid #d5e6e8;border-radius:14px;padding:22px 22px 24px;display:flex;flex-direction:column}
+.bt-opt-main{border:2px solid #00B5AD;box-shadow:0 10px 26px rgba(0,181,173,.14)}
+.bt-opt-name{font-size:12px;font-weight:700;letter-spacing:1.3px;text-transform:uppercase;color:#007f79;margin:0 0 6px}
+.bt-opt-price{margin:0 0 10px;color:#3d5560}
+.bt-opt-price b{font-size:2.2rem;color:#003B49;margin-right:4px}
+.bt-opt ul{margin:0 0 18px;padding-left:20px;flex:1}
+.bt-opt li{margin-bottom:6px}
+.bt-opt .bt-btn{text-align:center}
+.bt-opt-note{font-size:.88rem;color:#55707a;margin:12px 0 0}
+@media (max-width:760px){.bt-promo{grid-template-columns:1fr}.bt-promo img{min-height:180px;max-height:220px}.bt-opt-grid{grid-template-columns:1fr}}
+.bt-progress{position:fixed;top:0;left:0;height:3px;width:100%;background:#00B5AD;transform:scaleX(0);transform-origin:0 50%;z-index:9999;pointer-events:none}
+.bt-rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;transition-delay:var(--bt-d,0s)}
+.bt-rv.bt-in{opacity:1;transform:none}
+.article-hero .lead{animation:bt-rise .8s ease both .15s}
+.article-hero h1{animation:bt-rise .8s ease both}
+@keyframes bt-rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.bt-rv{opacity:1;transform:none;transition:none}.article-hero .lead,.article-hero h1{animation:none}.bt-progress{display:none}}
+</style>
+<script>
+(function(){
+  var red=false;try{red=window.matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(e){}
+  if(red||!('IntersectionObserver' in window))return;
+  var els=[].slice.call(document.querySelectorAll('.article-body > h2, .article-body > h3, .article-body > p, .article-body > ul, .article-body > ol, .article-body > div, .article-body > aside'));
+  var prev=null,run=0;
+  els.forEach(function(el){
+    var r=el.getBoundingClientRect();if(r.top<innerHeight*0.9)return;
+    run=(prev&&el.previousElementSibling===prev)?Math.min(run+1,3):0;
+    el.style.setProperty('--bt-d',(run*0.06)+'s');el.classList.add('bt-rv');prev=el;
+  });
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('bt-in');io.unobserve(e.target);}});},{threshold:.08,rootMargin:'0px 0px -40px 0px'});
+  els.forEach(function(el){if(el.classList.contains('bt-rv'))io.observe(el);});
+  var bar=document.createElement('div');bar.className='bt-progress';bar.setAttribute('aria-hidden','true');document.body.appendChild(bar);
+  var t=false;function upd(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;bar.style.transform='scaleX('+(m>0?Math.min(1,h.scrollTop/m):0)+')';t=false;}
+  addEventListener('scroll',function(){if(!t){t=true;requestAnimationFrame(upd);}},{passive:true});upd();
+  addEventListener('scroll',function sw(){if(innerHeight+pageYOffset>=document.body.offsetHeight-4){els.forEach(function(el){el.classList.add('bt-in');});removeEventListener('scroll',sw);}},{passive:true});
+})();
+</script>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">Biosecurity Training <span>NZ</span></div>
+
+      <div class="footer-links">
+        <a href="https://biosecuritytraining.nz/start-your-career.html">Start Your Career</a>
+        <a href="/">Home</a>
+        <a href="https://biosecuritytraining.nz/articles/nz-biosecurity-what-every-business-needs-to-know.html">For Businesses</a>
+        <a href="https://biosecuritytraining.nz/articles/what-is-the-biosecurity-business-pledge.html">Business Pledge</a>
+        <a href="https://capabilitysolutions.co.nz/free-pre-employment-bundle.html" target="_blank" rel="noopener">Free Courses</a>
+      </div>
+      <p>&copy; 2026 Biosecurity Training NZ.</p>
+    </div>
+  </footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Which farm risks count as critical risks",
+  "description": "Which hazards on a New Zealand farm are critical risks under the Health and Safety at Work Act, the Schedule 1A categories that show up on farms, and why quad bikes and cattle qualify without being on the list.",
+  "url": "https://biosecuritytraining.nz/articles/which-farm-risks-are-critical-risks-nz.html",
+  "datePublished": "2026-12-14",
+  "dateModified": "2026-12-14",
+  "author": {
+    "@type": "Person",
+    "name": "Gordon Findlay",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Findlay and Co (Capability Solutions)"
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Biosecurity Training NZ",
+    "url": "https://biosecuritytraining.nz"
+  },
+  "inLanguage": "en-NZ",
+  "image": "https://biosecuritytraining.nz/images/hero-dairy-farm-biosecurity-plan.jpg",
+  "mainEntityOfPage": "https://biosecuritytraining.nz/articles/which-farm-risks-are-critical-risks-nz.html",
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "Health and Safety at Work Act 2015"
+    },
+    {
+      "@type": "Thing",
+      "name": "Critical risk"
+    },
+    {
+      "@type": "Thing",
+      "name": "Schedule 1A"
+    },
+    {
+      "@type": "Thing",
+      "name": "Farm hazards"
+    }
+  ],
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "#answer"
+    ]
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://biosecuritytraining.nz/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Articles",
+      "item": "https://biosecuritytraining.nz/articles/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Which farm risks count as critical risks",
+      "item": "https://biosecuritytraining.nz/articles/which-farm-risks-are-critical-risks-nz.html"
+    }
+  ]
+}
+</script>
+
+<!-- CCOS mobile hamburger nav -->
+<style id="pw-nav-style">.pw-hamburger{ display:none; background:none; border:none; cursor:pointer; padding:8px; width:44px; height:44px; -webkit-tap-highlight-color:transparent; }
+.pw-hamburger span{ display:block; width:24px; height:2px; background:#fff; margin:5px auto; border-radius:2px; transition:transform .25s ease, opacity .2s ease; }
+.pw-hamburger.pw-active span:nth-child(1){ transform:translateY(7px) rotate(45deg); }
+.pw-hamburger.pw-active span:nth-child(2){ opacity:0; }
+.pw-hamburger.pw-active span:nth-child(3){ transform:translateY(-7px) rotate(-45deg); }
+@media (max-width:768px){
+  nav{ position:relative; }
+  nav .nav-inner{ position:static; }
+  .pw-hamburger{ display:block; }
+  .nav-links{ position:absolute; top:64px; left:0; right:0; flex-direction:column; background:#003B49; padding:6px 0; gap:0; box-shadow:0 10px 24px rgba(0,0,0,.35); z-index:200; }
+  .nav-links.pw-open{ display:flex; }
+  .nav-links a{ padding:13px 22px; display:block; font-size:1rem; }
+}</style>
+<script>
+(function initBioNav(){
+  function boot(){
+    var nav=document.querySelector('nav'); if(!nav) return;
+    var inner=nav.querySelector('.nav-inner'); var links=nav.querySelector('.nav-links');
+    if(!inner||!links||inner.querySelector('.pw-hamburger')) return;
+    var btn=document.createElement('button'); btn.className='pw-hamburger'; btn.type='button';
+    btn.setAttribute('aria-label','Menu'); btn.setAttribute('aria-expanded','false');
+    btn.innerHTML='<span></span><span></span><span></span>';
+    inner.appendChild(btn);
+    btn.addEventListener('click',function(){ var o=links.classList.toggle('pw-open'); btn.classList.toggle('pw-active',o); btn.setAttribute('aria-expanded',o?'true':'false'); });
+    links.addEventListener('click',function(e){ if(e.target.tagName==='A'){ links.classList.remove('pw-open'); btn.classList.remove('pw-active'); btn.setAttribute('aria-expanded','false'); } });
+  }
+  if(document.readyState!=='loading') boot(); else document.addEventListener('DOMContentLoaded', boot);
+})();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is a quad bike a critical risk?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On most farms yes, through the harm test and not through Schedule 1A. The schedule does not name farm vehicles as a category. A quad rollover is likely to result in death or a notifiable injury if the risk is not managed, which is the test."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is cattle handling a critical risk?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "WorkSafe uses it as an example of one. Its guide gives a farm worker handling cattle who could be trampled as a common critical risk."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does everything on my hazard register become critical?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. WorkSafe's own comparisons of risks that are not critical are unpacking stock, where the likely outcome is a minor cut, and a cluttered breakroom, where it is a banged knee."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does likely mean more than half the time?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. WorkSafe says the chance needs to be more than a remote possibility, but it does not have to be a certainty."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I still have to deal with risks that are not critical?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A business with twenty or more workers manages critical and other risks, with critical first. A smaller business manages critical risks and prioritises them."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where do agrichemicals sit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On Schedule 1A, through the hazardous substances regulations, so they are critical without needing the harm test."
+      }
+    }
+  ]
+}
+</script>
+</body>
+</html>
