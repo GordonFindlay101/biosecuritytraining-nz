@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+  <meta charset="UTF-8">
+  <link rel="canonical" href="https://biosecuritytraining.nz/articles/what-biosecurity-training-do-farm-staff-need-nz.html">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What Biosecurity Training Do Farm Staff Need in New Zealand? | Biosecurity Training NZ</title>
+  <meta name="description" content="On-farm biosecurity training in New Zealand, the NZQA skill standards 41298 and 41299, the Primary ITO micro-credential, and what a farm induction has to cover.">
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --primary: #00B5AD;
+      --primary-soft: rgba(0, 181, 173, 0.10);
+      --secondary: #003B49;
+      --heading-text: #003B49;
+      --body-text: #4a4a4a;
+      --bg-light: #ffffff;
+      --bg-offset: #f2f7f7;
+      --radius: 12px;
+    }
+    body { font-family: 'Source Sans Pro', sans-serif; color: var(--body-text); background: var(--bg-light); line-height: 1.7; }
+
+    nav { background: var(--secondary); padding: 0 24px; position: sticky; top: 0; z-index: 100; }
+    .nav-inner { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; height: 64px; }
+    .nav-logo { color: #fff; font-family: 'Libre Baskerville', serif; font-size: 1.1rem; font-weight: 700; text-decoration: none; }
+    .nav-logo span { color: var(--primary); }
+    .nav-links { display: flex; gap: 24px; list-style: none; }
+    .nav-links a { color: rgba(255,255,255,0.8); text-decoration: none; font-size: 0.92rem; font-weight: 600; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--primary); }
+
+    .article-hero { background:
+    linear-gradient(rgba(0,59,73,0.78), rgba(0,59,73,0.78)),
+    url('/images/hero-home.webp') center/cover no-repeat; padding: 72px 24px 60px; }
+    .article-hero-inner { max-width: 760px; margin: 0 auto; }
+    .breadcrumb { display: flex; align-items: center; gap: 8px; margin-bottom: 20px; font-size: 0.85rem; }
+    .breadcrumb a { color: rgba(255,255,255,0.6); text-decoration: none; transition: color 0.2s; }
+    .breadcrumb a:hover { color: var(--primary); }
+    .breadcrumb span { color: rgba(255,255,255,0.35); }
+    .article-kicker { display: inline-block; background: var(--primary-soft); border: 1px solid var(--primary); color: var(--primary); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 4px 12px; border-radius: 100px; margin-bottom: 18px; }
+    .article-hero h1 { font-family: 'Libre Baskerville', serif; font-size: clamp(1.8rem, 4vw, 2.6rem); color: #fff; line-height: 1.2; margin-bottom: 16px; }
+    .article-hero .lead { font-size: 1.12rem; color: rgba(255,255,255,0.78); line-height: 1.7; }
+
+    .article-body { max-width: 760px; margin: 0 auto; padding: 56px 24px 40px; }
+    .article-body h2 { font-family: 'Libre Baskerville', serif; font-size: 1.55rem; color: var(--heading-text); margin: 48px 0 16px; line-height: 1.3; }
+    .article-body h2:first-child { margin-top: 0; }
+    .article-body h3 { font-family: 'Libre Baskerville', serif; font-size: 1.2rem; color: var(--heading-text); margin: 32px 0 12px; }
+    .article-body p { margin-bottom: 18px; font-size: 1.05rem; }
+    .article-body ul, .article-body ol { margin: 0 0 18px 24px; font-size: 1.05rem; }
+    .article-body li { margin-bottom: 8px; }
+    .article-body a.inline { color: #008078; font-weight: 600; text-decoration: underline; text-decoration-color: rgba(0,181,173,0.4); text-underline-offset: 2px; }
+    .article-body a.inline:hover { text-decoration-color: var(--primary); }
+
+    .compare-wrap { max-width: 1000px; margin: 0 auto 8px; padding: 0 24px; }
+    .compare-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    table.compare { width: 100%; border-collapse: separate; border-spacing: 0; min-width: 640px; background: #fff; border-radius: var(--radius); overflow: hidden; box-shadow: 0 4px 20px rgba(0,59,73,0.08); }
+    table.compare th, table.compare td { padding: 16px 18px; text-align: left; vertical-align: top; font-size: 0.97rem; border-bottom: 1px solid rgba(0,59,73,0.08); }
+    table.compare thead th { background: var(--secondary); color: #fff; font-family: 'Libre Baskerville', serif; font-weight: 700; font-size: 1rem; }
+    table.compare thead th:first-child { background: #002b36; }
+    table.compare tbody th { background: var(--bg-offset); color: var(--heading-text); font-weight: 700; width: 170px; }
+    table.compare tbody tr:last-child th, table.compare tbody tr:last-child td { border-bottom: none; }
+    table.compare td strong { color: var(--heading-text); }
+
+    .callout { background: var(--bg-offset); border-left: 4px solid var(--primary); border-radius: 0 var(--radius) var(--radius) 0; padding: 20px 24px; margin: 32px 0; }
+    .callout-warn { border-left-color: #e08b2d; background: rgba(224,139,45,0.08); }
+    .callout-label { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--primary); margin-bottom: 8px; }
+    .callout-warn .callout-label { color: #c9760f; }
+    .callout p { margin: 0; font-size: 1rem; }
+
+    .key-takeaway { background: var(--secondary); border-radius: var(--radius); padding: 28px 32px; margin: 40px 0; }
+    .key-takeaway .callout-label { color: var(--primary); }
+    .key-takeaway p { color: rgba(255,255,255,0.85); margin: 0; font-size: 1.05rem; }
+
+    .step-list { list-style: none; margin: 0 0 24px; counter-reset: steps; }
+    .step-list li {
+      counter-increment: steps;
+      padding: 16px 16px 16px 60px;
+      position: relative;
+      background: var(--bg-offset);
+      border-radius: var(--radius);
+      margin-bottom: 12px;
+      font-size: 1.02rem;
+    }
+    .step-list li::before {
+      content: counter(steps);
+      position: absolute;
+      left: 18px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 30px;
+      height: 30px;
+      background: var(--primary);
+      color: #fff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.88rem;
+    }
+    .step-list li strong { color: var(--heading-text); }
+
+    .cta-block { background: linear-gradient(135deg, var(--secondary), #005a6b); border-radius: var(--radius); padding: 36px 32px; margin: 48px 0; text-align: center; }
+    .cta-block h3 { font-family: 'Libre Baskerville', serif; color: #fff; font-size: 1.4rem; margin-bottom: 10px; }
+    .cta-block p { color: rgba(255,255,255,0.75); margin-bottom: 24px; font-size: 1rem; }
+    .btn { display: inline-block; padding: 13px 26px; border-radius: 100px; font-family: 'Source Sans Pro', sans-serif; font-size: 0.98rem; font-weight: 700; text-decoration: none; transition: all 0.2s; margin: 6px; }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover { background: #009a93; transform: translateY(-1px); }
+    .btn-outline-light { background: transparent; color: #fff; border: 2px solid rgba(255,255,255,0.45); }
+    .btn-outline-light:hover { border-color: #fff; transform: translateY(-1px); }
+
+    .faq-section { max-width: 760px; margin: 0 auto; padding: 0 24px 72px; }
+    .faq-section h2 { font-family: 'Libre Baskerville', serif; font-size: 1.55rem; color: var(--heading-text); margin-bottom: 20px; }
+    .faq-section details { background: var(--bg-offset); border-radius: var(--radius); padding: 0; margin-bottom: 12px; overflow: hidden; }
+    .faq-section summary { cursor: pointer; padding: 18px 22px; font-weight: 700; color: var(--heading-text); font-size: 1.05rem; list-style: none; position: relative; }
+    .faq-section summary::-webkit-details-marker { display: none; }
+    .faq-section summary::after { content: '+'; position: absolute; right: 22px; top: 50%; transform: translateY(-50%); color: var(--primary); font-size: 1.4rem; font-weight: 700; }
+    .faq-section details[open] summary::after { content: '\2212'; }
+    .faq-answer { padding: 0 22px 20px; }
+    .faq-answer p { margin: 0; font-size: 1rem; }
+
+    .article-nav { display: flex; gap: 16px; max-width: 760px; margin: 0 auto; padding: 0 24px 64px; flex-wrap: wrap; }
+    .article-nav a { flex: 1; min-width: 200px; background: var(--bg-offset); border-radius: var(--radius); padding: 18px 20px; text-decoration: none; transition: box-shadow 0.2s; }
+    .article-nav a:hover { box-shadow: 0 4px 16px rgba(0,59,73,0.1); }
+    .article-nav .nav-dir { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--primary); font-weight: 700; margin-bottom: 4px; }
+    .article-nav .nav-title { font-family: 'Libre Baskerville', serif; font-size: 1rem; color: var(--heading-text); }
+
+    footer { background: var(--secondary); padding: 40px 24px 28px; text-align: center; }
+    .footer-inner { max-width: 700px; margin: 0 auto; }
+    .footer-logo { font-family: 'Libre Baskerville', serif; font-size: 1.1rem; color: #fff; font-weight: 700; margin-bottom: 10px; }
+    .footer-logo span { color: var(--primary); }
+    footer p { color: rgba(255,255,255,0.5); font-size: 0.85rem; margin-bottom: 6px; }
+    .footer-links { display: flex; gap: 18px; justify-content: center; margin: 16px 0; flex-wrap: wrap; }
+    .footer-links a { color: rgba(255,255,255,0.55); font-size: 0.85rem; text-decoration: none; transition: color 0.2s; }
+    .footer-links a:hover { color: var(--primary); }
+
+    @media (max-width: 640px) { .nav-links { display: none; } }
+  </style>  <link rel="preload" as="image" href="/images/hero-dairy-farm-biosecurity-plan.webp" type="image/webp">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="What Biosecurity Training Do Farm Staff Need in New Zealand?">
+  <meta property="og:description" content="The NZQA skill standards for on-farm biosecurity, the Primary ITO micro-credential, and what a farm induction has to cover.">
+  <meta property="og:url" content="https://biosecuritytraining.nz/articles/what-biosecurity-training-do-farm-staff-need-nz.html">
+  <meta property="og:image" content="https://biosecuritytraining.nz/images/hero-dairy-farm-biosecurity-plan.jpg">
+  <meta property="og:image:width" content="1440">
+  <meta property="og:image:height" content="500">
+  <meta property="og:image:alt" content="A New Zealand dairy farm race and gate">
+  <meta property="og:site_name" content="Biosecurity Training NZ">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="What Biosecurity Training Do Farm Staff Need in New Zealand?">
+  <meta name="twitter:description" content="The NZQA skill standards for on-farm biosecurity, the Primary ITO micro-credential, and what a farm induction has to cover.">
+  <meta name="twitter:image" content="https://biosecuritytraining.nz/images/hero-dairy-farm-biosecurity-plan.jpg">
+</head>
+<body>
+
+  <nav>
+    <div class="nav-inner">
+      <a href="/" class="nav-logo">Biosecurity Training <span>NZ</span></a>
+      <ul class="nav-links">
+        <li><a href="https://biosecuritytraining.nz/articles/nz-biosecurity-what-every-business-needs-to-know.html">For Businesses</a></li>
+        <li><a href="https://biosecuritytraining.nz/articles/what-is-an-accredited-person-ap-new-zealand.html">Accredited Person</a></li>
+        <li><a href="https://biosecuritytraining.nz/articles/what-is-the-biosecurity-business-pledge.html">Business Pledge</a></li>
+        <li><a href="https://biosecuritytraining.nz/articles/qconz-ap-biosecurity-training-course.html">QCONZ Course</a></li>
+        <li><a href="https://biosecuritytraining.nz/articles/">Articles</a></li>
+        <li><a href="https://biosecuritytraining.nz/training.html">Training</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="article-hero" style="background-image: linear-gradient(rgba(0,59,73,0.72), rgba(0,59,73,0.72)), url('/images/hero-dairy-farm-biosecurity-plan.webp'); background-position: center;">
+    <div class="article-hero-inner">
+      <nav class="breadcrumb">
+        <a href="/">Home</a>
+        <span>&rsaquo;</span>
+        <a href="/articles/">Articles</a>
+        <span>&rsaquo;</span>
+        <span style="color: rgba(255,255,255,0.7);">Farm Biosecurity Training</span>
+      </nav>
+      <span class="article-kicker">Farm</span>
+      <h1>What Biosecurity Training Do Farm Staff Need in New Zealand?</h1>
+      <p class="lead">Two different things go by the name farm biosecurity training. One is an NZQA skill standard delivered through a training provider. The other is what a new worker needs before they open a gate.</p>
+    </div>
+  </div>
+
+  <div class="article-body">
+
+    <h2>The formal route and the farm's own induction</h2>
+    <p>The formal route sits on the New Zealand Qualifications Framework. NZQA has published two skill standards for on-farm biosecurity, 41298 at level 3 and 41299 at level 4. Both are assessed and delivered through a training provider.</p>
+    <p>The other route is the induction a farm gives a new worker, a contractor or a visiting technician. There is no enrolment and no provider. It covers how disease moves onto this property and what this farm does about it.</p>
+
+    <h2>The two NZQA skill standards</h2>
+  </div>
+
+  <div class="compare-wrap">
+    <div class="compare-scroll">
+      <table class="compare">
+        <thead>
+          <tr>
+            <th scope="col"></th>
+            <th scope="col">Skill standard 41298</th>
+            <th scope="col">Skill standard 41299</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Title</th>
+            <td>Apply on-farm biosecurity practices to minimise biosecurity risks</td>
+            <td>Manage and review on-farm biosecurity practices</td>
+          </tr>
+          <tr>
+            <th scope="row">Level</th>
+            <td>Level 3</td>
+            <td>Level 4, 5 credits</td>
+          </tr>
+          <tr>
+            <th scope="row">Who it is for</th>
+            <td>A worker applying biosecurity practices under limited supervision</td>
+            <td>Someone working in pastoral or arable farming, including livestock, dairy and arable farms</td>
+          </tr>
+          <tr>
+            <th scope="row">What is assessed</th>
+            <td>Identifying on-farm biosecurity pathways, identifying risks and their consequences, applying practices with guidance, and finding reliable sources of biosecurity information</td>
+            <td>Describing biosecurity management practices, explaining the effect of poor practices on farm performance, maintaining biosecurity records, and reviewing practices and recommending improvements</td>
+          </tr>
+          <tr>
+            <th scope="row">Where it sits</th>
+            <td>Aligned to the New Zealand Certificate in Farm Skills (Level 3)</td>
+            <td>Pastoral and arable farming systems</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="article-body">
+    <p>Both standards point the learner at the same places for information: OSPRI, DairyNZ, Beef + Lamb New Zealand, Deer Industry New Zealand, the Foundation for Arable Research, the NZ Landcare Trust, MPI, regional councils and the local vet.</p>
+    <p>41299 also names what counts as an opportunity to improve on-farm biosecurity: swapping vehicles, clean zones, inductions, signage, engagement and training, records, quarantine measures, closed-system farms, exclusion zones and machinery cleaning.</p>
+
+    <h2>What the formal route takes</h2>
+    <p>Primary ITO runs a micro-credential at level 3 called Assist with Management of Livestock Health and Biosecurity, aimed at farm assistants. It takes four months to complete and the learner attends two workshop days.</p>
+    <p>The fee depends on the learner. The careers.govt.nz listing for that micro-credential points people at Fees Free to check whether they qualify for a year of fees-free study or two years of industry training. When Primary ITO piloted a biosecurity micro-credential with the horticulture industry and KVH, covering biosecurity principles, on-farm practices and an assessment, KVH ran it under the headline "Free biosecurity training just for you".</p>
+    <p>That is four months and two days away from the property, for one worker.</p>
+
+    <h2>What the induction has to cover</h2>
+    <p>MPI's guidance for farmers is the place to start. Animal contact is the main risk to stock, and disease also moves indirectly on clothing, vehicles and equipment.</p>
+    <p>On most farms a new person needs to know:</p>
+    <ul>
+      <li>how disease gets onto this property, and which gates, races and tracks matter</li>
+      <li>what happens when stock arrive or leave</li>
+      <li>the rule for visitors and contractors, and where they sign in</li>
+      <li>cleaning for vehicles, boots and gear</li>
+      <li>who to tell when an animal or a plant looks wrong</li>
+    </ul>
+    <p>That is a short conversation on most farms, given to every new person and written down afterwards.</p>
+
+    <div class="cta-block">
+      <h3>Farm staff training that sits with the farm's records</h3>
+      <p>Farm SiteKey holds the training register, the gate sign in records and the staff courses in one place.</p>
+      <a href="https://farm.sitekey.nz/farms/training" class="btn btn-primary">See the farm courses</a>
+      <a class="btn btn-outline-light" href="https://biosecuritytraining.nz/training.html">View All Courses</a>
+    </div>
+
+    <h2>Which one the person in front of you needs</h2>
+    <ol class="step-list">
+      <li>A new farm assistant, a contractor or a seasonal worker &rarr; the farm's own induction, plus a record that they had it.</li>
+      <li>A worker building towards a farm qualification &rarr; skill standard 41298 through a training provider.</li>
+      <li>Whoever is responsible for the farm's biosecurity practices and records &rarr; skill standard 41299.</li>
+    </ol>
+
+    <div class="callout">
+      <div class="callout-label">Key Point</div>
+      <p>An induction carries no credits, and a skill standard does not teach anyone this farm's gates, races and rules.</p>
+    </div>
+
+    <h2>Where the written plan fits</h2>
+    <p>Biosecurity training and a biosecurity plan are separate pieces of work. The plan sets out what the farm does. People learn it through the training. If the plan is still to write, start with <a class="inline" href="https://biosecuritytraining.nz/articles/how-to-write-a-dairy-farm-biosecurity-plan-nz.html">how to write a dairy farm biosecurity plan</a> and <a class="inline" href="https://biosecuritytraining.nz/articles/what-goes-in-a-dairy-farm-biosecurity-plan-nz.html">what goes in one</a>.</p>
+    <p>For the gate itself, see <a class="inline" href="https://biosecuritytraining.nz/articles/what-goes-on-a-farm-gate-sign-nz.html">what goes on a farm gate sign</a> and <a class="inline" href="https://biosecuritytraining.nz/articles/how-to-set-up-farm-visitor-sign-in-nz.html">how to set up farm visitor sign in</a>.</p>
+
+    <div class="callout callout-warn">
+      <div class="callout-label">Important</div>
+      <p>The training that applies at a transitional facility is a different set again. Biosecurity awareness, Transitional Facility Operator and Accredited Person training are for imported goods and MPI approved sites. See <a class="inline" href="https://biosecuritytraining.nz/articles/which-biosecurity-training-do-you-need.html">which biosecurity training do you need</a>.</p>
+    </div>
+
+    <div class="key-takeaway">
+      <div class="callout-label">Summary</div>
+      <p>NZQA skill standards 41298 and 41299 are the formal on-farm biosecurity training, at levels 3 and 4, delivered through a provider over months. Everything else a farm does for biosecurity training is an induction, which carries no credits and still has to be given and recorded.</p>
+    </div>
+
+  </div>
+
+  <section class="faq-section">
+    <h2>Frequently Asked Questions</h2>
+    <details>
+      <summary>What NZQA standards cover on-farm biosecurity?</summary>
+      <div class="faq-answer"><p>Two. Skill standard 41298 at level 3, Apply on-farm biosecurity practices to minimise biosecurity risks, which is aligned to the New Zealand Certificate in Farm Skills (Level 3). Skill standard 41299 at level 4, Manage and review on-farm biosecurity practices, worth 5 credits, for people working in pastoral or arable farming systems.</p></div>
+    </details>
+    <details>
+      <summary>How long does the Primary ITO biosecurity micro-credential take?</summary>
+      <div class="faq-answer"><p>Four months, with two workshop days the learner attends. It sits at level 3 and is aimed at farm assistants. Check the fee with Primary ITO directly, and check Fees Free eligibility, because the careers.govt.nz listing points learners there.</p></div>
+    </details>
+    <details>
+      <summary>What does the level 4 standard cover that level 3 does not?</summary>
+      <div class="faq-answer"><p>Level 4 covers describing biosecurity management practices, explaining the effect of poor practices on farm performance, maintaining biosecurity records, and reviewing what the farm does and recommending improvements. Level 3 covers identifying pathways and risks and applying practices with guidance.</p></div>
+    </details>
+    <details>
+      <summary>Where should a farm get its biosecurity information?</summary>
+      <div class="faq-answer"><p>The skill standards name OSPRI, DairyNZ, Beef + Lamb New Zealand, Deer Industry New Zealand, the Foundation for Arable Research, the NZ Landcare Trust, MPI, regional councils and the local vet.</p></div>
+    </details>
+    <details>
+      <summary>Does a farm induction count as biosecurity training?</summary>
+      <div class="faq-answer"><p>It is training, and it carries no NZQA credits. Skill standard 41299 names inductions, signage, engagement and training, and records among the ways a farm improves its on-farm biosecurity.</p></div>
+    </details>
+  </section>
+
+  <div class="article-nav">
+    <a href="https://biosecuritytraining.nz/articles/how-to-write-a-dairy-farm-biosecurity-plan-nz.html">
+      <div class="nav-dir">&larr; Related</div>
+      <div class="nav-title">How to Write a Dairy Farm Biosecurity Plan</div>
+    </a>
+    <a href="https://biosecuritytraining.nz/articles/which-biosecurity-training-do-you-need.html">
+      <div class="nav-dir">Next Article &rarr;</div>
+      <div class="nav-title">Which Biosecurity Training Do You Need?</div>
+    </a>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">Biosecurity Training <span>NZ</span></div>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="https://biosecuritytraining.nz/articles/nz-biosecurity-what-every-business-needs-to-know.html">For Businesses</a>
+        <a href="https://biosecuritytraining.nz/articles/what-is-an-accredited-person-ap-new-zealand.html">Accredited Person</a>
+        <a href="https://biosecuritytraining.nz/articles/">Articles</a>
+        <a href="https://biosecuritytraining.nz/training.html">Training</a>
+        <a href="https://capabilitysolutions.co.nz/free-pre-employment-bundle.html" target="_blank" rel="noopener">Free Courses</a>
+      </div>
+      <p>&copy; 2026 Biosecurity Training NZ.</p>
+    </div>
+  </footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What NZQA standards cover on-farm biosecurity?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Two. Skill standard 41298 at level 3, Apply on-farm biosecurity practices to minimise biosecurity risks, aligned to the New Zealand Certificate in Farm Skills (Level 3). Skill standard 41299 at level 4, Manage and review on-farm biosecurity practices, worth 5 credits, for people working in pastoral or arable farming systems." }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does the Primary ITO biosecurity micro-credential take?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Four months, with two workshop days the learner attends. It sits at level 3 and is aimed at farm assistants. Check the fee with Primary ITO directly, and check Fees Free eligibility, because the careers.govt.nz listing points learners there." }
+    },
+    {
+      "@type": "Question",
+      "name": "What does the level 4 on-farm biosecurity standard cover that level 3 does not?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Level 4 covers describing biosecurity management practices, explaining the effect of poor practices on farm performance, maintaining biosecurity records, and reviewing what the farm does and recommending improvements. Level 3 covers identifying pathways and risks and applying practices with guidance." }
+    },
+    {
+      "@type": "Question",
+      "name": "Where should a farm get its biosecurity information?",
+      "acceptedAnswer": { "@type": "Answer", "text": "The skill standards name OSPRI, DairyNZ, Beef + Lamb New Zealand, Deer Industry New Zealand, the Foundation for Arable Research, the NZ Landcare Trust, MPI, regional councils and the local vet." }
+    },
+    {
+      "@type": "Question",
+      "name": "Does a farm induction count as biosecurity training?",
+      "acceptedAnswer": { "@type": "Answer", "text": "It is training, and it carries no NZQA credits. Skill standard 41299 names inductions, signage, engagement and training, and records among the ways a farm improves its on-farm biosecurity." }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "What Biosecurity Training Do Farm Staff Need in New Zealand?",
+  "description": "On-farm biosecurity training in New Zealand, the NZQA skill standards 41298 and 41299, the Primary ITO micro-credential, and what a farm induction has to cover.",
+  "url": "https://biosecuritytraining.nz/articles/what-biosecurity-training-do-farm-staff-need-nz.html",
+  "datePublished": "2026-12-27",
+  "dateModified": "2026-12-27",
+  "author": {
+      "@type": "Person",
+      "name": "Gordon Findlay",
+      "worksFor": { "@type": "Organization", "name": "Findlay and Co (Capability Solutions)" }
+    },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Biosecurity Training NZ",
+    "url": "https://biosecuritytraining.nz"
+  },
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://biosecuritytraining.nz/images/hero-dairy-farm-biosecurity-plan.jpg",
+    "width": 1440,
+    "height": 500,
+    "description": "A New Zealand dairy farm race and gate"
+  },
+  "inLanguage": "en-NZ"
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://biosecuritytraining.nz/" },
+    { "@type": "ListItem", "position": 2, "name": "Articles", "item": "https://biosecuritytraining.nz/articles/" },
+    { "@type": "ListItem", "position": 3, "name": "What Biosecurity Training Do Farm Staff Need in New Zealand?", "item": "https://biosecuritytraining.nz/articles/what-biosecurity-training-do-farm-staff-need-nz.html" }
+  ]
+}
+</script>
+</body>
+</html>
