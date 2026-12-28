@@ -513,7 +513,7 @@ const PESTS=[
  {slug:'bmsb',name:'Brown Marmorated Stink Bug',sci:'Halyomorpha halys',cat:'Invertebrate',icon:'bug',
   clue:'A brown, shield-shaped bug with white-banded antennae and a black-and-white edged body.',
   identify:'Brown and shield-shaped, about the size of a 10-cent coin, with white bands on the antennae and alternating black and white bands on its abdomen.',
-  risk:'Attacks a wide range of crops and, in huge numbers, invades homes and sheds.',
+  risk:'Attacks many crops and, in huge numbers, invades homes and sheds.',
   spread:'Hitchhikes in luggage, imported goods and deliveries.',via:'a hitchhiker in luggage and imported goods',
   action:'Catch it if safe, photograph it, call 0800 80 99 66.'},
  {slug:'queensland-fruit-fly',name:'Queensland Fruit Fly',sci:'Bactrocera tryoni',cat:'Invertebrate',icon:'bug',
@@ -556,7 +556,7 @@ const PESTS=[
   clue:'A highly contagious virus of cloven-hooved animals: cattle, sheep, pigs, deer.',
   identify:'A highly contagious virus of cloven-hooved animals. It does not infect people. The biggest disease risk to world trade in animal products.',
   risk:'An outbreak would halt animal and animal-product exports, with devastating economic and welfare impacts.',
-  spread:'Spread in a number of ways including direct contact, infected meat, contaminated objects, people, wind and water.',via:'contact, infected meat and contaminated gear',
+  spread:'Spread in a number of ways including direct contact, infected meat, contaminated objects, people, wind and water.',via:'contact, infected meat and contaminated equipment',
   action:'Suspect it? Call your vet or 0800 80 99 66 immediately.'},
  {slug:'lumpy-skin-disease',name:'Lumpy Skin Disease',sci:'LSD virus',cat:'Animal disease',icon:'cow',
   clue:'A cattle virus causing fever and firm skin nodules, spread by biting insects.',
@@ -574,7 +574,7 @@ const PESTS=[
   clue:'A bird virus; the warning sign is three or more dead birds within a flock or group.',
   identify:'A highly contagious viral disease that mainly affects birds, with high death rates. The obvious sign is three or more dead birds together.',
   risk:'Harms poultry and native wildlife, can pass to some mammals, and threatens trade.',
-  spread:'Mainly migratory birds and direct contact; also contaminated equipment and feed.',via:'migratory birds and contaminated gear',
+  spread:'Mainly migratory birds and direct contact; also contaminated equipment and feed.',via:'migratory birds and contaminated equipment',
   action:'Three or more dead birds? Do not touch them. Call 0800 80 99 66.'},
  {slug:'pine-pitch-canker',name:'Pine Pitch Canker',sci:'Fusarium circinatum',cat:'Plant disease',icon:'leaf',
   clue:'A pine fungus: amber resin-soaked wood under the bark and branch dieback.',
@@ -602,7 +602,7 @@ const QUIZ=[
  {q:'Returning to New Zealand with food, plant or animal products, you should...',opts:['Hide them so you are not delayed','Only declare them if customs asks','Eat them before you land','Declare them on your Traveller Declaration, even if unsure'],a:3,why:'Always declare risk items. If in doubt, declare it. There is no penalty for declaring.'},
  {q:'What can happen if you do not declare a risk item on arrival?',opts:['An infringement fee or prosecution','Nothing, it is a formality','A warning letter a year later','It is donated to MPI'],a:0,why:'Failing to declare can bring an infringement fee (currently $400) or prosecution.'},
  {q:'"Check, Clean, Dry" aims to prevent the spread of what?',opts:['Office germs','Freshwater pests spread via boats, waders and fishing gear','Workplace dust','Vehicle emissions'],a:1,why:'It stops freshwater pests spreading between waterways on boats, gear and footwear.'},
- {q:'Why clean footwear and stay on track around a kauri forest?',opts:['To avoid muddy boots','It is only a bylaw with no real purpose','The kauri dieback pathogen spreads through soil, including on dirty shoes','To protect against litter'],a:2,why:'Phytophthora agathidicida spreads through soil movement. Cleaning gear cuts the risk.'},
+ {q:'Why clean footwear and stay on track around a kauri forest?',opts:['To avoid muddy boots','It is only a bylaw with no real purpose','The kauri dieback pathogen spreads through soil, including on dirty shoes','To protect against litter'],a:2,why:'Phytophthora agathidicida spreads through soil movement. Cleaning equipment cuts the risk.'},
  {q:'You spot something you think could be a biosecurity risk. You should...',opts:['Post it on social media and wait','Ignore it','Report it to the hotline on 0800 80 99 66','Remove or destroy it yourself'],a:2,why:'Report it to the free 24-hour hotline. Do not try to handle or remove it yourself.'},
  {q:'Why does biosecurity matter to Te Ao Māori and the wider community?',opts:['It is not relevant outside farming','It protects taonga species, native ecosystems, mahinga kai and our shared environment','It is only about exports','It only matters in summer'],a:1,why:'It protects taonga species, ecosystems and mahinga kai. A shared responsibility for all.'},
  {q:'Which roles are most likely to meet biosecurity risk day to day?',opts:['Only airport staff','Just farmers','Logistics, importers and exporters, tourism, primary industries, and anyone handling goods, soil or wood packaging','Only government agencies'],a:2,why:'Risk shows up wherever goods, packaging, soil or equipment move.'},
@@ -622,7 +622,7 @@ const IMPACT={
  'lumpy-skin-disease':{fig:'Puts the dairy and beef export base at risk',why:'No New Zealand dollar figure is modelled, but it would sicken cattle, cut milk and beef production and disrupt the same multi-billion-dollar sectors as FMD.',src:{name:'MPI Technical Advice',url:'https://www.mpi.govt.nz/dmsdocument/51352-Technical-Advice-Risk-of-lumpy-skin-disease-via-import-of-cattle-and-buffalo-meat-and-meat-products-for-human-and-animal-consumption',year:'2022'}},
  'african-swine-fever':{fig:'Could wipe out a $750 million pork industry',why:'Nearly always fatal in pigs with no cure, so an outbreak could destroy the commercial pork sector, its farms, its jobs and local pork supply.',src:{name:'Infometrics',url:'https://economics.infometrics.co.nz/article/2019-11-african-swine-fever-new-zealands-winners-and-losers',year:'2019'}},
  'avian-influenza-hpai':{fig:'$300 million trade hit from one infected farm',why:'A single 2024 detection on one New Zealand poultry farm triggered about $300 million in trade disruption; a wider outbreak would threaten eggs, poultry and exports.',src:{name:'MPI (reported)',url:'https://b2bnews.co.nz/news/nz-poultrys-300m-bird-flu-warning-as-h5n1-reaches-australia/',year:'2025'}},
- 'pine-pitch-canker':{fig:'Threatens a $6.28 billion forestry export sector',why:'No New Zealand outbreak cost is modelled, but it kills and deforms radiata pine, the backbone of a forest products export sector worth about $6.28 billion a year (year ended December 2025).',src:{name:'NZ Forest Owners Association',url:'https://www.ingentaconnect.com/contentone/cfa/ifr/2023/00000025/00000003/art00005',year:'2021'}}
+ 'pine-pitch-canker':{fig:'Threatens a $6.28 billion forestry export sector',why:'No New Zealand outbreak cost is modelled, but it kills and deforms radiata pine, which a forest products export sector worth about $6.28 billion a year depends on (year ended December 2025).',src:{name:'NZ Forest Owners Association',url:'https://www.ingentaconnect.com/contentone/cfa/ifr/2023/00000025/00000003/art00005',year:'2021'}}
 };
 
 /* ---------- SOUND (WebAudio, no assets) ---------- */
