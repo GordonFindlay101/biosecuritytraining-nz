@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+  <meta charset="UTF-8">
+  <link rel="canonical" href="https://biosecuritytraining.nz/training.html">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biosecurity Training Courses in New Zealand | Biosecurity Training NZ</title>
+  <meta name="description" content="New Zealand biosecurity training courses, free awareness training and MPI-approved Accredited Person training. Find the right course for your role.">
+  <link rel="preload" as="image" href="/images/hero-qconz-ap-training-course.webp" type="image/webp">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Biosecurity Training Courses in New Zealand">
+  <meta property="og:description" content="Free and paid biosecurity training for New Zealand businesses and Transitional Facility staff. Biosecurity Awareness, TF H&S, and MPI-approved AP training.">
+  <meta property="og:url" content="https://biosecuritytraining.nz/training.html">
+  <meta property="og:image" content="https://biosecuritytraining.nz/images/hero-qconz-ap-training-course.jpg">
+  <meta property="og:image:width" content="1440">
+  <meta property="og:image:height" content="500">
+  <meta property="og:site_name" content="Biosecurity Training NZ">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Biosecurity Training Courses in New Zealand">
+  <meta name="twitter:description" content="Free and paid biosecurity training for NZ businesses and Transitional Facility staff.">
+  <meta name="twitter:image" content="https://biosecuritytraining.nz/images/hero-qconz-ap-training-course.jpg">
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --primary: #00B5AD;
+      --primary-soft: rgba(0, 181, 173, 0.10);
+      --secondary: #003B49;
+      --heading-text: #003B49;
+      --body-text: #4a4a4a;
+      --bg-light: #ffffff;
+      --bg-offset: #f2f7f7;
+      --radius: 12px;
+    }
+    body { font-family: 'Source Sans Pro', sans-serif; color: var(--body-text); background: var(--bg-light); line-height: 1.7; }
+
+    nav { background: var(--secondary); padding: 0 24px; position: sticky; top: 0; z-index: 100; }
+    .nav-inner { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; height: 64px; }
+    .nav-logo { color: #fff; font-family: 'Libre Baskerville', serif; font-size: 1.1rem; font-weight: 700; text-decoration: none; }
+    .nav-logo span { color: var(--primary); }
+    .nav-links { display: flex; gap: 22px; list-style: none; }
+    .nav-links a { color: rgba(255,255,255,0.8); text-decoration: none; font-size: 0.9rem; font-weight: 600; transition: color 0.2s; }
+    .nav-links a:hover, .nav-links a.active { color: var(--primary); }
+
+    .page-hero {
+      background:
+        linear-gradient(rgba(0,59,73,0.75), rgba(0,59,73,0.75)),
+        url('/images/hero-qconz-ap-training-course.webp') center/cover no-repeat;
+      padding: 72px 24px 60px;
+    }
+    .page-hero-inner { max-width: 760px; margin: 0 auto; }
+    .page-kicker { display: inline-block; background: var(--primary-soft); border: 1px solid var(--primary); color: var(--primary); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 4px 12px; border-radius: 100px; margin-bottom: 18px; }
+    .page-hero h1 { font-family: 'Libre Baskerville', serif; font-size: clamp(1.8rem, 4vw, 2.6rem); color: #fff; line-height: 1.2; margin-bottom: 16px; }
+    .page-hero .lead { font-size: 1.12rem; color: rgba(255,255,255,0.78); line-height: 1.7; }
+
+    .page-body { max-width: 900px; margin: 0 auto; padding: 64px 24px 80px; }
+
+    .intro { max-width: 700px; margin: 0 0 56px; }
+    .intro p { font-size: 1.08rem; margin-bottom: 16px; }
+
+    .courses-section { display: flex; flex-direction: column; gap: 32px; }
+
+    .course-card {
+      border: 1px solid rgba(0,59,73,0.1);
+      border-radius: var(--radius);
+      padding: 36px;
+      box-shadow: 0 2px 12px rgba(0,59,73,0.06);
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 32px;
+      align-items: start;
+      transition: box-shadow 0.2s;
+    }
+    .course-card:hover { box-shadow: 0 6px 24px rgba(0,59,73,0.1); }
+    .course-card.featured { border-color: rgba(0,181,173,0.3); border-left: 4px solid var(--primary); }
+
+    .course-tag { display: inline-block; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; padding: 3px 10px; border-radius: 100px; margin-bottom: 14px; }
+    .tag-free { background: #d1fae5; color: #065f46; }
+    .tag-paid { background: #fef3c7; color: #92400e; }
+    .tag-mpi { background: #dbeafe; color: #1e40af; }
+
+    .course-info h2 { font-family: 'Libre Baskerville', serif; font-size: 1.4rem; color: var(--heading-text); margin-bottom: 10px; line-height: 1.3; }
+    .course-info .provider { font-size: 0.85rem; color: #888; font-weight: 600; margin-bottom: 14px; text-transform: uppercase; letter-spacing: 0.06em; }
+    .course-info p { font-size: 1rem; color: #555; margin-bottom: 16px; line-height: 1.65; }
+
+    .course-details { list-style: none; margin: 0 0 24px; padding: 0; }
+    .course-details li { padding: 6px 0 6px 22px; position: relative; font-size: 0.95rem; color: #555; }
+    .course-details li::before { content: '✓'; color: var(--primary); position: absolute; left: 0; font-weight: 700; }
+
+    .course-pricing { text-align: right; min-width: 120px; }
+    .price-amount { font-family: 'Libre Baskerville', serif; font-size: 2rem; color: var(--heading-text); font-weight: 700; line-height: 1; }
+    .price-note { font-size: 0.78rem; color: #888; margin-top: 4px; }
+    .price-free { font-family: 'Libre Baskerville', serif; font-size: 1.6rem; color: #065f46; font-weight: 700; }
+    .price-label { font-size: 0.78rem; color: #888; margin-top: 4px; }
+
+    .btn {
+      display: inline-block;
+      padding: 13px 26px;
+      border-radius: 100px;
+      font-family: 'Source Sans Pro', sans-serif;
+      font-size: 0.98rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover { background: #009a93; transform: translateY(-1px); }
+    .btn-secondary { background: var(--secondary); color: #fff; }
+    .btn-secondary:hover { background: #005a6b; transform: translateY(-1px); }
+
+    .divider { border: none; border-top: 1px solid rgba(0,59,73,0.08); margin: 12px 0; }
+
+    .which-course {
+      background: var(--bg-offset);
+      border-radius: var(--radius);
+      padding: 36px;
+      margin-top: 56px;
+    }
+    .which-course h2 { font-family: 'Libre Baskerville', serif; font-size: 1.4rem; color: var(--heading-text); margin-bottom: 20px; }
+    .which-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+    .which-item { background: #fff; border-radius: var(--radius); padding: 20px; border-top: 3px solid var(--primary); }
+    .which-item h4 { font-family: 'Libre Baskerville', serif; font-size: 0.95rem; color: var(--heading-text); margin-bottom: 8px; }
+    .which-item p { font-size: 0.88rem; color: #666; margin-bottom: 12px; line-height: 1.55; }
+    .which-item a { font-size: 0.88rem; color: var(--primary); font-weight: 700; text-decoration: none; }
+    .which-item a:hover { text-decoration: underline; }
+
+    footer { background: var(--secondary); padding: 40px 24px 28px; text-align: center; }
+    .footer-inner { max-width: 700px; margin: 0 auto; }
+    .footer-logo { font-family: 'Libre Baskerville', serif; font-size: 1.1rem; color: #fff; font-weight: 700; margin-bottom: 10px; }
+    .footer-logo span { color: var(--primary); }
+    footer p { color: rgba(255,255,255,0.5); font-size: 0.85rem; margin-bottom: 6px; }
+    .footer-links { display: flex; gap: 18px; justify-content: center; margin: 16px 0; flex-wrap: wrap; }
+    .footer-links a { color: rgba(255,255,255,0.55); font-size: 0.85rem; text-decoration: none; transition: color 0.2s; }
+    .footer-links a:hover { color: var(--primary); }
+
+    @media (max-width: 700px) {
+      .course-card { grid-template-columns: 1fr; }
+      .course-pricing { text-align: left; }
+      .nav-links { display: none; }
+    }
+
+    .compare-block { margin: 0 0 56px; }
+    .compare-block h2 { font-family: 'Libre Baskerville', serif; font-size: 1.4rem; color: var(--heading-text); margin-bottom: 18px; }
+    .training-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; border: 1px solid #e2ecec; border-radius: var(--radius); overflow: hidden; }
+    .training-table thead th { background: var(--bg-offset); text-align: left; padding: 13px 16px; font-family: 'Libre Baskerville', serif; font-size: 0.9rem; color: var(--heading-text); border-bottom: 1px solid #e2ecec; }
+    .training-table tbody td { padding: 13px 16px; border-bottom: 1px solid #e2ecec; vertical-align: top; color: var(--body-text); }
+    .training-table tbody tr:last-child td { border-bottom: none; }
+    .table-note { font-size: 0.95rem; color: #666; margin-top: 14px; max-width: 760px; }
+    .table-note a { color: var(--primary); font-weight: 700; }
+    .other-courses { font-size: 0.95rem; color: #666; margin: 8px 0 0; }
+    .other-courses a { color: var(--primary); font-weight: 700; text-decoration: none; }
+    .faq-section { margin-top: 56px; }
+    .faq-section h2 { font-family: 'Libre Baskerville', serif; font-size: 1.4rem; color: var(--heading-text); margin-bottom: 18px; }
+    .faq details { border: 1px solid #e2ecec; border-radius: var(--radius); margin-bottom: 10px; background: #fff; }
+    .faq summary { cursor: pointer; padding: 15px 18px; font-weight: 700; color: var(--heading-text); list-style: none; font-size: 0.98rem; }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after { content: "+"; float: right; color: var(--primary); font-weight: 700; }
+    .faq details[open] summary::after { content: "\2212"; }
+    .faq details p { padding: 0 18px 16px; margin: 0; color: var(--body-text); line-height: 1.65; font-size: 0.95rem; }
+    @media (max-width: 620px) { .training-table { font-size: 0.86rem; } .training-table thead th, .training-table tbody td { padding: 10px 11px; } }
+  </style>
+<!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-19Y5YFYEX0"></script><script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-19Y5YFYEX0');</script></head>
+<body><style>#topbanner-upc{display:block;background:#00B5AD;color:#fff;text-decoration:none;overflow:hidden;padding:10px 0;font-family:'Libre Baskerville',Georgia,serif;font-weight:600;font-size:15px;line-height:1.4}#topbanner-upc .tb-track{display:inline-flex;white-space:nowrap;animation:tb-scroll 32s linear infinite;will-change:transform}#topbanner-upc .tb-msg{flex:0 0 auto;padding:0 2.5rem}#topbanner-upc:hover .tb-track{animation-play-state:paused}@keyframes tb-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}@media (prefers-reduced-motion:reduce){#topbanner-upc{text-align:center}#topbanner-upc .tb-track{animation:none;display:block}#topbanner-upc .tb-msg{display:none}#topbanner-upc .tb-msg:first-child{display:inline;padding:0 16px}}</style><a aria-label='New game: Border Watch · Can you spot New Zealand\'s 12 most unwanted pests? Play now →' href="https://biosecuritytraining.nz/unwanted-pests-challenge.html" id='topbanner-upc'><span class="tb-track" aria-hidden="true"><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span><span class="tb-msg">New game: Border Watch · Can you spot New Zealand's 12 most unwanted pests? Play now →</span></span></a>
+
+  <nav>
+    <div class="nav-inner">
+      <a href="/" class="nav-logo">Biosecurity Training <span>NZ</span></a>
+      <ul class="nav-links">
+        <li><a href="https://biosecuritytraining.nz/articles/nz-biosecurity-what-every-business-needs-to-know.html">For Businesses</a></li>
+        <li><a href="https://biosecuritytraining.nz/articles/what-is-an-accredited-person-ap-new-zealand.html">Accredited Person</a></li>
+        <li><a href="https://biosecuritytraining.nz/articles/qconz-ap-biosecurity-training-course.html">QCONZ Course</a></li>
+        <li><a class='active' href="https://biosecuritytraining.nz/training.html">Training</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="page-hero">
+    <div class="page-hero-inner">
+      <span class="page-kicker">New Zealand</span>
+      <h1>Biosecurity Training Courses</h1>
+      <p class="lead">Free awareness courses and MPI-approved Accredited Person training, find the right course for your role and your business.</p>
+    </div>
+  </div>
+
+  <div class="page-body">
+
+    <div class="intro">
+      <p>Three kinds of biosecurity training are used in New Zealand. Awareness training is for anyone who handles imported goods. Transitional Facility Operator training is for the person or business running the facility. Accredited Person training is for the person who inspects containers and oversees the unpacking of risk goods.</p>
+      <p>Awareness training carries no MPI approval and costs nothing. Operator and Accredited Person training have to come from a provider MPI has approved, and each leads to an approval held by a person or a business.</p>
+    </div>
+
+    <div class="compare-block">
+      <h2>What each kind of training covers</h2>
+      <table class="training-table">
+        <thead>
+          <tr><th>Training</th><th>Who it is for</th><th>MPI approval needed</th><th>Cost</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Biosecurity Awareness</td><td>Anyone in a business that receives or handles imported goods</td><td>No</td><td>Free</td></tr>
+          <tr><td>Transitional Facility H&amp;S</td><td>Staff working at an MPI Approved Transitional Facility</td><td>No, this is awareness training</td><td>Free</td></tr>
+          <tr><td>Transitional Facility Operator</td><td>The person or business running the facility</td><td>Yes, from an MPI approved provider</td><td>Not offered here</td></tr>
+          <tr><td>Accredited Person</td><td>The person inspecting containers and overseeing the unpacking of risk goods</td><td>Yes, from an MPI approved provider</td><td>$125 +GST through QCONZ</td></tr>
+        </tbody>
+      </table>
+      <p class="table-note">Awareness training does not make someone an Accredited Person, and Accredited Person training does not make someone an approved operator. For a longer comparison of the three, read <a href="https://biosecuritytraining.nz/articles/which-biosecurity-training-do-you-need.html">which biosecurity training do you need</a>.</p>
+    </div>
+
+    <div class="courses-section">
+
+      <!-- Course 1: Biosecurity Awareness -->
+      <div class="course-card">
+        <div class="course-info">
+          <span class="course-tag tag-free">Free Course</span>
+          <h2>Biosecurity Awareness</h2>
+          <div class="provider">Capability Solutions</div>
+          <p>An introduction to New Zealand's biosecurity system, what it is, why it matters to New Zealand's economy and environment, and what your role is as someone operating in the supply chain. Suitable for staff across logistics, warehousing, freight, and business generally.</p>
+          <ul class="course-details">
+            <li>What biosecurity means for New Zealand businesses</li>
+            <li>How the border system works and who is responsible</li>
+            <li>What to do if you find or suspect a pest or disease</li>
+            <li>What good practice looks like for a business receiving or handling imported goods</li>
+          </ul>
+          <a href="https://capabilitysolutions.co.nz/biosecurity-awareness.html" target="_blank" rel="noopener" class="btn btn-primary">Enrol Free</a>
+        </div>
+        <div class="course-pricing">
+          <div class="price-free">Free</div>
+          <div class="price-label">No cost</div>
+        </div>
+      </div>
+
+      <!-- Course 2: TF H&S -->
+      <div class="course-card">
+        <div class="course-info">
+          <span class="course-tag tag-free">Free Course</span>
+          <h2>Transitional Facility H&amp;S, Working Safely with MPI</h2>
+          <div class="provider">Capability Solutions</div>
+          <p>Written for staff working at MPI Approved Transitional Facilities. Covers practical health and safety, safe working procedures for handling imported goods, and what MPI's TFGEN guidance suggests for your team. It is awareness training and does not carry an MPI accreditation.</p>
+          <ul class="course-details">
+            <li>Practical health and safety at MPI Approved Transitional Facilities</li>
+            <li>Safe procedures for receiving and handling imported goods</li>
+            <li>What MPI's TFGEN guidance covers, in plain language</li>
+            <li>Where your role fits when MPI is on site</li>
+          </ul>
+          <a href="https://capabilitysolutions.co.nz/transitional-facility-health-safety.html" target="_blank" rel="noopener" class="btn btn-primary">Enrol Free</a>
+        </div>
+        <div class="course-pricing">
+          <div class="price-free">Free</div>
+          <div class="price-label">No cost</div>
+        </div>
+      </div>
+
+      <!-- Course 3: QCONZ AP -->
+      <div class="course-card featured">
+        <div class="course-info">
+          <span class="course-tag tag-mpi">MPI-Approved</span>
+          <h2>MPI Accredited Person Sea Container Course</h2>
+          <div class="provider">QCONZ</div>
+          <p>The MPI-approved training course required as part of the Accredited Person accreditation process for individuals responsible for inspecting and overseeing the unpacking of imported sea containers at Transitional Facilities. Delivered 100% online, no travel, no venue costs.</p>
+          <ul class="course-details">
+            <li>Required for first-time AP applicants handling imported sea containers</li>
+            <li>MPI-approved, meets the formal accreditation requirement</li>
+            <li>100% online, flexible, complete at your own pace</li>
+            <li>Covers inspection procedures, risk assessment, record-keeping, and MPI obligations</li>
+          </ul>
+          <hr class="divider">
+          <p style="font-size:0.9rem; color:#888; margin-bottom:16px;">Also available: <a href="https://biosecuritytraining.qconz.co.nz/product/mpi-accredited-person-sea-container-refresher-course/" target="_blank" rel="noopener" style="color:var(--primary);font-weight:600;">AP Refresher Course</a> ($125 +GST, required every 2 years) and a <a href="https://biosecuritytraining.qconz.co.nz/product/mpi-biosecurity-awareness-course/" target="_blank" rel="noopener" style="color:var(--primary);font-weight:600;">Free TF Awareness Course</a> for supporting staff.</p>
+          <div class="mpi-ap-req" style="font-size:0.78rem;line-height:1.5;opacity:0.85;text-align:left;margin:0 0 16px;color:#666;"><p style="margin:0 0 4px;font-size:inherit;line-height:inherit;font-weight:600;">MPI requires all APs to have:</p><ul style="margin:0;padding-left:1.25em;font-size:inherit;line-height:inherit;list-style:disc;"><li style="margin:0 0 2px;padding:0;font-size:inherit;line-height:inherit;">A basic understanding of both written and spoken English</li><li style="margin:0 0 2px;padding:0;font-size:inherit;line-height:inherit;">A basic level of computer competency</li><li style="margin:0 0 2px;padding:0;font-size:inherit;line-height:inherit;">Phone and internet access to report container inspections</li><li style="margin:0 0 2px;padding:0;font-size:inherit;line-height:inherit;">Be a New Zealand citizen, permanent resident or legally entitled to work in NZ with a current valid working visa</li><li style="margin:0 0 2px;padding:0;font-size:inherit;line-height:inherit;">Completed an MPI-approved Accredited Person Training course and hold a valid AP Certificate of Training</li></ul></div>
+<a href="https://biosecuritytraining.qconz.co.nz/product/mpi-accredited-person-sea-container-course/" target="_blank" rel="noopener" class="btn btn-secondary">Enrol via QCONZ</a>
+        </div>
+        <div class="course-pricing">
+          <div class="price-amount">$125</div>
+          <div class="price-note">+GST per person</div>
+        </div>
+      </div>
+
+    </div>
+
+    <p class="other-courses">Capability Solutions also runs courses on freight and trade that are not biosecurity training, including <a href="https://capabilitysolutions.co.nz/introduction-to-freight-forwarding.html" target="_blank" rel="noopener">Introduction to Freight Forwarding</a> and <a href="https://capabilitysolutions.co.nz/incoterms-2020-training.html" target="_blank" rel="noopener">Incoterms 2020</a>.</p>
+
+    <!-- Which course is right for me -->
+    <div class="which-course">
+      <h2>Which course is right for me?</h2>
+      <div class="which-grid">
+        <div class="which-item">
+          <h4>I work in a NZ business that handles imports</h4>
+          <p>Start with Biosecurity Awareness, an introduction to the NZ biosecurity system and what it means for your business.</p>
+          <a href="https://capabilitysolutions.co.nz/biosecurity-awareness.html" target="_blank" rel="noopener">Enrol free →</a>
+        </div>
+        <div class="which-item">
+          <h4>I work at an MPI Approved Transitional Facility</h4>
+          <p>The TF H&S course is written for you, covering practical health and safety and safe working procedures for handling imported goods.</p>
+          <a href="https://capabilitysolutions.co.nz/transitional-facility-health-safety.html" target="_blank" rel="noopener">Enrol free →</a>
+        </div>
+        <div class="which-item">
+          <h4>I need to become an Accredited Person (AP)</h4>
+          <p>The QCONZ AP Sea Container Course is the MPI-approved pathway to AP accreditation for sea container inspection at Transitional Facilities.</p>
+          <a href="https://biosecuritytraining.qconz.co.nz/product/mpi-accredited-person-sea-container-course/" target="_blank" rel="noopener">Enrol via QCONZ →</a>
+        </div>
+        <div class="which-item">
+          <h4>My AP accreditation is due for renewal</h4>
+          <p>The QCONZ AP Refresher Course is required every two years to maintain your Accredited Person status. $125 +GST.</p>
+          <a href="https://biosecuritytraining.qconz.co.nz/product/mpi-accredited-person-sea-container-refresher-course/" target="_blank" rel="noopener">Enrol via QCONZ →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-section">
+      <h2>Common questions</h2>
+      <div class="faq">
+        <details>
+          <summary>What biosecurity training do I need if I work in a NZ business that handles imports?</summary>
+          <p>Start with the free Biosecurity Awareness course from Capability Solutions. It covers New Zealand's biosecurity system, what good practice looks like for a business handling imported goods, and what to do if you suspect a pest or disease.</p>
+        </details>
+        <details>
+          <summary>What training is required for staff at an MPI Approved Transitional Facility?</summary>
+          <p>The free Transitional Facility H&amp;S, Working Safely with MPI course from Capability Solutions is written for staff at MPI Approved Transitional Facilities. It covers practical health and safety, safe procedures for handling imported goods, and what MPI's TFGEN guidance covers.</p>
+        </details>
+        <details>
+          <summary>Does awareness training make someone an Accredited Person?</summary>
+          <p>No. Awareness training explains the biosecurity system and what to do about a pest or disease. Accredited Person status comes from MPI after you complete MPI-approved AP training and meet MPI's other requirements.</p>
+        </details>
+        <details>
+          <summary>How do I become an Accredited Person (AP) in New Zealand?</summary>
+          <p>Complete an MPI-approved Accredited Person course. We point people to the QCONZ MPI Accredited Person Sea Container Course, which covers sea container inspection at Transitional Facilities, costs $125 +GST and is delivered online.</p>
+        </details>
+        <details>
+          <summary>How do I renew my Accredited Person status in New Zealand?</summary>
+          <p>Complete the QCONZ AP Sea Container Refresher Course within two years of your last full course. The refresher costs $125 +GST and is available online through QCONZ.</p>
+        </details>
+        <details>
+          <summary>Who provides MPI-approved Accredited Person and Transitional Facility Operator training?</summary>
+          <p>MPI publishes the register of approved providers on its training providers for facilities page. For the Accredited Person course we point people to QCONZ Training.</p>
+        </details>
+        <details>
+          <summary>Is there free biosecurity training available in New Zealand?</summary>
+          <p>Yes. Capability Solutions offers two free online courses, Biosecurity Awareness for any business handling imports, and Transitional Facility H&amp;S, Working Safely with MPI for staff at MPI Approved Transitional Facilities. QCONZ also offers a free MPI Biosecurity Awareness course for Transitional Facility staff.</p>
+        </details>
+        <details>
+          <summary>What is MPI-approved AP training in New Zealand?</summary>
+          <p>MPI-approved AP training is a course MPI has approved for Accredited Person accreditation. The QCONZ Accredited Person Sea Container Course is one, and it is required as part of the formal AP application for people inspecting imported sea containers at New Zealand Transitional Facilities.</p>
+        </details>
+        <details>
+          <summary>What does biosecurity training cost in New Zealand?</summary>
+          <p>Biosecurity Awareness and Transitional Facility H&amp;S are free. The QCONZ MPI Accredited Person Sea Container Course is $125 +GST per person, and the refresher, required every two years, is also $125 +GST.</p>
+        </details>
+      </div>
+    </div>
+
+  </div>
+
+  <div style="background: var(--secondary); padding: 56px 24px; text-align: center;">
+    <div style="max-width: 700px; margin: 0 auto;">
+      <h2 style="font-family:'Libre Baskerville',serif; color:#fff; font-size:1.5rem; line-height:1.3; margin-bottom:14px;">Start with the free awareness course</h2>
+      <p style="color:rgba(255,255,255,0.82); font-size:1.05rem; margin-bottom:26px;">Biosecurity Awareness is free and online, and it suits anyone in a business that receives or handles imported goods.</p>
+      <a href="https://capabilitysolutions.co.nz/biosecurity-awareness.html" target="_blank" rel="noopener" class="btn btn-primary">Enrol free</a>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">Biosecurity Training <span>NZ</span></div>
+      
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="https://biosecuritytraining.nz/articles/nz-biosecurity-what-every-business-needs-to-know.html">For Businesses</a>
+        <a href="https://biosecuritytraining.nz/articles/what-is-an-accredited-person-ap-new-zealand.html">Accredited Person</a>
+        <a href="https://biosecuritytraining.nz/articles/qconz-ap-biosecurity-training-course.html">QCONZ Course</a>
+        <a href="https://biosecuritytraining.nz/training.html">All Courses</a>
+      </div>
+      <p>&copy; 2026 Biosecurity Training NZ.</p>
+    </div>
+  </footer>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Biosecurity Training Courses in New Zealand",
+  "description": "Free and paid biosecurity training courses for New Zealand businesses and Transitional Facility staff.",
+  "url": "https://biosecuritytraining.nz/training.html",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Biosecurity Training NZ",
+    "url": "https://biosecuritytraining.nz"
+  },
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://biosecuritytraining.nz/images/hero-qconz-ap-training-course.jpg",
+    "width": 1440,
+    "height": 500
+  }
+}
+</script>
+
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Course", "name": "Biosecurity Awareness", "description": "An introduction to New Zealand's biosecurity system, what it is, why it matters, and what your role is as a business operating in NZ.", "url": "https://capabilitysolutions.co.nz/biosecurity-awareness.html", "provider": {"@type": "Organization", "name": "Capability Solutions", "url": "https://capabilitysolutions.co.nz/"}, "educationalCredentialAwarded": "Certificate of Completion", "inLanguage": "en-NZ", "isAccessibleForFree": true, "courseMode": "online"}, {"@context": "https://schema.org", "@type": "Course", "name": "Transitional Facility H&S, Working Safely with MPI", "description": "Health and safety training for staff at MPI Approved Transitional Facilities in New Zealand. Covers practical health and safety and safe working procedures for handling imported goods.", "url": "https://capabilitysolutions.co.nz/transitional-facility-health-safety.html", "provider": {"@type": "Organization", "name": "Capability Solutions", "url": "https://capabilitysolutions.co.nz/"}, "educationalCredentialAwarded": "Certificate of Completion", "inLanguage": "en-NZ", "isAccessibleForFree": true, "courseMode": "online"}, {"@context": "https://schema.org", "@type": "Course", "name": "MPI Accredited Person Sea Container Course", "description": "MPI-approved online training required for Accredited Persons responsible for inspecting imported sea containers at Transitional Facilities in New Zealand.", "url": "https://biosecuritytraining.qconz.co.nz/product/mpi-accredited-person-sea-container-course/", "provider": {"@type": "Organization", "name": "QCONZ", "url": "https://biosecuritytraining.qconz.co.nz"}, "educationalCredentialAwarded": "MPI Accredited Person Qualification", "inLanguage": "en-NZ", "isAccessibleForFree": false, "courseMode": "online", "offers": {"@type": "Offer", "price": "125", "priceCurrency": "NZD"}}]</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What biosecurity training do I need if I work in a NZ business that handles imports?", "acceptedAnswer": {"@type": "Answer", "text": "Start with the free Biosecurity Awareness course from Capability Solutions. It covers New Zealand's biosecurity system, what good practice looks like for a business handling imported goods, and what to do if you suspect a pest or disease."}}, {"@type": "Question", "name": "What training is required for staff at an MPI Approved Transitional Facility?", "acceptedAnswer": {"@type": "Answer", "text": "The free Transitional Facility H&S, Working Safely with MPI course from Capability Solutions is written for staff at MPI Approved Transitional Facilities. It covers practical health and safety, safe procedures for handling imported goods, and what MPI's TFGEN guidance covers."}}, {"@type": "Question", "name": "Does awareness training make someone an Accredited Person?", "acceptedAnswer": {"@type": "Answer", "text": "No. Awareness training explains the biosecurity system and what to do about a pest or disease. Accredited Person status comes from MPI after you complete MPI-approved AP training and meet MPI's other requirements."}}, {"@type": "Question", "name": "How do I become an Accredited Person (AP) in New Zealand?", "acceptedAnswer": {"@type": "Answer", "text": "Complete an MPI-approved Accredited Person course. We point people to the QCONZ MPI Accredited Person Sea Container Course, which covers sea container inspection at Transitional Facilities, costs $125 +GST and is delivered online."}}, {"@type": "Question", "name": "How do I renew my Accredited Person status in New Zealand?", "acceptedAnswer": {"@type": "Answer", "text": "Complete the QCONZ AP Sea Container Refresher Course within two years of your last full course. The refresher costs $125 +GST and is available online through QCONZ."}}, {"@type": "Question", "name": "Who provides MPI-approved Accredited Person and Transitional Facility Operator training?", "acceptedAnswer": {"@type": "Answer", "text": "MPI publishes the register of approved providers on its training providers for facilities page. For the Accredited Person course we point people to QCONZ Training."}}, {"@type": "Question", "name": "Is there free biosecurity training available in New Zealand?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Capability Solutions offers two free online courses, Biosecurity Awareness for any business handling imports, and Transitional Facility H&S, Working Safely with MPI for staff at MPI Approved Transitional Facilities. QCONZ also offers a free MPI Biosecurity Awareness course for Transitional Facility staff."}}, {"@type": "Question", "name": "What is MPI-approved AP training in New Zealand?", "acceptedAnswer": {"@type": "Answer", "text": "MPI-approved AP training is a course MPI has approved for Accredited Person accreditation. The QCONZ Accredited Person Sea Container Course is one, and it is required as part of the formal AP application for people inspecting imported sea containers at New Zealand Transitional Facilities."}}, {"@type": "Question", "name": "What does biosecurity training cost in New Zealand?", "acceptedAnswer": {"@type": "Answer", "text": "Biosecurity Awareness and Transitional Facility H&S are free. The QCONZ MPI Accredited Person Sea Container Course is $125 +GST per person, and the refresher, required every two years, is also $125 +GST."}}]}</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://biosecuritytraining.nz/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Training",
+      "item": "https://biosecuritytraining.nz/training.html"
+    }
+  ]
+}
+</script>
+
+<!-- CCOS mobile hamburger nav -->
+<style id="pw-nav-style">.pw-hamburger{ display:none; background:none; border:none; cursor:pointer; padding:8px; width:44px; height:44px; -webkit-tap-highlight-color:transparent; }
+.pw-hamburger span{ display:block; width:24px; height:2px; background:#fff; margin:5px auto; border-radius:2px; transition:transform .25s ease, opacity .2s ease; }
+.pw-hamburger.pw-active span:nth-child(1){ transform:translateY(7px) rotate(45deg); }
+.pw-hamburger.pw-active span:nth-child(2){ opacity:0; }
+.pw-hamburger.pw-active span:nth-child(3){ transform:translateY(-7px) rotate(-45deg); }
+@media (max-width:768px){
+  nav{ position:relative; }
+  nav .nav-inner{ position:static; }
+  .pw-hamburger{ display:block; }
+  .nav-links{ position:absolute; top:64px; left:0; right:0; flex-direction:column; background:#003B49; padding:6px 0; gap:0; box-shadow:0 10px 24px rgba(0,0,0,.35); z-index:200; }
+  .nav-links.pw-open{ display:flex; }
+  .nav-links a{ padding:13px 22px; display:block; font-size:1rem; }
+}</style>
+<script>
+(function initBioNav(){
+  function boot(){
+    var nav=document.querySelector('nav'); if(!nav) return;
+    var inner=nav.querySelector('.nav-inner'); var links=nav.querySelector('.nav-links');
+    if(!inner||!links||inner.querySelector('.pw-hamburger')) return;
+    var btn=document.createElement('button'); btn.className='pw-hamburger'; btn.type='button';
+    btn.setAttribute('aria-label','Menu'); btn.setAttribute('aria-expanded','false');
+    btn.innerHTML='<span></span><span></span><span></span>';
+    inner.appendChild(btn);
+    btn.addEventListener('click',function(){ var o=links.classList.toggle('pw-open'); btn.classList.toggle('pw-active',o); btn.setAttribute('aria-expanded',o?'true':'false'); });
+    links.addEventListener('click',function(e){ if(e.target.tagName==='A'){ links.classList.remove('pw-open'); btn.classList.remove('pw-active'); btn.setAttribute('aria-expanded','false'); } });
+  }
+  if(document.readyState!=='loading') boot(); else document.addEventListener('DOMContentLoaded', boot);
+})();
+</script>
+</body>
+</html>
